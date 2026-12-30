@@ -1,0 +1,23 @@
+# Stage 4a (D-035, D-038), lane 0: PREREG 4 selection of the train1 Matcha runs (RUNBOOK_stage4-6 section 3:
+# 9 full + 1 2h). Gate 2.3: DECISIONS D-036. Results do not depend on speed, so D-038 allows the relaxed GPU check:
+#   UZTTS_FOREIGN_GPU_OK_MIB=8192 bash tools/cluster/submit.sh stage4a queues/stage4a --time 0-03:00:00
+envs/matcha/.venv/bin/python -m eval.select synth --run experiments/m4_matcha_B_full_s1 --vocoder experiments/voc_hifigan_ft/checkpoints/g_00200000
+envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m4_matcha_B_full_s1
+envs/matcha/.venv/bin/python -m eval.select synth --run experiments/m4_matcha_C_full_s1 --vocoder experiments/voc_hifigan_ft/checkpoints/g_00200000
+envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m4_matcha_C_full_s1
+envs/matcha/.venv/bin/python -m eval.select synth --run experiments/m4_matcha_A_full_s1 --vocoder experiments/voc_hifigan_ft/checkpoints/g_00200000
+envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m4_matcha_A_full_s1
+envs/matcha/.venv/bin/python -m eval.select synth --run experiments/m4_matcha_B_full_s2 --vocoder experiments/voc_hifigan_ft/checkpoints/g_00200000
+envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m4_matcha_B_full_s2
+envs/matcha/.venv/bin/python -m eval.select synth --run experiments/m4_matcha_C_full_s2 --vocoder experiments/voc_hifigan_ft/checkpoints/g_00200000
+envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m4_matcha_C_full_s2
+envs/matcha/.venv/bin/python -m eval.select synth --run experiments/m4_matcha_A_full_s2 --vocoder experiments/voc_hifigan_ft/checkpoints/g_00200000
+envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m4_matcha_A_full_s2
+envs/matcha/.venv/bin/python -m eval.select synth --run experiments/m4_matcha_B_full_s3 --vocoder experiments/voc_hifigan_ft/checkpoints/g_00200000
+envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m4_matcha_B_full_s3
+envs/matcha/.venv/bin/python -m eval.select synth --run experiments/m4_matcha_C_full_s3 --vocoder experiments/voc_hifigan_ft/checkpoints/g_00200000
+envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m4_matcha_C_full_s3
+envs/matcha/.venv/bin/python -m eval.select synth --run experiments/m4_matcha_A_full_s3 --vocoder experiments/voc_hifigan_ft/checkpoints/g_00200000
+envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m4_matcha_A_full_s3
+envs/matcha/.venv/bin/python -m eval.select synth --run experiments/m4_matcha_B_2h_s1 --vocoder experiments/voc_hifigan_ft/checkpoints/g_00200000
+envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m4_matcha_B_2h_s1

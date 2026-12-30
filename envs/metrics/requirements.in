@@ -1,0 +1,30 @@
+# envs/metrics: PREREG 5.4 secondary metrics (eval/metrics54*.py): UTMOSv2, WORLD MCD-DTW / log-F0 / V/UV,
+# ECAPA speaker similarity, durations. Python 3.12 from uv's managed builds (python-build-standalone has Python.h;
+# /usr/bin/python3.12, used by envs/eval, has none). Created by envs/metrics/setup_env.sh in these steps:
+#   1. uv venv envs/metrics/.venv --python-preference only-managed -p 3.12
+#   2. uv pip install --index-url https://download.pytorch.org/whl/cu132 torch==2.14.1 torchaudio==2.11.1 torchvision==0.29.1
+#   3. uv pip install -r envs/metrics/requirements.in        (keeps the +cu132 builds of step 2)
+#   4. pyworld 0.3.5 / pysptk 1.0.1 from sha256-verified sdists (gcc/g++ 8.5.0, build-constraints.txt)
+torch==2.14.1
+torchaudio==2.11.1
+torchvision==0.29.1          # cu132 index build matching torch 2.14.1 (UTMOSv2 config imports torchvision.transforms)
+transformers==5.21.0         # same as envs/eval; UTMOSv2 needs >= 4.42.4
+huggingface-hub==2.5.0
+safetensors==0.8.0
+utmosv2 @ git+https://github.com/sarulab-speech/UTMOSv2.git@cc2700db57bb83ee13dc31ebe1b868c254e15d09
+timm==1.0.25                 # UTMOSv2's own uv.lock at cc2700db
+librosa==0.11.0              # UTMOSv2's own uv.lock at cc2700db (the authors' melspectrogram behaviour)
+numba==0.68.1                # needs numpy < 2.6
+llvmlite==0.50.0
+speechbrain==1.1.2           # handles torchaudio >= 2.9 (torch_audio_backend.py)
+hyperpyyaml==1.2.3
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0
+soxr==1.1.0
+pyloudnorm==0.2.0            # only for --lufs
+pandas==3.1.1
+pyyaml==6.0.4
+tqdm==4.70.1
+sentencepiece==0.2.3
+pytest==9.2.0

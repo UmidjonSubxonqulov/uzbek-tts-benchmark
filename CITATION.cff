@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or the result files, please cite the article given under preferred-citation. The trained models are archived at https://doi.org/10.5281/zenodo.25778239."
+title: "Uzbek TTS benchmark: code, frozen plan, test set, run records and result files"
+type: software
+authors:
+  - family-names: Subxonqulov
+    given-names: Umidjon
+    orcid: "https://orcid.org/0009-0004-3245-2412"
+    affiliation: "Bukhara State University"
+repository-code: "https://github.com/UmidjonSubxonqulov/uzbek-tts-benchmark"
+license: Apache-2.0
+date-released: "2026-12-30"
+preferred-citation:
+  type: unpublished
+  title: "Syllable-boundary marking in Uzbek text-to-speech: A controlled ablation and a descriptive benchmark of open systems"
+  authors:
+    - family-names: Subxonqulov
+      given-names: Umidjon
+      orcid: "https://orcid.org/0009-0004-3245-2412"
+      affiliation: "Bukhara State University"
+  year: 2026
+  notes: "Unpublished manuscript."

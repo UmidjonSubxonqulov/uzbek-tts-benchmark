@@ -1,0 +1,5 @@
+# FeruzaSpeech data pipeline (prep/README.md section 2). Submit: bash tools/cluster/submit.sh prep queues/prep --time 0-06:00:00
+envs/data/.venv/bin/python -m prep.feruza --root . --steps copy_asr --asr-src $ASR_ROOT/experiments/large_char_s1
+envs/data/.venv/bin/python -m prep.feruza --root . --steps inventory,text,audio --workers 32
+envs/data/.venv/bin/python -m prep.feruza --root . --steps align,asr --device cuda --workers 32
+envs/data/.venv/bin/python -m prep.feruza --root . --steps filter,split,resample --workers 32

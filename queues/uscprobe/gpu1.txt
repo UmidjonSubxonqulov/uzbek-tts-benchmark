@@ -1,0 +1,2 @@
+# USC speed probe (D-045), lane 1: Matcha C on USC, 2000 steps, workers 0.
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run train --variant C --subset usc --seed 1 --max-steps 2000 --ckpt-every 1000 --workers 8 --override data.num_workers=0 --out experiments/probe_usc_C

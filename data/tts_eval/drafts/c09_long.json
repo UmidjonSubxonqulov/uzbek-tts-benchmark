@@ -1,0 +1,788 @@
+{
+ "key": "c09_long",
+ "n": 60,
+ "desc": "Category 9: long sentences of 25-40 words each, grammatical and natural (complex sentences with commas, subordinate clauses), on varied topics.",
+ "sentences": [
+  {
+   "text": "Kecha kechqurun kuchli yomg'ir yog'gani sababli ertalab ko'chalar loy-balchiq bo'lib qolgan edi, shuning uchun bolalar rezina etiklarini kiyib, soyabonlarini ham o'zlari bilan olib, maktabga jo'nab ketishdi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_001",
+    "topic": "weather",
+    "word_count": 26,
+    "n_syllables": 69,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.13,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Buvim har yili kuz kelishi bilan bog'dagi olma va noklarni terib, ularning bir qismini qishga saqlab qo'yadi, qolganidan esa mazali murabbo tayyorlab, qo'shnilarimiz va qarindoshlarimizga ulashadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_002",
+    "topic": "family",
+    "word_count": 26,
+    "n_syllables": 68,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.13,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "O'qituvchimiz darsda suv uch xil holatda bo'lishi mumkinligini tushuntirib berganidan keyin, biz kichik guruhlarga bo'linib, muzni isitish orqali uning avval suyuqlikka, so'ngra bug'ga aylanishini o'z ko'zimiz bilan kuzatdik.",
+   "extra": {
+    "category": 9,
+    "id": "c09_003",
+    "topic": "school",
+    "word_count": 28,
+    "n_syllables": 75,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Samarqandga birinchi marta borgan sayyohlar Registon maydonidagi madrasalarning ulug'vorligini ko'rib hayratga tushishadi, chunki bu binolar bir necha asr oldin qurilgan bo'lsa ham, hozirgacha o'z go'zalligini yo'qotmagan.",
+   "extra": {
+    "category": 9,
+    "id": "c09_004",
+    "topic": "travel",
+    "word_count": 26,
+    "n_syllables": 74,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Onam palov damlayotganda avval go'shtni qizigan yog'da qovurib, keyin to'g'ralgan piyoz bilan sabzini qo'shib zirvak tayyorlaydi, oxirida esa yuvilgan guruchni bir tekis yoyib, qozonning qopqog'ini mahkam yopib qo'yadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_005",
+    "topic": "food",
+    "word_count": 28,
+    "n_syllables": 72,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Maktabimizning futbol jamoasi mavsum davomida tinmay mashq qilgani va o'yinchilar bir-birini yaxshi tushunishni o'rgangani tufayli, final o'yinida kuchli raqibni ishonchli tarzda mag'lub etib, shahar kubogini qo'lga kiritdi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_006",
+    "topic": "sport",
+    "word_count": 27,
+    "n_syllables": 76,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.09,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Hozirgi kunda ko'plab odamlar kommunal to'lovlarni telefon orqali amalga oshirishadi, chunki bu usul vaqtni tejaydi va navbatda turishga hojat qoldirmaydi, ammo keksa avlod vakillari hali ham bankka borishni afzal ko'rishadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_007",
+    "topic": "technology",
+    "word_count": 30,
+    "n_syllables": 78,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Bahor kelib, tog' etaklaridagi qorlar eriy boshlaganda, daryo va soylarda suv ko'payadi, qir-adirlar yam-yashil o'tlar bilan qoplanadi va cho'ponlar qo'y-qo'zilarini uzoqdagi yaylovlarga haydab chiqishga tayyorgarlik ko'ra boshlashadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_008",
+    "topic": "nature",
+    "word_count": 27,
+    "n_syllables": 78,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Yangi ishga kirgan yosh muhandis birinchi oylarda tajribali hamkasblaridan ko'p narsani o'rgandi, ular unga murakkab chizmalarni o'qishni, xatolarni o'z vaqtida topishni va loyiha muddatlarini to'g'ri rejalashtirishni sabr bilan o'rgatishdi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_009",
+    "topic": "work",
+    "word_count": 29,
+    "n_syllables": 81,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Navro'z bayrami kunlarida mahallamizda katta qozonlarda sumalak pishiriladi, ayollar tun bo'yi uni navbatma-navbat kavlab, qo'shiq aytishadi, bolalar esa ertalab birinchi bo'lib shirin sumalakdan tatib ko'rishni intiq kutishadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_010",
+    "topic": "culture",
+    "word_count": 27,
+    "n_syllables": 79,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.08,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Shifokorlar har kuni kamida yarim soat toza havoda yurishni, ko'proq sabzavot va meva iste'mol qilishni hamda kechasi yetarlicha uxlashni maslahat berishadi, chunki bu oddiy odatlar ko'plab kasalliklarning oldini olishga yordam beradi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_011",
+    "topic": "health",
+    "word_count": 31,
+    "n_syllables": 81,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.09,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Amir Temur davrida Samarqand nafaqat davlat poytaxti, balki ilm-fan va hunarmandchilik markazi ham bo'lgan, chunki o'sha paytda shaharga turli o'lkalardan mohir ustalar, me'morlar va olimlar olib kelingan, ular yaratgan obidalar esa bugungi kungacha shahar ko'rkiga ko'rk qo'shib turibdi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_012",
+    "topic": "history",
+    "word_count": 38,
+    "n_syllables": 94,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.09,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Mirzo Ulug'bek o'z rasadxonasida ko'p yillar davomida osmon jismlarini kuzatib, mingdan ortiq yulduzning o'rnini aniqlagan, u tuzgan jadvallar esa keyinchalik boshqa mamlakatlar olimlari tomonidan ham yuqori baholangan.",
+   "extra": {
+    "category": 9,
+    "id": "c09_013",
+    "topic": "science",
+    "word_count": 27,
+    "n_syllables": 76,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Ertalab ishga ketayotganimda avtobus odatdagidan kech kelgani va yo'lda katta tirbandlik bo'lgani sababli, ofisga deyarli yarim soat kechikib bordim, lekin rahbarim vaziyatni tushunib, menga hech narsa demadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_014",
+    "topic": "daily life",
+    "word_count": 27,
+    "n_syllables": 72,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.09,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Shahrimizda har yili bahorda o'tkaziladigan ko'kalamzorlashtirish tadbirida maktab o'quvchilari, talabalar va keksalar birgalikda yuzlab ko'chat o'tqazishadi, keyin esa yoz bo'yi ularni muntazam sug'orib, parvarish qilib borishadi, natijada bir necha yildan so'ng bo'm-bo'sh maydonlar o'rnida soya-salqin xiyobonlar paydo bo'ladi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_015",
+    "topic": "environment",
+    "word_count": 38,
+    "n_syllables": 111,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Kitob o'qishni yaxshi ko'radigan singlim har oy kutubxonadan kamida to'rtta kitob olib keladi va ularni o'qib bo'lgach, o'ziga eng yoqqan qahramonlar haqida kundaligiga qisqacha fikrlarini yozib qo'yadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_016",
+    "topic": "family",
+    "word_count": 27,
+    "n_syllables": 70,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Uzum yig'im-terimi boshlanishidan oldin bog'bonlar tokzorlardagi hosilni sinchiklab ko'zdan kechirishadi, savatlar va qutilarni tayyorlab qo'yishadi hamda ob-havo ma'lumotlarini kuzatib, terimni qaysi kundan boshlash qulayligini oldindan belgilab olishadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_017",
+    "topic": "agriculture",
+    "word_count": 27,
+    "n_syllables": 88,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Sun'iy intellekt texnologiyalari tez rivojlanayotgan bugungi kunda odamlar avvalo tanqidiy fikrlashni va ma'lumotlarning ishonchliligini tekshirishni o'rganishi kerak, aks holda internetdagi har qanday xabarga ko'r-ko'rona ishonish xavfi tobora ortib boradi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_018",
+    "topic": "technology",
+    "word_count": 29,
+    "n_syllables": 89,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Toshkentdan Buxoroga tezyurar poyezdda yo'l olganimizda, deraza ortida cho'zilib yotgan keng dalalar, kichik qishloqlar va uzoqdagi qumtepalarni tomosha qilib, vaqt qanday o'tib ketganini sezmay ham qoldik.",
+   "extra": {
+    "category": 9,
+    "id": "c09_019",
+    "topic": "travel",
+    "word_count": 26,
+    "n_syllables": 68,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.15,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Qish juda sovuq kelgan yili tog'li qishloqlarda qor shu qadar ko'p yog'diki, ba'zi yo'llar bir necha kun yopilib qoldi va aholi oziq-ovqat hamda yoqilg'ini oldindan g'amlab qo'yganidan xursand bo'ldi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_020",
+    "topic": "weather",
+    "word_count": 29,
+    "n_syllables": 63,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Universitetga kirish imtihonlariga tayyorlanayotgan akam kunduzi matematika va fizikadan masalalar yechar, kechqurun esa ingliz tilidan yangi so'zlar yodlab, bilimini sinash uchun o'tgan yillardagi test savollari ustida ishlardi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_021",
+    "topic": "school",
+    "word_count": 27,
+    "n_syllables": 82,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Marg'ilonlik hunarmandlar atlas tayyorlashda ipak iplarini avval tabiiy bo'yoqlar bilan bo'yab, so'ngra ularni dastgohda to'qishadi, shu sababli har bir mato o'ziga xos naqshi va yorqin ranglari bilan ajralib turadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_022",
+    "topic": "culture",
+    "word_count": 29,
+    "n_syllables": 72,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.09,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Tandirda non yopish uchun xamir kechqurun qorilib, tun bo'yi oshishi uchun iliq joyda qoldiriladi, ertalab esa undan dumaloq zuvalalar yasalib, ustiga kunjut sepiladi va ular qizigan tandir devoriga yopishtiriladi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_023",
+    "topic": "food",
+    "word_count": 29,
+    "n_syllables": 77,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.09,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Shaxmat to'garagiga qatnay boshlagan ukam dastlab ko'p yutqazgan bo'lsa ham, har bir mag'lubiyatdan keyin murabbiyi bilan xatolarini tahlil qilib borgani uchun, bir yil o'tib shahar musobaqasida faxrli uchinchi o'rinni egalladi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_024",
+    "topic": "sport",
+    "word_count": 30,
+    "n_syllables": 76,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Yangi olgan telefonim ikki kun o'tmasdan ishlamay qolgani uchun uni do'konga qaytarib olib bordim, sotuvchi esa u kafolat ostida ekanini aytib, uni hech qanday to'lovsiz yangisiga almashtirib berdi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_025",
+    "topic": "technology",
+    "word_count": 28,
+    "n_syllables": 70,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Orol dengizining so'nggi o'n yilliklar davomida tobora qurib borishi atrofdagi hududlarning iqlimiga jiddiy ta'sir ko'rsatgan, shuning uchun olimlar sho'rlangan yerlarni tiklash maqsadida qurg'oqchilikka chidamli butalar va saksovul ekishni tavsiya qilishmoqda.",
+   "extra": {
+    "category": 9,
+    "id": "c09_026",
+    "topic": "environment",
+    "word_count": 30,
+    "n_syllables": 87,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.12,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Opamning to'yiga tayyorgarlik ko'rish uchun bir oy oldin butun oila bo'lib yig'ildik, mehmonlar ro'yxatini tuzdik, dasturxon uchun taomlarni tanladik va uzoq shaharlarda yashaydigan qarindoshlarimizga taklifnomalarni o'z vaqtida yubordik.",
+   "extra": {
+    "category": 9,
+    "id": "c09_027",
+    "topic": "family",
+    "word_count": 28,
+    "n_syllables": 80,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Yorug'lik tovushga qaraganda ancha tez tarqalgani sababli, biz avval chaqmoq chaqnaganini ko'ramiz, momaqaldiroq gumburlashini esa bir necha soniyadan keyin eshitamiz va shu orqali bo'ron qanchalik uzoqda ekanini taxminan bilib olishimiz mumkin.",
+   "extra": {
+    "category": 9,
+    "id": "c09_028",
+    "topic": "science",
+    "word_count": 31,
+    "n_syllables": 86,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Yakshanba kunlari shahar bog'ida odam juda ko'p bo'ladi: kimdir velosiped haydaydi, kimdir ko'l bo'yida kitob o'qiydi, bolalar esa attraksionlarda aylanib, muzqaymoq yeb, ota-onalari bilan quvnoq vaqt o'tkazishadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_029",
+    "topic": "daily life",
+    "word_count": 27,
+    "n_syllables": 73,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.08,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Agar shifokor sizga antibiotik buyurgan bo'lsa, o'zingizni yaxshi his qila boshlaganingizda ham dori ichishni to'xtatmasdan, belgilangan davolash kursini oxirigacha davom ettirishingiz kerak, aks holda kasallik qaytadan kuchayishi mumkin.",
+   "extra": {
+    "category": 9,
+    "id": "c09_030",
+    "topic": "health",
+    "word_count": 28,
+    "n_syllables": 81,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Bolaligimda yozgi ta'tilni doim qishloqdagi bobomlarnikida o'tkazardim, u yerda erta tongda buvimga yordamlashib sigir sog'ishni, tushda ariqda cho'milishni, kechqurun esa so'rida yotib yulduzlarni sanashni juda yaxshi ko'rardim.",
+   "extra": {
+    "category": 9,
+    "id": "c09_031",
+    "topic": "family",
+    "word_count": 27,
+    "n_syllables": 78,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.09,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Bozorga borganimda sotuvchilar bilan savdolashishni unchalik uddalay olmayman, shuning uchun onam menga har safar ro'yxat tuzib berib, qaysi mahsulotni taxminan qancha narxda olish kerakligini oldindan tushuntirib qo'yadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_032",
+    "topic": "daily life",
+    "word_count": 27,
+    "n_syllables": 74,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.13,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Siz hech o'ylab ko'rganmisiz, nega kuz kelishi bilan ko'pchilik daraxtlarning barglari sarg'ayib to'kiladi, archa va qarag'ay kabi ignabargli daraxtlar esa qattiq sovuqlarda ham yam-yashil bo'lib turaveradi?",
+   "extra": {
+    "category": 9,
+    "id": "c09_033",
+    "topic": "nature",
+    "word_count": 26,
+    "n_syllables": 67,
+    "sentence_type": "interrogative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Pandemiya davrida ko'plab maktab va universitetlar masofaviy ta'limga o'tishga majbur bo'ldi, bu esa o'qituvchilardan yangi raqamli vositalarni qisqa vaqt ichida o'zlashtirishni va darslarni butunlay boshqacha tarzda tashkil etishni talab qildi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_034",
+    "topic": "school",
+    "word_count": 30,
+    "n_syllables": 83,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.12,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Bizning hovlimizda yashaydigan oppoq mushuk har kuni kechqurun ostonada o'tirib, otamning ishdan qaytishini kutadi va darvoza ochilishi bilan uning oyoqlariga suykalib, qorni ochligini bildirish uchun miyovlay boshlaydi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_035",
+    "topic": "daily life",
+    "word_count": 27,
+    "n_syllables": 76,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.14,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Xivadagi Ichan qal'a majmuasi baland loy devorlar bilan o'ralgan bo'lib, uning tor ko'chalari bo'ylab yurganingizda o'zingizni go'yo bir necha asr orqaga qaytib, qadimiy madrasalar va minoralar orasida sayr qilayotgandek his qilasiz.",
+   "extra": {
+    "category": 9,
+    "id": "c09_036",
+    "topic": "travel",
+    "word_count": 31,
+    "n_syllables": 80,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Loyiha muddati yaqinlashib qolgani sababli jamoamiz a'zolari bilan bir hafta davomida kechgacha ishladik va hamma o'z vazifasini mas'uliyat bilan bajargani tufayli, ishni belgilangan kundan bir kun oldin topshirishga muvaffaq bo'ldik.",
+   "extra": {
+    "category": 9,
+    "id": "c09_037",
+    "topic": "work",
+    "word_count": 30,
+    "n_syllables": 82,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Chet tilini o'rganayotgan odam xato qilishdan qo'rqmasligi kerak, chunki suhbat davomida yo'l qo'yilgan har bir kichik xato keyinchalik to'g'ri gapirishni o'rganishga yordam beradigan qimmatli tajriba bo'lib qoladi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_038",
+    "topic": "school",
+    "word_count": 27,
+    "n_syllables": 71,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Inson birinchi marta Oyga qadam qo'yganida butun dunyo bo'ylab millionlab odamlar bu voqeani televizor orqali hayajon bilan kuzatgan va o'sha kun, ko'pchilikning fikricha, fan va texnika tarixidagi eng muhim kunlardan biri sifatida xotiralarda qolgan.",
+   "extra": {
+    "category": 9,
+    "id": "c09_039",
+    "topic": "science",
+    "word_count": 34,
+    "n_syllables": 88,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.13,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Otam nafaqaga chiqqanidan keyin hovlining bir chetida kichik issiqxona qurib, u yerda pomidor, bodring va turli ko'katlar yetishtira boshladi, endi esa qishda ham dasturxonimizdan yangi uzilgan sabzavotlar arimaydi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_040",
+    "topic": "family",
+    "word_count": 28,
+    "n_syllables": 74,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Diplom ishini yozayotgan talaba kerakli manbalarni topish uchun bir necha hafta kutubxonada o'tirdi, eski jurnallarni varaqladi va ilmiy rahbari bilan maslahatlashib, tadqiqot rejasini qayta-qayta ko'rib chiqdi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_041",
+    "topic": "school",
+    "word_count": 26,
+    "n_syllables": 74,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Yozning eng issiq kunlarida suv tanqisligi sezila boshlagani uchun mahalla faollari xonadonma-xonadon yurib, aholini ekinlarni faqat kechqurun sug'orishga, quvurlardagi teshiklarni o'z vaqtida tuzatishga va suvni isrof qilmaslikka chaqirishdi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_042",
+    "topic": "environment",
+    "word_count": 28,
+    "n_syllables": 86,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Dutor chalishni o'rganmoqchi bo'lgan qizim har kuni maktabdan qaytgach bir soat mashq qiladi, ustozi esa unga avval oddiy kuylarni, so'ngra qadimiy maqom yo'llarini asta-sekin o'rgatib bormoqda.",
+   "extra": {
+    "category": 9,
+    "id": "c09_043",
+    "topic": "culture",
+    "word_count": 26,
+    "n_syllables": 63,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.09,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Haydovchilar qishda yo'llar muzlab qolganida tezlikni kamaytirishi, oldidagi mashinadan yetarlicha masofa saqlashi va keskin tormoz bermasligi lozim, chunki sirpanchiq yo'lda avtomobilni boshqarish odatdagidan ancha qiyinlashadi va kichik xato ham jiddiy oqibatlarga olib kelishi mumkin.",
+   "extra": {
+    "category": 9,
+    "id": "c09_044",
+    "topic": "transport",
+    "word_count": 34,
+    "n_syllables": 98,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Quyoshli kunlar ko'p bo'lgan hududlarda uylarning tomiga quyosh panellari o'rnatish tobora ommalashib bormoqda, chunki ular oilaning elektr energiyasiga ketadigan xarajatlarini sezilarli darajada kamaytiradi va atrof-muhitni ifloslantirmaydi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_045",
+    "topic": "technology",
+    "word_count": 26,
+    "n_syllables": 88,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.12,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Ko'p yillar oldin boshqa shaharga ko'chib ketgan maktabdoshim bilan yaqinda ijtimoiy tarmoq orqali qayta topishib, uzoq suhbatlashdik va keyingi yozda albatta uchrashib, eski ustozlarimizdan birga xabar olishga kelishib oldik.",
+   "extra": {
+    "category": 9,
+    "id": "c09_046",
+    "topic": "daily life",
+    "word_count": 29,
+    "n_syllables": 75,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Asalarilar gullardan nektar yig'ib, uni uyaga olib kelgach, quyuq va shirin asalga aylantiradi, shu bilan birga ular o'simliklarni changlatib, ko'plab meva va sabzavot ekinlarining hosildorligini oshirishga yordam beradi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_047",
+    "topic": "nature",
+    "word_count": 28,
+    "n_syllables": 77,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Dasturchi yangi ilovani foydalanuvchilarga taqdim etishdan oldin uni turli qurilmalarda sinab ko'radi, topilgan xatolarni tuzatadi va ilova sekin ishlamasligi hamda shaxsiy ma'lumotlarni xavfsiz saqlashi uchun kodni qayta tekshiradi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_048",
+    "topic": "technology",
+    "word_count": 28,
+    "n_syllables": 83,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.14,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Yangi yil arafasida shahar markazidagi maydon chiroqlar bilan bezatiladi, katta archa o'rnatiladi va kechqurun u yerga yig'ilgan odamlar musiqa tinglab, bir-birini kirib kelayotgan yil bilan tabriklab, tun yarmigacha sayr qilishadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_049",
+    "topic": "culture",
+    "word_count": 30,
+    "n_syllables": 80,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Chimyon tog'lari Toshkentdan unchalik uzoq bo'lmagani uchun dam olish kunlari ko'plab oilalar u yerga borib, qishda chang'i uchishadi, yozda esa salqin havoda piyoda sayr qilib, tog' daryolari bo'yida hordiq chiqarishadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_050",
+    "topic": "travel",
+    "word_count": 30,
+    "n_syllables": 74,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.12,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Iqtisodchilarning fikricha, har bir oila oylik daromadining kamida o'ndan bir qismini kutilmagan xarajatlar uchun chetga olib qo'yishi kerak, chunki bunday jamg'arma qiyin paytlarda qarz olishga ehtiyoj qoldirmaydi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_051",
+    "topic": "economy",
+    "word_count": 27,
+    "n_syllables": 72,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Teatrga birinchi marta borgan jiyanim spektakl davomida sahnadagi aktyorlarning har bir harakatini diqqat bilan kuzatib o'tirdi, tomosha tugagach esa uyga qaytguncha ko'rgan voqealari haqida to'xtovsiz gapirib bordi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_052",
+    "topic": "culture",
+    "word_count": 27,
+    "n_syllables": 75,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Ko'ngilli talabalar har shanba kuni shahar kasalxonasining bolalar bo'limiga borib, kichik bemorlarga ertak o'qib berishadi, ular bilan rasm chizishadi va shu tariqa ularning kayfiyatini ko'tarishga harakat qilishadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_053",
+    "topic": "health",
+    "word_count": 27,
+    "n_syllables": 76,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.14,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Qadimda Buyuk Ipak yo'li orqali Xitoydan G'arbga ipak, chinni va ziravorlar olib borilgan, karvonlar esa yo'l-yo'lakay O'rta Osiyo shaharlarida to'xtab, nafaqat savdo qilgan, balki turli xalqlarning bilim va urf-odatlarini ham tarqatgan.",
+   "extra": {
+    "category": 9,
+    "id": "c09_054",
+    "topic": "history",
+    "word_count": 31,
+    "n_syllables": 79,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Imtihon arafasida tong otguncha uxlamay dars qilish unchalik foydali emas, chunki charchagan miya yangi ma'lumotni yaxshi eslab qololmaydi va ertasi kuni odam diqqatini bir joyga jamlay olmay qiynaladi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_055",
+    "topic": "school",
+    "word_count": 28,
+    "n_syllables": 70,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Ob-havo ma'lumotlariga ko'ra, ertaga kunduzi osmon ochiq bo'lib, havo ancha isiydi, ammo kechga tomon shimoldan kuchli shamol esishi va ayrim tumanlarda qisqa muddatli yomg'ir yog'ishi kutilmoqda.",
+   "extra": {
+    "category": 9,
+    "id": "c09_056",
+    "topic": "weather",
+    "word_count": 26,
+    "n_syllables": 67,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "O'zbek xonadonlarida mehmon kelganda dasturxonga avval non, choy va shirinliklar qo'yiladi, so'ngra issiq taom tortiladi, mezbonlar esa mehmon o'zini uydagidek erkin his qilishi uchun barcha qulayliklarni yaratishga intilishadi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_057",
+    "topic": "culture",
+    "word_count": 28,
+    "n_syllables": 78,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.12,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Rishtonda yasalgan sopol idishlar moviy va yashil ranglardagi nafis naqshlari bilan ko'plab mamlakatlarda ham mashhur bo'lib, mahalliy kulollar bu nozik hunarning sirlarini asrlar davomida otadan o'g'ilga o'tkazib kelishgan.",
+   "extra": {
+    "category": 9,
+    "id": "c09_058",
+    "topic": "culture",
+    "word_count": 28,
+    "n_syllables": 73,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.1,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Oilaviy kengashda yangi uyga ko'chib o'tishni yozgacha kechiktirishga qaror qildik, chunki shunda bolalar o'quv yilini eski maktabda tugatib olishadi, biz esa ta'mirlash ishlarini shoshilmasdan, sifatli qilib bajarishga ulguramiz.",
+   "extra": {
+    "category": 9,
+    "id": "c09_059",
+    "topic": "family",
+    "word_count": 28,
+    "n_syllables": 79,
+    "sentence_type": "declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": []
+   }
+  },
+  {
+   "text": "Bobom bilan dam olish kuni tong saharda ko'l bo'yiga baliq oviga borganimizda, u menga qarmoqni qanday tashlashni, sabr bilan kutishni va tutilgan mayda baliqlarni yana suvga qo'yib yuborishni o'rgatdi.",
+   "extra": {
+    "category": 9,
+    "id": "c09_060",
+    "topic": "leisure",
+    "word_count": 29,
+    "n_syllables": 67,
+    "sentence_type": "interrogative_free_declarative",
+    "max_feruza_jaccard": 0.11,
+    "normalizer_flags": [],
+    "notes": "<local path removed>"
+   }
+  }
+ ]
+}

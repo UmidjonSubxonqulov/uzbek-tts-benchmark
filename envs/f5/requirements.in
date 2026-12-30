@@ -1,0 +1,40 @@
+# envs/f5 (Python 3.11): runtime of recipes/m6_f5 (F5-TTS v1 Base fine-tune for RQ3-F5).
+#
+# Installed by envs/f5/setup_env.sh in ONE uv call together with
+#   torch==2.14.1+cu132 torchaudio==2.11.1+cu132   (https://download.pytorch.org/whl/cu132, --index-strategy
+#   unsafe-best-match), constrained by envs/f5/requirements.lock (uv pip compile of this file, see its header).
+#
+# F5-TTS itself is NOT installed from PyPI. setup_env.sh fetches the source at commit
+# e37d1844d5f9d0aa3e8f83bdea4ca84728afe3ac (tag 1.2.0; its src/ is byte-identical to the PyPI f5-tts 1.2.0 wheel),
+# checks every file against recipes/m6_f5/f5tts_e37d184.sha256 and puts src/ on sys.path with a .pth file, as the
+# Matcha env does. vocos 0.1.0 and encodec 0.1.1 are installed with --no-deps and --require-hashes.
+#
+# Deliberately NOT installed (research notes docs/research/f5_notes.md A.2):
+#   torchcodec  (torchaudio.load/save would need it plus FFmpeg, which the cluster lacks; we read with soundfile)
+#   gradio, bitsandbytes, transformers, pydub, matplotlib, cached_path, hydra-core (only F5's CLIs/apps use them)
+#   wandb       (imported at module level by f5_tts.model.trainer; recipes/m6_f5/compat.py stubs it)
+#   flash-attn  (F5TTS_v1_Base uses attn_backend: torch, i.e. scaled_dot_product_attention)
+
+# imported by f5_tts.model.* (the only F5 package code the recipe uses)
+x-transformers==2.31.19
+ema-pytorch==0.8.3
+accelerate==1.16.0
+torchdiffeq==0.2.5
+datasets==5.2.0
+librosa==0.11.0
+safetensors==0.8.0
+rjieba==0.2.2
+pypinyin==0.55.0
+tqdm
+
+# imported by vocos 0.1.0 / encodec 0.1.1 (installed --no-deps)
+einops
+huggingface_hub
+pyyaml
+scipy
+
+# recipe (prepare, synth, tests)
+numpy
+soundfile
+soxr
+pytest

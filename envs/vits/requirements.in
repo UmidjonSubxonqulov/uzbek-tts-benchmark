@@ -1,0 +1,30 @@
+# envs/vits: the RQ2 pair M3 (VITS from scratch) / M5 (MMS-VITS fine-tune). Python 3.11 on the cluster.
+# Installed by envs/vits/setup_env.sh in ONE uv call, so torch and the rest are resolved together:
+#   uv pip install -p envs/vits/.venv/bin/python --index-strategy unsafe-best-match \
+#     --extra-index-url https://download.pytorch.org/whl/cu132 "torch==2.14.1+cu132" -r envs/vits/requirements.in
+# torch 2.14.1+cu132 is the cluster's known-good build (CONTRACTS 0); transformers 4.46.3 needs no older torch
+# (checked: import, VitsModel inference, save/from_pretrained round trip and the full training loop of
+# recipes/m3m5_vits on torch 2.14.1). torchaudio is not needed (nothing here imports it).
+# finetune-hf-vits itself is NOT installed: the needed files are pinned copies in third_party/finetune_hf_vits
+# (commit 6f3f51f, PATCHES.md). Its requirements.txt also lists datasets, accelerate, matplotlib and wandb; the
+# recipe uses none of them (README section 5: our own index instead of datasets.map, plain torch AMP instead of
+# accelerate, no plots, no trackers but TensorBoard).
+# The resolved set is frozen to envs/vits/requirements.lock by setup_env.sh.
+
+transformers==4.46.3          # < 5: the copied VitsConfig relies on PretrainedConfig.pad_token_id (D-013)
+tokenizers==0.20.3            # transformers 4.46.3 needs >= 0.20, < 0.21
+huggingface-hub==0.36.2       # < 1.0 for transformers 4.46.3; `download` uses hf_hub_download with a revision
+safetensors==0.8.0
+numpy==1.26.4                 # the same numpy as envs/matcha; the prebuilt glow-tts MAS .so needs the 1.x C-API
+soundfile==0.13.1             # wav I/O (no FFmpeg on the cluster)
+tensorboard==2.20.0           # SummaryWriter (scalars, audio, alignment images)
+pillow==13.0.0                # torch.utils.tensorboard add_image needs PIL; tensorboard 2.20.0 already requires it, pinned here for the lock
+tqdm==4.67.1
+pyyaml==6.0.2
+
+# --- build-only: the Cython MAS of finetune-hf-vits, built into the venv by setup_env.sh ---
+cython==0.29.35               # the version envs/matcha builds with (resolves on py3.11 on the cluster)
+setuptools==78.1.0
+
+# --- tests on the cluster ---
+pytest==8.4.2

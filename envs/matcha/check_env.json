@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-11-27T01:58:20+00:00",
+  "matcha_root": "<repo-root>/envs/matcha/src/Matcha-TTS",
+  "matcha_version": "0.0.7.2",
+  "matcha_commit": "289ef5157814b567400e26ed43b4d708d06a5cf6",
+  "matcha_commit_expected": "289ef5157814b567400e26ed43b4d708d06a5cf6",
+  "matcha_commit_verified": true,
+  "mas_impl": "cython",
+  "import matcha.models.matcha_tts": "ok",
+  "import matcha.data.text_mel_datamodule": "ok",
+  "import matcha.hifigan.denoiser": "ok",
+  "import recipes.m4_matcha.data": "ok",
+  "import recipes.m4_matcha.callbacks": "ok",
+  "matcha.text": "benchmark token stub (espeak not used)",
+  "torch": "2.14.1+cu132",
+  "cuda_build": "13.2",
+  "cuda_available": true,
+  "lightning": "2.6.6",
+  "mel_identical_to_installed_matcha": true,
+  "vocab_sizes": {
+    "A": 39,
+    "B": 40,
+    "C": 41
+  }
+}

@@ -1,0 +1,1657 @@
+{
+ "key": "c01_okina",
+ "n": 100,
+ "desc": "Category 1: words with o' and g' occur often (each sentence has >= 3 tokens containing o' or g'; e.g. o'g'il, bog', to'g'ri, o'qituvchi, g'alaba, so'z, yo'l, tog').",
+ "sentences": [
+  {
+   "text": "O'g'lim bugun maktabdan ko'tarinki kayfiyatda qaytib, o'qituvchisi uni maqtaganini aytdi.",
+   "extra": {
+    "id": "c01_001",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "O'g'lim",
+     "ko'tarinki",
+     "o'qituvchisi"
+    ]
+   }
+  },
+  {
+   "text": "Tog' yo'li juda tor bo'lgani uchun haydovchi mashinani ehtiyotkorlik bilan boshqardi.",
+   "extra": {
+    "id": "c01_002",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Tog'",
+     "yo'li",
+     "bo'lgani"
+    ]
+   }
+  },
+  {
+   "text": "Bog'imizdagi o'rik va olma daraxtlari bu yil ko'klamda erta gulladi.",
+   "extra": {
+    "id": "c01_003",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Bog'imizdagi",
+     "o'rik",
+     "ko'klamda"
+    ]
+   }
+  },
+  {
+   "text": "To'g'ri javobni topgan o'quvchiga o'qituvchi kitob sovg'a qildi.",
+   "extra": {
+    "id": "c01_004",
+    "category": 1,
+    "topic": "school",
+    "sentence_type": "statement",
+    "n_words": 8,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "To'g'ri",
+     "o'quvchiga",
+     "o'qituvchi",
+     "sovg'a"
+    ]
+   }
+  },
+  {
+   "text": "Qishloqdagi o'rmon yonida katta ko'l bor, unda o'rdaklar suzib yuradi.",
+   "extra": {
+    "id": "c01_005",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "o'rmon",
+     "ko'l",
+     "o'rdaklar"
+    ]
+   }
+  },
+  {
+   "text": "Bobom yoshligida tog'da qo'y boqqanini ko'p gapirib beradi.",
+   "extra": {
+    "id": "c01_006",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 8,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "tog'da",
+     "qo'y",
+     "ko'p"
+    ]
+   }
+  },
+  {
+   "text": "Futbol jamoamiz final o'yinida g'alaba qozonib, kubokni qo'lga kiritdi.",
+   "extra": {
+    "id": "c01_007",
+    "category": 1,
+    "topic": "sport",
+    "sentence_type": "statement",
+    "n_words": 9,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "o'yinida",
+     "g'alaba",
+     "qo'lga"
+    ]
+   }
+  },
+  {
+   "text": "Bu so'zning ma'nosini lug'atdan qidirib ko'ring.",
+   "extra": {
+    "id": "c01_008",
+    "category": 1,
+    "topic": "school",
+    "sentence_type": "imperative",
+    "n_words": 6,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "so'zning",
+     "lug'atdan",
+     "ko'ring"
+    ]
+   }
+  },
+  {
+   "text": "Onam bozordan go'sht, sabzi va bir bog' ko'kat olib keldi.",
+   "extra": {
+    "id": "c01_009",
+    "category": 1,
+    "topic": "food",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "go'sht",
+     "bog'",
+     "ko'kat"
+    ]
+   }
+  },
+  {
+   "text": "Qishda tog' cho'qqilarini qalin qor qoplaydi va ba'zi yo'llar yopilib qoladi.",
+   "extra": {
+    "id": "c01_010",
+    "category": 1,
+    "topic": "weather",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "tog'",
+     "cho'qqilarini",
+     "yo'llar"
+    ]
+   }
+  },
+  {
+   "text": "O'zbekistonda o'stiriladigan qovun va uzum o'zining shirinligi bilan chet elliklarni ham hayratda qoldiradi.",
+   "extra": {
+    "id": "c01_011",
+    "category": 1,
+    "topic": "food",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "O'zbekistonda",
+     "o'stiriladigan",
+     "o'zining"
+    ]
+   }
+  },
+  {
+   "text": "Do'stim menga o'zi to'qigan jun qo'lqop sovg'a qildi.",
+   "extra": {
+    "id": "c01_012",
+    "category": 1,
+    "topic": "daily",
+    "sentence_type": "statement",
+    "n_words": 8,
+    "n_og_tokens": 5,
+    "og_tokens": [
+     "Do'stim",
+     "o'zi",
+     "to'qigan",
+     "qo'lqop",
+     "sovg'a"
+    ]
+   }
+  },
+  {
+   "text": "Ertalab qo'ng'iroq chalinishi bilan o'quvchilar sinfga kirib, o'z joylariga o'tirishdi.",
+   "extra": {
+    "id": "c01_013",
+    "category": 1,
+    "topic": "school",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "qo'ng'iroq",
+     "o'quvchilar",
+     "o'z",
+     "o'tirishdi"
+    ]
+   }
+  },
+  {
+   "text": "Yomg'ir to'xtagach, osmonda kamalak ko'rindi.",
+   "extra": {
+    "id": "c01_014",
+    "category": 1,
+    "topic": "weather",
+    "sentence_type": "statement",
+    "n_words": 5,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Yomg'ir",
+     "to'xtagach",
+     "ko'rindi"
+    ]
+   }
+  },
+  {
+   "text": "Bog'bon ko'chatlarni o'tqazishdan oldin tuproqni yumshatib oldi.",
+   "extra": {
+    "id": "c01_015",
+    "category": 1,
+    "topic": "work",
+    "sentence_type": "statement",
+    "n_words": 7,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Bog'bon",
+     "ko'chatlarni",
+     "o'tqazishdan"
+    ]
+   }
+  },
+  {
+   "text": "Samarqand Registonidagi madrasalarning go'zal koshinlarini ko'rish uchun har yili ko'plab sayyohlar keladi.",
+   "extra": {
+    "id": "c01_016",
+    "category": 1,
+    "topic": "culture",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "go'zal",
+     "ko'rish",
+     "ko'plab"
+    ]
+   }
+  },
+  {
+   "text": "Yozgi ta'tilda oilamiz bilan tog'li qishloqqa borib, har kuni kechqurun buloq bo'yida o'tirib suhbatlashdik.",
+   "extra": {
+    "id": "c01_017",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "statement",
+    "n_words": 14,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "tog'li",
+     "bo'yida",
+     "o'tirib"
+    ]
+   }
+  },
+  {
+   "text": "Mahalladagi o'g'il bolalar hovlida to'p o'ynab, quvnoq kulishardi.",
+   "extra": {
+    "id": "c01_018",
+    "category": 1,
+    "topic": "daily",
+    "sentence_type": "statement",
+    "n_words": 8,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "o'g'il",
+     "to'p",
+     "o'ynab"
+    ]
+   }
+  },
+  {
+   "text": "G'arbdan esgan kuchli shamol ko'ldagi to'lqinlarni baland ko'tardi.",
+   "extra": {
+    "id": "c01_019",
+    "category": 1,
+    "topic": "weather",
+    "sentence_type": "statement",
+    "n_words": 8,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "G'arbdan",
+     "ko'ldagi",
+     "to'lqinlarni",
+     "ko'tardi"
+    ]
+   }
+  },
+  {
+   "text": "Qo'g'irchoq teatrida bolalar uchun tulki va bo'ri haqidagi ertak ko'rsatildi.",
+   "extra": {
+    "id": "c01_020",
+    "category": 1,
+    "topic": "culture",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Qo'g'irchoq",
+     "bo'ri",
+     "ko'rsatildi"
+    ]
+   }
+  },
+  {
+   "text": "Dadam yog'ochdan qushlar uchun kichik uycha yasab, uni bog'dagi baland daraxtga osib qo'ydi.",
+   "extra": {
+    "id": "c01_021",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "yog'ochdan",
+     "bog'dagi",
+     "qo'ydi"
+    ]
+   }
+  },
+  {
+   "text": "Tong otishi bilan qo'shnining xo'rozi baland ovozda qichqirib, hammani uyg'otdi.",
+   "extra": {
+    "id": "c01_022",
+    "category": 1,
+    "topic": "daily",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "qo'shnining",
+     "xo'rozi",
+     "uyg'otdi"
+    ]
+   }
+  },
+  {
+   "text": "Sog'lom bo'lish uchun to'g'ri ovqatlanish va ko'p harakat qilish kerak.",
+   "extra": {
+    "id": "c01_023",
+    "category": 1,
+    "topic": "health",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "Sog'lom",
+     "bo'lish",
+     "to'g'ri",
+     "ko'p"
+    ]
+   }
+  },
+  {
+   "text": "Shifokor tomog'i og'riyotgan bemorga ko'proq iliq suv ichishni tavsiya qildi.",
+   "extra": {
+    "id": "c01_024",
+    "category": 1,
+    "topic": "health",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "tomog'i",
+     "og'riyotgan",
+     "ko'proq"
+    ]
+   }
+  },
+  {
+   "text": "Mashhur qo'shiqchi sahnaga chiqishi bilan zal gulduros olqishlarga to'ldi, hamma o'rnidan turdi.",
+   "extra": {
+    "id": "c01_025",
+    "category": 1,
+    "topic": "culture",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "qo'shiqchi",
+     "to'ldi",
+     "o'rnidan"
+    ]
+   }
+  },
+  {
+   "text": "Bahorda dehqonlar yerni haydab, g'o'za va makkajo'xori ekishga tayyorgarlik ko'rishadi.",
+   "extra": {
+    "id": "c01_026",
+    "category": 1,
+    "topic": "work",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "g'o'za",
+     "makkajo'xori",
+     "ko'rishadi"
+    ]
+   }
+  },
+  {
+   "text": "Buvim nevarasining to'yi uchun o'z qo'li bilan o'nlab xil shirinlik pishirdi.",
+   "extra": {
+    "id": "c01_027",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "to'yi",
+     "o'z",
+     "qo'li",
+     "o'nlab"
+    ]
+   }
+  },
+  {
+   "text": "Toshkentdan Buxoroga tezyurar poyezdda borganimizda, yo'l bo'yi derazadan cho'l manzaralarini tomosha qildik.",
+   "extra": {
+    "id": "c01_028",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "yo'l",
+     "bo'yi",
+     "cho'l"
+    ]
+   }
+  },
+  {
+   "text": "O'tgan hafta biz muzeyga bordik va qadimiy qo'lyozmalarni ko'rdik.",
+   "extra": {
+    "id": "c01_029",
+    "category": 1,
+    "topic": "culture",
+    "sentence_type": "statement",
+    "n_words": 9,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "O'tgan",
+     "qo'lyozmalarni",
+     "ko'rdik"
+    ]
+   }
+  },
+  {
+   "text": "Kichkina qizim bog'chada chizgan rasmini menga ko'rsatib, uni devorga osib qo'yishimni so'radi.",
+   "extra": {
+    "id": "c01_030",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "bog'chada",
+     "ko'rsatib",
+     "qo'yishimni",
+     "so'radi"
+    ]
+   }
+  },
+  {
+   "text": "O'zbek tilidagi ko'plab so'zlar qadimgi turkiy tildan meros bo'lib qolgan.",
+   "extra": {
+    "id": "c01_031",
+    "category": 1,
+    "topic": "language",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "O'zbek",
+     "ko'plab",
+     "so'zlar",
+     "bo'lib"
+    ]
+   }
+  },
+  {
+   "text": "Qishki o'rmonda sayr qilganimizda qor ustida bo'rining izlarini ko'rib qoldik.",
+   "extra": {
+    "id": "c01_032",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "o'rmonda",
+     "bo'rining",
+     "ko'rib"
+    ]
+   }
+  },
+  {
+   "text": "Kuzda yovvoyi g'ozlar to'da bo'lib janubga uchib ketadi.",
+   "extra": {
+    "id": "c01_033",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 8,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "g'ozlar",
+     "to'da",
+     "bo'lib"
+    ]
+   }
+  },
+  {
+   "text": "Nonvoy tandirdan uzgan issiq nonlarning xushbo'y hidi butun ko'chaga taralib, o'tkinchilarni to'xtatib qo'ydi.",
+   "extra": {
+    "id": "c01_034",
+    "category": 1,
+    "topic": "food",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 5,
+    "og_tokens": [
+     "xushbo'y",
+     "ko'chaga",
+     "o'tkinchilarni",
+     "to'xtatib",
+     "qo'ydi"
+    ]
+   }
+  },
+  {
+   "text": "To'rt yoshli o'g'lim alifboni yod olib, endi so'zlarni bo'g'inlab o'qishga harakat qilmoqda.",
+   "extra": {
+    "id": "c01_035",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 5,
+    "og_tokens": [
+     "To'rt",
+     "o'g'lim",
+     "so'zlarni",
+     "bo'g'inlab",
+     "o'qishga"
+    ]
+   }
+  },
+  {
+   "text": "Bu kitobni o'zingiz o'qib bo'lgach, menga ham bir haftaga berib tura olasizmi?",
+   "extra": {
+    "id": "c01_036",
+    "category": 1,
+    "topic": "daily",
+    "sentence_type": "question",
+    "n_words": 12,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "o'zingiz",
+     "o'qib",
+     "bo'lgach"
+    ]
+   }
+  },
+  {
+   "text": "Orol dengizining qurishi atrofdagi ko'plab qishloqlar hayotiga og'ir ta'sir ko'rsatdi.",
+   "extra": {
+    "id": "c01_037",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "ko'plab",
+     "og'ir",
+     "ko'rsatdi"
+    ]
+   }
+  },
+  {
+   "text": "Mehmonlar kelishidan oldin uyni yig'ishtirib, dasturxonga o'rik qoqi, mayiz va yong'oq qo'ydik.",
+   "extra": {
+    "id": "c01_038",
+    "category": 1,
+    "topic": "food",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "yig'ishtirib",
+     "o'rik",
+     "yong'oq",
+     "qo'ydik"
+    ]
+   }
+  },
+  {
+   "text": "Qo'qon shahrining qadimiy ko'chalari va go'zal saroyi sayyohlarni o'ziga jalb qiladi.",
+   "extra": {
+    "id": "c01_039",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "Qo'qon",
+     "ko'chalari",
+     "go'zal",
+     "o'ziga"
+    ]
+   }
+  },
+  {
+   "text": "Farg'ona vodiysi uch tomondan tog'lar bilan o'ralgan unumdor o'lka hisoblanadi.",
+   "extra": {
+    "id": "c01_040",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "Farg'ona",
+     "tog'lar",
+     "o'ralgan",
+     "o'lka"
+    ]
+   }
+  },
+  {
+   "text": "Yozning issiq kunida bog'dagi tut soyasida o'tirib, ko'k choy ichish naqadar yoqimli!",
+   "extra": {
+    "id": "c01_041",
+    "category": 1,
+    "topic": "daily",
+    "sentence_type": "exclamation",
+    "n_words": 12,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "bog'dagi",
+     "o'tirib",
+     "ko'k"
+    ]
+   }
+  },
+  {
+   "text": "Hujumchi to'pni o'ng oyog'i bilan kuchli tepib, darvozaning yuqori burchagiga yo'lladi.",
+   "extra": {
+    "id": "c01_042",
+    "category": 1,
+    "topic": "sport",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "to'pni",
+     "o'ng",
+     "oyog'i",
+     "yo'lladi"
+    ]
+   }
+  },
+  {
+   "text": "Oyimning qo'lida pishgan palovning ta'mini hech narsaga o'xshatib bo'lmaydi.",
+   "extra": {
+    "id": "c01_043",
+    "category": 1,
+    "topic": "food",
+    "sentence_type": "statement",
+    "n_words": 9,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "qo'lida",
+     "o'xshatib",
+     "bo'lmaydi"
+    ]
+   }
+  },
+  {
+   "text": "Qishga tayyorgarlik ko'rayotgan bobom hovlida o'tin yorib, ularni devor yoniga taxlab qo'ydi.",
+   "extra": {
+    "id": "c01_044",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "ko'rayotgan",
+     "o'tin",
+     "qo'ydi"
+    ]
+   }
+  },
+  {
+   "text": "Xalqaro kosmik stansiyadagi olimlar vaznsizlik sharoitida o'simliklar qanday o'sishini o'rganishmoqda.",
+   "extra": {
+    "id": "c01_045",
+    "category": 1,
+    "topic": "science",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "o'simliklar",
+     "o'sishini",
+     "o'rganishmoqda"
+    ]
+   }
+  },
+  {
+   "text": "Mirzo Ulug'bek o'z rasadxonasida mingdan ortiq yulduzning o'rnini katta aniqlik bilan belgilab chiqqan.",
+   "extra": {
+    "id": "c01_046",
+    "category": 1,
+    "topic": "science",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Ulug'bek",
+     "o'z",
+     "o'rnini"
+    ]
+   }
+  },
+  {
+   "text": "Alisher Navoiy o'zbek mumtoz adabiyotining asoschisi bo'lib, uning g'azallari hozir ham sevib o'qiladi.",
+   "extra": {
+    "id": "c01_047",
+    "category": 1,
+    "topic": "culture",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "o'zbek",
+     "bo'lib",
+     "g'azallari",
+     "o'qiladi"
+    ]
+   }
+  },
+  {
+   "text": "Kecha kechqurun qo'ng'iroq qilganingizda telefonim o'chiq edi, uzr so'rayman.",
+   "extra": {
+    "id": "c01_048",
+    "category": 1,
+    "topic": "technology",
+    "sentence_type": "statement",
+    "n_words": 9,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "qo'ng'iroq",
+     "o'chiq",
+     "so'rayman"
+    ]
+   }
+  },
+  {
+   "text": "Bug'doy unidan tayyorlangan non o'zbek dasturxonining ko'rki hisoblanadi.",
+   "extra": {
+    "id": "c01_049",
+    "category": 1,
+    "topic": "food",
+    "sentence_type": "statement",
+    "n_words": 8,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Bug'doy",
+     "o'zbek",
+     "ko'rki"
+    ]
+   }
+  },
+  {
+   "text": "Daryoning o'ng qirg'og'ida baland qoyalar qad ko'tarib turibdi.",
+   "extra": {
+    "id": "c01_050",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 8,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "o'ng",
+     "qirg'og'ida",
+     "ko'tarib"
+    ]
+   }
+  },
+  {
+   "text": "Qo'shni qishloqqa boradigan yo'l loy bo'lib, mashinalar zo'rg'a yurdi.",
+   "extra": {
+    "id": "c01_051",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "statement",
+    "n_words": 9,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "Qo'shni",
+     "yo'l",
+     "bo'lib",
+     "zo'rg'a"
+    ]
+   }
+  },
+  {
+   "text": "Talabalar biologiya darsida piyoz po'stining hujayralarini mikroskop ostida ko'zdan kechirib, ularning tuzilishini o'rganishdi.",
+   "extra": {
+    "id": "c01_052",
+    "category": 1,
+    "topic": "science",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "po'stining",
+     "ko'zdan",
+     "o'rganishdi"
+    ]
+   }
+  },
+  {
+   "text": "Bugungi kunda ko'pchilik yoshlar chet tillarini o'rganib, xorijdagi oliygohlarda o'qishni orzu qiladi.",
+   "extra": {
+    "id": "c01_053",
+    "category": 1,
+    "topic": "school",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "ko'pchilik",
+     "o'rganib",
+     "o'qishni"
+    ]
+   }
+  },
+  {
+   "text": "Uzoq yo'ldan charchab kelgan mehmonga avval issiq sho'rva, so'ng ko'k choy tortildi.",
+   "extra": {
+    "id": "c01_054",
+    "category": 1,
+    "topic": "food",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "yo'ldan",
+     "sho'rva",
+     "so'ng",
+     "ko'k"
+    ]
+   }
+  },
+  {
+   "text": "Kuz kirishi bilan bog'dagi daraxtlarning barglari sarg'ayib, birin-ketin to'kila boshladi.",
+   "extra": {
+    "id": "c01_055",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "bog'dagi",
+     "sarg'ayib",
+     "to'kila"
+    ]
+   }
+  },
+  {
+   "text": "Sinfdoshlarim bilan planetariyga borib, osmondagi yulduz turkumlarini ko'rdik va ular haqida ko'p narsa o'rgandik.",
+   "extra": {
+    "id": "c01_056",
+    "category": 1,
+    "topic": "science",
+    "sentence_type": "statement",
+    "n_words": 14,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "ko'rdik",
+     "ko'p",
+     "o'rgandik"
+    ]
+   }
+  },
+  {
+   "text": "G'ijduvon kulollari yasagan sopol tovoqlar o'zining jigarrang naqshlari bilan ko'zni quvontiradi.",
+   "extra": {
+    "id": "c01_057",
+    "category": 1,
+    "topic": "culture",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "G'ijduvon",
+     "o'zining",
+     "ko'zni"
+    ]
+   }
+  },
+  {
+   "text": "To'qqizinchi sinf o'quvchilari matematika olimpiadasida g'olib bo'lishdi.",
+   "extra": {
+    "id": "c01_058",
+    "category": 1,
+    "topic": "school",
+    "sentence_type": "statement",
+    "n_words": 7,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "To'qqizinchi",
+     "o'quvchilari",
+     "g'olib",
+     "bo'lishdi"
+    ]
+   }
+  },
+  {
+   "text": "Qirg'iziston va Tojikiston O'zbekistonning qo'shni davlatlaridir.",
+   "extra": {
+    "id": "c01_059",
+    "category": 1,
+    "topic": "geography",
+    "sentence_type": "statement",
+    "n_words": 6,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Qirg'iziston",
+     "O'zbekistonning",
+     "qo'shni"
+    ]
+   }
+  },
+  {
+   "text": "Bulbulning yoqimli sayrashi tun bo'yi bog'dan eshitilib, hammaning ko'nglini ko'tardi.",
+   "extra": {
+    "id": "c01_060",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "bo'yi",
+     "bog'dan",
+     "ko'nglini",
+     "ko'tardi"
+    ]
+   }
+  },
+  {
+   "text": "Dadam menga velosiped haydashni o'rgatganida, avvaliga ko'p yiqildim, lekin tez orada o'zim hayday oladigan bo'ldim.",
+   "extra": {
+    "id": "c01_061",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 15,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "o'rgatganida",
+     "ko'p",
+     "o'zim",
+     "bo'ldim"
+    ]
+   }
+  },
+  {
+   "text": "Oshpaz qo'y go'shtini mayda to'g'rab, qozondagi qizigan yog'ga soldi.",
+   "extra": {
+    "id": "c01_062",
+    "category": 1,
+    "topic": "food",
+    "sentence_type": "statement",
+    "n_words": 9,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "qo'y",
+     "go'shtini",
+     "to'g'rab",
+     "yog'ga"
+    ]
+   }
+  },
+  {
+   "text": "Shaharga tushgan kunlari u albatta kitob do'koniga kirib, yangi chiqqan she'riy to'plamlarni varaqlab ko'radi.",
+   "extra": {
+    "id": "c01_063",
+    "category": 1,
+    "topic": "culture",
+    "sentence_type": "statement",
+    "n_words": 14,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "do'koniga",
+     "to'plamlarni",
+     "ko'radi"
+    ]
+   }
+  },
+  {
+   "text": "Kurash qadimdan o'zbek to'ylarida o'tkaziladigan musobaqa bo'lib, hozir u xalqaro sport turiga aylangan.",
+   "extra": {
+    "id": "c01_064",
+    "category": 1,
+    "topic": "sport",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "o'zbek",
+     "to'ylarida",
+     "o'tkaziladigan",
+     "bo'lib"
+    ]
+   }
+  },
+  {
+   "text": "Jazirama yoz kunlarida ko'chalarda muzqaymoq va sovuq sharbat sotadigan do'konchalar ko'payadi.",
+   "extra": {
+    "id": "c01_065",
+    "category": 1,
+    "topic": "weather",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "ko'chalarda",
+     "do'konchalar",
+     "ko'payadi"
+    ]
+   }
+  },
+  {
+   "text": "Yo'llarda tirbandlik bo'lishiga qaramay, taksi haydovchisi bizni aeroportga o'z vaqtida yetkazdi.",
+   "extra": {
+    "id": "c01_066",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Yo'llarda",
+     "bo'lishiga",
+     "o'z"
+    ]
+   }
+  },
+  {
+   "text": "Uch kundan beri yo'qolgan mushugimiz qo'shnilarning tomida yurgan ekan, bugun o'z-o'zidan uyga qaytib keldi.",
+   "extra": {
+    "id": "c01_067",
+    "category": 1,
+    "topic": "daily",
+    "sentence_type": "statement",
+    "n_words": 14,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "yo'qolgan",
+     "qo'shnilarning",
+     "o'z-o'zidan"
+    ]
+   }
+  },
+  {
+   "text": "Ertaga erta tongda yo'lga chiqamiz, shuning uchun bugun barcha narsalarni yig'ib qo'yinglar.",
+   "extra": {
+    "id": "c01_068",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "imperative",
+    "n_words": 12,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "yo'lga",
+     "yig'ib",
+     "qo'yinglar"
+    ]
+   }
+  },
+  {
+   "text": "O'rmondagi yo'lak bo'ylab yurganimizda daraxtlardagi qushlarning chug'urlashi eshitildi.",
+   "extra": {
+    "id": "c01_069",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 8,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "O'rmondagi",
+     "yo'lak",
+     "bo'ylab",
+     "chug'urlashi"
+    ]
+   }
+  },
+  {
+   "text": "Boshqa shaharda o'qiy boshlaganimga bir yil bo'ldi, ota-onamni juda sog'inyapman.",
+   "extra": {
+    "id": "c01_070",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "o'qiy",
+     "bo'ldi",
+     "sog'inyapman"
+    ]
+   }
+  },
+  {
+   "text": "Kechirasiz, temir yo'l vokzaliga qaysi ko'cha orqali borsam yaqinroq bo'ladi?",
+   "extra": {
+    "id": "c01_071",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "question",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "yo'l",
+     "ko'cha",
+     "bo'ladi"
+    ]
+   }
+  },
+  {
+   "text": "Bugun o'g'lingiz maktabga kelmadi, sog'ligi yaxshimi yoki biror joyi og'riyaptimi?",
+   "extra": {
+    "id": "c01_072",
+    "category": 1,
+    "topic": "school",
+    "sentence_type": "question",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "o'g'lingiz",
+     "sog'ligi",
+     "og'riyaptimi"
+    ]
+   }
+  },
+  {
+   "text": "Qo'lingizdagi go'zal guldastani kimga sovg'a qilmoqchisiz?",
+   "extra": {
+    "id": "c01_073",
+    "category": 1,
+    "topic": "daily",
+    "sentence_type": "question",
+    "n_words": 6,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Qo'lingizdagi",
+     "go'zal",
+     "sovg'a"
+    ]
+   }
+  },
+  {
+   "text": "Siz hech qachon tog' cho'qqisiga chiqib, quyosh chiqishini ko'rganmisiz?",
+   "extra": {
+    "id": "c01_074",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "question",
+    "n_words": 9,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "tog'",
+     "cho'qqisiga",
+     "ko'rganmisiz"
+    ]
+   }
+  },
+  {
+   "text": "Qanday qilib bu og'ir yukni yolg'iz o'zingiz ko'tardingiz?",
+   "extra": {
+    "id": "c01_075",
+    "category": 1,
+    "topic": "daily",
+    "sentence_type": "question",
+    "n_words": 8,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "og'ir",
+     "yolg'iz",
+     "o'zingiz",
+     "ko'tardingiz"
+    ]
+   }
+  },
+  {
+   "text": "Ko'chani kesib o'tishdan oldin chap va o'ng tomonga qarang.",
+   "extra": {
+    "id": "c01_076",
+    "category": 1,
+    "topic": "daily",
+    "sentence_type": "imperative",
+    "n_words": 9,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Ko'chani",
+     "o'tishdan",
+     "o'ng"
+    ]
+   }
+  },
+  {
+   "text": "Ovqatdan oldin qo'lingizni sovunlab yuving, so'ng dasturxon atrofiga o'tiring.",
+   "extra": {
+    "id": "c01_077",
+    "category": 1,
+    "topic": "health",
+    "sentence_type": "imperative",
+    "n_words": 9,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "qo'lingizni",
+     "so'ng",
+     "o'tiring"
+    ]
+   }
+  },
+  {
+   "text": "Qanday go'zal manzara, tog'lar bulutlarga tegib turganga o'xshaydi!",
+   "extra": {
+    "id": "c01_078",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "exclamation",
+    "n_words": 8,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "go'zal",
+     "tog'lar",
+     "o'xshaydi"
+    ]
+   }
+  },
+  {
+   "text": "Bu yilgi hosil zo'r bo'ldi, bog'dagi olma shoxlari mevaning og'irligidan egilib qolibdi!",
+   "extra": {
+    "id": "c01_079",
+    "category": 1,
+    "topic": "work",
+    "sentence_type": "exclamation",
+    "n_words": 12,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "zo'r",
+     "bo'ldi",
+     "bog'dagi",
+     "og'irligidan"
+    ]
+   }
+  },
+  {
+   "text": "Dasturchi ilovadagi xatoni to'g'rilab, uni yana bir bor sinovdan o'tkazdi va natijani rahbariga ko'rsatdi.",
+   "extra": {
+    "id": "c01_080",
+    "category": 1,
+    "topic": "technology",
+    "sentence_type": "statement",
+    "n_words": 14,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "to'g'rilab",
+     "o'tkazdi",
+     "ko'rsatdi"
+    ]
+   }
+  },
+  {
+   "text": "Sun'iy yo'ldoshlar yordamida olimlar bo'ronlar qaysi tomonga yo'nalishini oldindan aniqlaydi.",
+   "extra": {
+    "id": "c01_081",
+    "category": 1,
+    "topic": "technology",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "yo'ldoshlar",
+     "bo'ronlar",
+     "yo'nalishini"
+    ]
+   }
+  },
+  {
+   "text": "Asalarilar gulma-gul qo'nib, to'plagan nektarini uyasida bolga aylantiradi, bu jarayon ko'p mehnat talab qiladi.",
+   "extra": {
+    "id": "c01_082",
+    "category": 1,
+    "topic": "science",
+    "sentence_type": "statement",
+    "n_words": 14,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "qo'nib",
+     "to'plagan",
+     "ko'p"
+    ]
+   }
+  },
+  {
+   "text": "Ba'zi toshbaqalar yuz yildan ko'proq umr ko'radi, shuning uchun ular uzoq yashovchi jonzotlar qatoriga qo'shiladi.",
+   "extra": {
+    "id": "c01_083",
+    "category": 1,
+    "topic": "science",
+    "sentence_type": "statement",
+    "n_words": 15,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "ko'proq",
+     "ko'radi",
+     "qo'shiladi"
+    ]
+   }
+  },
+  {
+   "text": "Tuyalar issiq cho'lda suvsiz ko'p kun yura oladi, chunki ular o'rkachida yog' to'playdi.",
+   "extra": {
+    "id": "c01_084",
+    "category": 1,
+    "topic": "science",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 5,
+    "og_tokens": [
+     "cho'lda",
+     "ko'p",
+     "o'rkachida",
+     "yog'",
+     "to'playdi"
+    ]
+   }
+  },
+  {
+   "text": "Katta o'g'lim chet eldagi o'qishini tugatib qaytgach, butun oila bir dasturxon atrofida to'plandi.",
+   "extra": {
+    "id": "c01_085",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "o'g'lim",
+     "o'qishini",
+     "to'plandi"
+    ]
+   }
+  },
+  {
+   "text": "Bobom bilan buvimning oltin to'yiga uzoq-yaqindagi barcha qarindoshlar yig'ilib, ularni chin ko'ngildan qutlashdi.",
+   "extra": {
+    "id": "c01_086",
+    "category": 1,
+    "topic": "family",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "to'yiga",
+     "yig'ilib",
+     "ko'ngildan"
+    ]
+   }
+  },
+  {
+   "text": "Ona tili darsida biz qo'shma so'zlarning to'g'ri yozilishini o'rgandik.",
+   "extra": {
+    "id": "c01_087",
+    "category": 1,
+    "topic": "school",
+    "sentence_type": "statement",
+    "n_words": 9,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "qo'shma",
+     "so'zlarning",
+     "to'g'ri",
+     "o'rgandik"
+    ]
+   }
+  },
+  {
+   "text": "Kechasi qattiq bo'ron turib, hovlidagi qari yong'oqning shoxi sinib, yo'lak ustiga tushdi.",
+   "extra": {
+    "id": "c01_088",
+    "category": 1,
+    "topic": "weather",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "bo'ron",
+     "yong'oqning",
+     "yo'lak"
+    ]
+   }
+  },
+  {
+   "text": "Bahorda tog'larda qor eriy boshlagach, soylardagi suv ko'payib, loyqa bo'lib oqadi.",
+   "extra": {
+    "id": "c01_089",
+    "category": 1,
+    "topic": "weather",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "tog'larda",
+     "ko'payib",
+     "bo'lib"
+    ]
+   }
+  },
+  {
+   "text": "Erta tongda vodiyni quyuq tuman qoplab, yo'lda o'n qadam narini ham ko'rib bo'lmasdi.",
+   "extra": {
+    "id": "c01_090",
+    "category": 1,
+    "topic": "weather",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "yo'lda",
+     "o'n",
+     "ko'rib",
+     "bo'lmasdi"
+    ]
+   }
+  },
+  {
+   "text": "Navro'z bayramida ayollar tun bo'yi sumalak pishirib, uni qo'shnilarga ulashadi.",
+   "extra": {
+    "id": "c01_091",
+    "category": 1,
+    "topic": "culture",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Navro'z",
+     "bo'yi",
+     "qo'shnilarga"
+    ]
+   }
+  },
+  {
+   "text": "Chust do'ppisi o'zining oq-qora naqshi bilan butun O'zbekistonda tanilgan.",
+   "extra": {
+    "id": "c01_092",
+    "category": 1,
+    "topic": "culture",
+    "sentence_type": "statement",
+    "n_words": 9,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "do'ppisi",
+     "o'zining",
+     "O'zbekistonda"
+    ]
+   }
+  },
+  {
+   "text": "Xiva shahridagi Ichan qal'a devorlari ichida yurganingizda go'yo o'tmishga qaytgandek bo'lasiz.",
+   "extra": {
+    "id": "c01_093",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "go'yo",
+     "o'tmishga",
+     "bo'lasiz"
+    ]
+   }
+  },
+  {
+   "text": "Buxoroga borganimizda Labi hovuz atrofidagi go'zal qadimiy binolarni ko'rib, hunarmandlarning do'konlarini aylanib chiqdik.",
+   "extra": {
+    "id": "c01_094",
+    "category": 1,
+    "topic": "travel",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "go'zal",
+     "ko'rib",
+     "do'konlarini"
+    ]
+   }
+  },
+  {
+   "text": "Ish kuni tugagach, hamkasblarim bilan yangi loyiha bo'yicha qisqa yig'ilish o'tkazdik.",
+   "extra": {
+    "id": "c01_095",
+    "category": 1,
+    "topic": "work",
+    "sentence_type": "statement",
+    "n_words": 11,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "bo'yicha",
+     "yig'ilish",
+     "o'tkazdik"
+    ]
+   }
+  },
+  {
+   "text": "Haydovchi yuk mashinasini ko'prik oldida to'xtatib, g'ildiraklarini tekshirib chiqdi.",
+   "extra": {
+    "id": "c01_096",
+    "category": 1,
+    "topic": "work",
+    "sentence_type": "statement",
+    "n_words": 9,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "ko'prik",
+     "to'xtatib",
+     "g'ildiraklarini"
+    ]
+   }
+  },
+  {
+   "text": "Shaxmat bo'yicha musobaqada yosh o'yinchi tajribali raqibini yengib, g'olib bo'ldi.",
+   "extra": {
+    "id": "c01_097",
+    "category": 1,
+    "topic": "sport",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 4,
+    "og_tokens": [
+     "bo'yicha",
+     "o'yinchi",
+     "g'olib",
+     "bo'ldi"
+    ]
+   }
+  },
+  {
+   "text": "Bahor kelganda adirlar qip-qizil lolaqizg'aldoqqa burkanib, uzoqdan go'yo gilamdek ko'rinadi.",
+   "extra": {
+    "id": "c01_098",
+    "category": 1,
+    "topic": "nature",
+    "sentence_type": "statement",
+    "n_words": 10,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "lolaqizg'aldoqqa",
+     "go'yo",
+     "ko'rinadi"
+    ]
+   }
+  },
+  {
+   "text": "Ko'k osmonda oppoq bulutlar asta suzib o'tardi, quyosh nuri ularning orasidan mo'ralab turardi.",
+   "extra": {
+    "id": "c01_099",
+    "category": 1,
+    "topic": "weather",
+    "sentence_type": "statement",
+    "n_words": 13,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "Ko'k",
+     "o'tardi",
+     "mo'ralab"
+    ]
+   }
+  },
+  {
+   "text": "Ertalab uyg'onib, derazani ochdim va bog'dan kelayotgan toza havodan to'yib nafas oldim.",
+   "extra": {
+    "id": "c01_100",
+    "category": 1,
+    "topic": "daily",
+    "sentence_type": "statement",
+    "n_words": 12,
+    "n_og_tokens": 3,
+    "og_tokens": [
+     "uyg'onib",
+     "bog'dan",
+     "to'yib"
+    ],
+    "batch_checks": {
+     "written_for_project": true,
+     "llm_drafted_needs_native_speaker_approval": true,
+     "all_have_ge_3_og_tokens": true,
+     "word_count_range": "5-15",
+     "normalize_flags_raised": 0,
+     "syllables_analyze_errors": 0,
+     "digits_or_abbreviations": 0,
+     "apostrophe": "ASCII only",
+     "feruzaspeech_sentences_compared": 12991,
+     "feruzaspeech_max_char4gram_jaccard": 0.227,
+     "feruzaspeech_substring_matches": 0,
+     "intra_set_max_char4gram_jaccard": 0.165,
+     "distinct_og_word_types": 262,
+     "not_checked_here": "Common Voice, USC and FLEURS dedup (no local text copies given for this step)",
+     "work_files": "<local path removed>"
+    }
+   }
+  }
+ ]
+}

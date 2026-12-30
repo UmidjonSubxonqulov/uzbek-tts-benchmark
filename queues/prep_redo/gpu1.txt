@@ -1,0 +1,2 @@
+# USC filter redo with the same clipping threshold (D-022); waits for the FeruzaSpeech filter (eval-text check)
+envs/data/.venv/bin/python -m prep.usc --root . --asr-root $ASR_ROOT --steps filter,resample --redo filter --max-clip 0.01 --workers 14 --wait-feruza-filter 7200

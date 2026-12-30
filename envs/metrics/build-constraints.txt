@@ -1,0 +1,5 @@
+cython==3.2.9
+numpy==2.5.5
+scipy==1.18.1
+setuptools==78.1.0
+wheel==0.48.0

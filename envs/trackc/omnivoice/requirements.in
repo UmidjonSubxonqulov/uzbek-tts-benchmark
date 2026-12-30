@@ -1,0 +1,27 @@
+# envs/trackc/omnivoice (Python 3.12): runtime of recipes/trackc for OmniVoice (k2-fsa/OmniVoice @ 3fc979d1,
+# omnivoice 0.2.1). Created by envs/trackc/omnivoice/setup_env.sh, as envs/eval:
+#   uv pip install -p envs/trackc/omnivoice/.venv/bin/python --index-url https://download.pytorch.org/whl/cu132 \
+#       torch==2.14.1 torchaudio==2.11.1
+#   uv pip install -p envs/trackc/omnivoice/.venv/bin/python -r envs/trackc/omnivoice/requirements.in
+#   uv pip install -p envs/trackc/omnivoice/.venv/bin/python --no-deps --require-hashes \
+#       -r envs/trackc/omnivoice/omnivoice.hashes.txt
+# Step 2 keeps the 2.14.1+cu132 / 2.11.1+cu132 builds of step 1 (PEP 440 ignores the local label for ==2.14.1).
+# omnivoice itself is installed with --no-deps from its hash-pinned wheel, so its unpinned requirements (gradio,
+# tensorboardx, webdataset, librosa) are NOT installed: they are only used by its demo, training and the non-wav
+# audio loader (librosa would also pull numba). The resolved set is frozen to requirements.lock by setup_env.sh.
+
+torch==2.14.1
+torchaudio==2.11.1          # omnivoice imports torchaudio (functional.resample); kept from the cu132 step
+# The transformers of envs/eval (proven with torch 2.14.1); omnivoice needs >= 5.3.0 for HiggsAudioV2TokenizerModel.
+# Fallback (decision D9): setup_env.sh --transformers 5.3.0, the upstream uv.lock version.
+transformers==5.21.0
+accelerate==1.13.0          # upstream lock; from_pretrained(device_map=...)
+huggingface-hub==2.5.0      # = envs/eval lock
+tokenizers==0.23.3          # = envs/eval lock
+safetensors==0.8.0          # = envs/eval lock
+numpy==2.5.5                # = envs/eval lock
+soundfile==0.14.0           # = envs/eval lock
+soxr==1.1.0                 # = envs/eval lock (16 kHz output, as every recipe)
+pyloudnorm==0.2.0           # = envs/eval lock (recipes.trackc levels)
+pydub==0.25.1               # imported by omnivoice.utils.audio; its silence functions work on raw samples (no ffmpeg)
+pytest==9.2.0               # CPU tests of recipes/trackc (tests/test_trackc_*.py)

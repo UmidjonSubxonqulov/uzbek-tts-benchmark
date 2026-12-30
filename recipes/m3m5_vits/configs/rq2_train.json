@@ -1,0 +1,32 @@
+{
+  "_comment": [
+    "Training configuration of BOTH RQ2 runs (PREREG H2: same code and configuration, only the initial weights",
+    "differ). Values are the MMS / VITS pretraining recipe (facebook/mms-tts full_models/uzb-script_cyrillic/",
+    "config.json; vits_notes 1.4 and 2.5), not the finetune-hf-vits few-sample fine-tune defaults. Proposal of",
+    "the recipe author: record it in docs/DECISIONS.md before the first RQ2 run. README section 5 compares every",
+    "value with upstream. Only batch_size and learning_rate may be changed on the command line (spec 9.1.5); a",
+    "change is recorded in run.json and must be the same for both runs."
+  ],
+  "learning_rate": 0.0002,
+  "adam_beta1": 0.8,
+  "adam_beta2": 0.99,
+  "adam_epsilon": 1e-09,
+  "weight_decay": 0.01,
+  "lr_decay": 0.999875,
+  "batch_size": 64,
+  "fp16": true,
+  "max_grad_norm": null,
+  "weight_duration": 1.0,
+  "weight_kl": 1.0,
+  "weight_mel": 45.0,
+  "weight_disc": 1.0,
+  "weight_gen": 1.0,
+  "weight_fmaps": 1.0,
+  "min_duration_s": 0.9,
+  "max_duration_s": 20.5,
+  "max_tokens": 1000,
+  "val_every": 2000,
+  "val_items": 25,
+  "val_batch_size": 16,
+  "log_every": 50
+}

@@ -1,0 +1,1392 @@
+{
+ "registered": false,
+ "exploratory": true,
+ "decision": "D-056",
+ "B": 10000,
+ "margin": 0.005,
+ "judges": [
+  "gigaam",
+  "navai",
+  "core_char"
+ ],
+ "sets": {
+  "tts_eval": {
+   "n_sentences": 1000,
+   "h3": {
+    "registered_key": "rq3|tts_eval|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "rq3|tts_eval|cer|two_level",
+     "delta": 0.0005367108921755775,
+     "ci95": [
+      -0.0012989897045820329,
+      0.0032672623296091923
+     ],
+     "ci90": [
+      -0.0011739561429550576,
+      0.002583185103574338
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|rq3|tts_eval|cer|two_level",
+     "delta": 0.0004124968614369236,
+     "ci95": [
+      -0.0016267037502212093,
+      0.0032254105497704516
+     ],
+     "ci90": [
+      -0.001471817999270662,
+      0.0026481878703151613
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|rq3|tts_eval|cer|two_level",
+     "delta": 0.00046430806142416965,
+     "ci95": [
+      -0.001414598877852716,
+      0.003148782907958572
+     ],
+     "ci90": [
+      -0.0012669454821445571,
+      0.002440103875167161
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|rq3|tts_eval|cer|two_level",
+     "delta": 0.0007333277536656421,
+     "ci95": [
+      -0.001151901597520457,
+      0.0032775910795101756
+     ],
+     "ci90": [
+      -0.000992890857399488,
+      0.0027671169985526594
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    }
+   },
+   "h3a": {
+    "registered_key": "h3a|tts_eval|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h3a|tts_eval|cer|two_level",
+     "delta": -0.0011172620304942121,
+     "ci95": [
+      -0.0022670443218022803,
+      2.0153441682285054e-05
+     ],
+     "ci90": [
+      -0.0020569916964957983,
+      -0.00016941463108205182
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h3a|tts_eval|cer|two_level",
+     "delta": -0.0014766191996365228,
+     "ci95": [
+      -0.002958876500828391,
+      9.722583757453233e-05
+     ],
+     "ci90": [
+      -0.0027506515255780986,
+      -0.00018658374081469736
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h3a|tts_eval|cer|two_level",
+     "delta": -0.0014327789534934684,
+     "ci95": [
+      -0.002609840437980535,
+      -0.00021727585740919262
+     ],
+     "ci90": [
+      -0.0024267583975267557,
+      -0.00040980610366520476
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": true
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h3a|tts_eval|cer|two_level",
+     "delta": -0.0004423879383526428,
+     "ci95": [
+      -0.0015173764959838683,
+      0.0004931095328469739
+     ],
+     "ci90": [
+      -0.0013201273229179605,
+      0.00036424513436286054
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    }
+   },
+   "h4": {
+    "registered_key": "h4|tts_eval|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h4|tts_eval|cer|two_level",
+     "delta": 0.035620864237385634,
+     "ci95": [
+      0.002797433164434268,
+      0.0554209103644291
+     ],
+     "ci90": [
+      0.016841452251140185,
+      0.0543653406642879
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h4|tts_eval|cer|two_level",
+     "delta": 0.03978502337482215,
+     "ci95": [
+      0.003153596939361755,
+      0.061597773366100936
+     ],
+     "ci90": [
+      0.018965144012803626,
+      0.060655645871498375
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h4|tts_eval|cer|two_level",
+     "delta": 0.034352818330005454,
+     "ci95": [
+      0.0031450183729944173,
+      0.0533313867702438
+     ],
+     "ci90": [
+      0.016597425748300882,
+      0.05246145507304022
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h4|tts_eval|cer|two_level",
+     "delta": 0.03272475100732929,
+     "ci95": [
+      0.0018612978337824064,
+      0.05221103746878147
+     ],
+     "ci90": [
+      0.014732631905114747,
+      0.05097215641950235
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    }
+   },
+   "h3f5": {
+    "registered_key": "rq3f5|tts_eval|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "rq3f5|tts_eval|cer|two_level",
+     "delta": -0.000565937722937615,
+     "ci95": [
+      -0.001173420480484521,
+      5.2463949158363914e-05
+     ],
+     "ci90": [
+      -0.001077687848268731,
+      -4.736228256451134e-05
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|rq3f5|tts_eval|cer|two_level",
+     "delta": -0.0007293422767435456,
+     "ci95": [
+      -0.0014241316703944883,
+      -3.0317044573571614e-05
+     ],
+     "ci90": [
+      -0.0013065936591235825,
+      -0.00014854920902111491
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": true
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|rq3f5|tts_eval|cer|two_level",
+     "delta": -0.0007891244305749875,
+     "ci95": [
+      -0.0014545169723671194,
+      -9.995975867244366e-05
+     ],
+     "ci90": [
+      -0.0013625100938440657,
+      -0.00020827542014908312
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": true
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|rq3f5|tts_eval|cer|two_level",
+     "delta": -0.00017934646149431188,
+     "ci95": [
+      -0.0007832503973240845,
+      0.000438519695770579
+     ],
+     "ci90": [
+      -0.000698949289669126,
+      0.00034026870244192826
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    }
+   },
+   "h2": {
+    "registered_key": "h2|tts_eval|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h2|tts_eval|cer|two_level",
+     "delta": 0.0011597737843299025,
+     "ci95": [
+      -0.0005430490312618203,
+      0.002862307844936024
+     ],
+     "ci90": [
+      -0.0002786045832380042,
+      0.0025923941895455676
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h2|tts_eval|cer|two_level",
+     "delta": 0.001757595322644287,
+     "ci95": [
+      -0.0005909335885089067,
+      0.004072887841158147
+     ],
+     "ci90": [
+      -0.00017722473295208146,
+      0.0036675904745247126
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h2|tts_eval|cer|two_level",
+     "delta": 0.002325525784042947,
+     "ci95": [
+      0.0006504227422563333,
+      0.00400848978119544
+     ],
+     "ci90": [
+      0.0009121432066394374,
+      0.0037323171383319364
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": true
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h2|tts_eval|cer|two_level",
+     "delta": -0.0006037997536975301,
+     "ci95": [
+      -0.002440371477496934,
+      0.0011664257590239585
+     ],
+     "ci90": [
+      -0.0021146890431554865,
+      0.0009041709751634672
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    }
+   },
+   "h4b_B_2h": {
+    "registered_key": "h4b_B_2h|tts_eval|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h4b_B_2h|tts_eval|cer|two_level",
+     "delta": -0.021457807748564234,
+     "ci95": [
+      -0.027617693474570555,
+      -0.014874485732423379
+     ],
+     "ci90": [
+      -0.026717406600338858,
+      -0.016289394239054046
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h4b_B_2h|tts_eval|cer|two_level",
+     "delta": -0.029775498084978338,
+     "ci95": [
+      -0.03727323821108063,
+      -0.021443719455235762
+     ],
+     "ci90": [
+      -0.03631682872889873,
+      -0.02327637896459543
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h4b_B_2h|tts_eval|cer|two_level",
+     "delta": -0.023592030640346578,
+     "ci95": [
+      -0.029677327035081122,
+      -0.016687293367326148
+     ],
+     "ci90": [
+      -0.028905822125406776,
+      -0.018274208483475617
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h4b_B_2h|tts_eval|cer|two_level",
+     "delta": -0.011005894520367779,
+     "ci95": [
+      -0.015833793088744292,
+      -0.006817752881174272
+     ],
+     "ci90": [
+      -0.014859488041040972,
+      -0.007313414282034528
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    }
+   },
+   "h4b_B_10h": {
+    "registered_key": "h4b_B_10h|tts_eval|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h4b_B_10h|tts_eval|cer|two_level",
+     "delta": -0.0009844127997576835,
+     "ci95": [
+      -0.0021137273856766813,
+      0.0001240802043373036
+     ],
+     "ci90": [
+      -0.0019205846824690651,
+      -7.142447960835039e-05
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h4b_B_10h|tts_eval|cer|two_level",
+     "delta": -0.0020903826456392916,
+     "ci95": [
+      -0.00365410808424886,
+      -0.0006443039465417659
+     ],
+     "ci90": [
+      -0.0033649944826946174,
+      -0.0008518246657880142
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": true
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h4b_B_10h|tts_eval|cer|two_level",
+     "delta": -0.0016798785226634146,
+     "ci95": [
+      -0.00270639676934923,
+      -0.0006838000977902812
+     ],
+     "ci90": [
+      -0.002528878067481593,
+      -0.000848330233494916
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": true
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h4b_B_10h|tts_eval|cer|two_level",
+     "delta": 0.0008170227690296553,
+     "ci95": [
+      -0.00021684098580890124,
+      0.0019557605979875726
+     ],
+     "ci90": [
+      -3.385294859650602e-05,
+      0.0017504004298743558
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    }
+   },
+   "h4b_C_2h": {
+    "registered_key": "h4b_C_2h|tts_eval|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h4b_C_2h|tts_eval|cer|two_level",
+     "delta": -0.05606370386312278,
+     "ci95": [
+      -0.07827280795807023,
+      -0.022729723030017177
+     ],
+     "ci90": [
+      -0.07658712243218004,
+      -0.03630976681150599
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h4b_C_2h|tts_eval|cer|two_level",
+     "delta": -0.06815165536783958,
+     "ci95": [
+      -0.09225097340053373,
+      -0.03181179109944009
+     ],
+     "ci90": [
+      -0.09045530548431882,
+      -0.046233183479809876
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h4b_C_2h|tts_eval|cer|two_level",
+     "delta": -0.05698434903212692,
+     "ci95": [
+      -0.07821091242059384,
+      -0.025630612290033893
+     ],
+     "ci90": [
+      -0.07643338403197873,
+      -0.03800928176103981
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h4b_C_2h|tts_eval|cer|two_level",
+     "delta": -0.043055107189401816,
+     "ci95": [
+      -0.0643914119738874,
+      -0.010733080263562657
+     ],
+     "ci90": [
+      -0.06270509939312108,
+      -0.023859030705960314
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    }
+   },
+   "h4b_C_10h": {
+    "registered_key": "h4b_C_10h|tts_eval|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h4b_C_10h|tts_eval|cer|two_level",
+     "delta": -0.007806220798078468,
+     "ci95": [
+      -0.016501660014677545,
+      0.0036750504825668515
+     ],
+     "ci90": [
+      -0.015430207560985792,
+      -0.0004006656598670298
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h4b_C_10h|tts_eval|cer|two_level",
+     "delta": -0.009603006643790029,
+     "ci95": [
+      -0.020003657490817225,
+      0.004213535353076582
+     ],
+     "ci90": [
+      -0.01874180982759934,
+      -0.0006635335588223749
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h4b_C_10h|tts_eval|cer|two_level",
+     "delta": -0.007789614644236403,
+     "ci95": [
+      -0.016487533002597685,
+      0.004205688011416796
+     ],
+     "ci90": [
+      -0.01562687316581085,
+      -0.00021347290690092193
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h4b_C_10h|tts_eval|cer|two_level",
+     "delta": -0.006026041106208975,
+     "ci95": [
+      -0.013440906283368295,
+      0.0027520228165687113
+     ],
+     "ci90": [
+      -0.012325797126601454,
+      -4.0475275620004855e-05
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    }
+   }
+  },
+  "feruza_test": {
+   "n_sentences": 200,
+   "h3": {
+    "registered_key": "rq3|feruza_test|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "rq3|feruza_test|cer|two_level",
+     "delta": 0.00016648630650128773,
+     "ci95": [
+      -0.0013119351659155872,
+      0.0017706805910275218
+     ],
+     "ci90": [
+      -0.0011013084372077369,
+      0.0014937586126664807
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|rq3|feruza_test|cer|two_level",
+     "delta": 0.00020117095368906053,
+     "ci95": [
+      -0.0018705867839292727,
+      0.0024771581418244703
+     ],
+     "ci90": [
+      -0.0015412751880109848,
+      0.00205150081728927
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|rq3|feruza_test|cer|two_level",
+     "delta": -2.7747717750215586e-05,
+     "ci95": [
+      -0.0014650956735210686,
+      0.0014522534862975742
+     ],
+     "ci90": [
+      -0.001227553527359621,
+      0.0012006022210256093
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|rq3|feruza_test|cer|two_level",
+     "delta": 0.0003260356835650269,
+     "ci95": [
+      -0.0009000145991066151,
+      0.0016103256454737748
+     ],
+     "ci90": [
+      -0.0007437446531639985,
+      0.001416089402656289
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    }
+   },
+   "h3a": {
+    "registered_key": "h3a|feruza_test|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h3a|feruza_test|cer|two_level",
+     "delta": -0.0007584376185058769,
+     "ci95": [
+      -0.0020797588613095472,
+      0.0005057501268757377
+     ],
+     "ci90": [
+      -0.0018579569483787054,
+      0.00030979527054061023
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h3a|feruza_test|cer|two_level",
+     "delta": -0.0013180165931352145,
+     "ci95": [
+      -0.0032688604784075924,
+      0.000567479978841863
+     ],
+     "ci90": [
+      -0.002931418410220316,
+      0.00023721656902659548
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h3a|feruza_test|cer|two_level",
+     "delta": -0.0007145037320680376,
+     "ci95": [
+      -0.0025901948395914633,
+      0.0009972553296787958
+     ],
+     "ci90": [
+      -0.0022647789285711326,
+      0.0007520562891152879
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h3a|feruza_test|cer|two_level",
+     "delta": -0.0002427925303143813,
+     "ci95": [
+      -0.0010902708133610419,
+      0.000592064352118712
+     ],
+     "ci90": [
+      -0.0009328020301287824,
+      0.0004478433443836331
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    }
+   },
+   "h4": {
+    "registered_key": "h4|feruza_test|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h4|feruza_test|cer|two_level",
+     "delta": 0.020070849172655555,
+     "ci95": [
+      -0.000702706785778652,
+      0.03432551793260816
+     ],
+     "ci90": [
+      0.006527860487644781,
+      0.033249922733492414
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h4|feruza_test|cer|two_level",
+     "delta": 0.023960154277310686,
+     "ci95": [
+      -0.0005351995544976894,
+      0.04189952775784656
+     ],
+     "ci90": [
+      0.007311978076671987,
+      0.040380782966890676
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h4|feruza_test|cer|two_level",
+     "delta": 0.02008241072171814,
+     "ci95": [
+      0.0011637629067189946,
+      0.03314641085647251
+     ],
+     "ci90": [
+      0.007588886085701927,
+      0.032066888544770626
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h4|feruza_test|cer|two_level",
+     "delta": 0.01616998251893782,
+     "ci95": [
+      -0.0018706691256470587,
+      0.03013896645118598
+     ],
+     "ci90": [
+      0.003481614053726399,
+      0.028773694888741833
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    }
+   },
+   "h3f5": {
+    "registered_key": "rq3f5|feruza_test|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "rq3f5|feruza_test|cer|two_level",
+     "delta": -0.0003329726130025801,
+     "ci95": [
+      -0.0016725305277197021,
+      0.0012490139163391228
+     ],
+     "ci90": [
+      -0.0014997656647069513,
+      0.0009666634825256965
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|rq3f5|feruza_test|cer|two_level",
+     "delta": -0.0005202697078165314,
+     "ci95": [
+      -0.0021254757774641937,
+      0.0012274843167960326
+     ],
+     "ci90": [
+      -0.0018962956324957145,
+      0.0009489082456991687
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|rq3f5|feruza_test|cer|two_level",
+     "delta": -0.0005410804961291944,
+     "ci95": [
+      -0.0021907444530099842,
+      0.001182470335080084
+     ],
+     "ci90": [
+      -0.0018978184974394613,
+      0.0009010769495836258
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|rq3f5|feruza_test|cer|two_level",
+     "delta": 6.243236493798376e-05,
+     "ci95": [
+      -0.0011936835379966464,
+      0.001544668687232086
+     ],
+     "ci90": [
+      -0.0010116636554454678,
+      0.0012816371388320316
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    }
+   },
+   "h2": {
+    "registered_key": "h2|feruza_test|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h2|feruza_test|cer|two_level",
+     "delta": 0.004273148533533118,
+     "ci95": [
+      0.001351965253709482,
+      0.0072600633228628
+     ],
+     "ci90": [
+      0.001835406107428927,
+      0.006802735140740863
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h2|feruza_test|cer|two_level",
+     "delta": 0.0048697244651627405,
+     "ci95": [
+      0.001058245925508553,
+      0.008844471971318095
+     ],
+     "ci90": [
+      0.0016576524277005142,
+      0.008175562684877695
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h2|feruza_test|cer|two_level",
+     "delta": 0.004120536085906935,
+     "ci95": [
+      0.0014466289385241182,
+      0.006807501740750966
+     ],
+     "ci90": [
+      0.001878059306358755,
+      0.006386355186984486
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h2|feruza_test|cer|two_level",
+     "delta": 0.0038291850495296813,
+     "ci95": [
+      0.0006500467134757999,
+      0.0071446018563751865
+     ],
+     "ci90": [
+      0.0011259803642756643,
+      0.006590405650187932
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    }
+   },
+   "h4b_B_2h": {
+    "registered_key": "h4b_B_2h|feruza_test|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h4b_B_2h|feruza_test|cer|two_level",
+     "delta": -0.016953855545381393,
+     "ci95": [
+      -0.02193625323330906,
+      -0.012195985394029782
+     ],
+     "ci90": [
+      -0.021089307809902397,
+      -0.012924940415180585
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h4b_B_2h|feruza_test|cer|two_level",
+     "delta": -0.023842226476872275,
+     "ci95": [
+      -0.0307105135276159,
+      -0.01728766958552549
+     ],
+     "ci90": [
+      -0.029514989629149512,
+      -0.018255496855597447
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h4b_B_2h|feruza_test|cer|two_level",
+     "delta": -0.018195565914703515,
+     "ci95": [
+      -0.02361074238345595,
+      -0.012864767002406428
+     ],
+     "ci90": [
+      -0.022829561817251928,
+      -0.013653237212502178
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h4b_B_2h|feruza_test|cer|two_level",
+     "delta": -0.008823774244568384,
+     "ci95": [
+      -0.013567502784914913,
+      -0.005604987838004933
+     ],
+     "ci90": [
+      -0.012516683854888041,
+      -0.006025929313239871
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    }
+   },
+   "h4b_B_10h": {
+    "registered_key": "h4b_B_10h|feruza_test|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h4b_B_10h|feruza_test|cer|two_level",
+     "delta": -0.0013318904520103227,
+     "ci95": [
+      -0.003723890242222903,
+      0.00044579213601005183
+     ],
+     "ci90": [
+      -0.00319516724159482,
+      0.00015373401143496313
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h4b_B_10h|feruza_test|cer|two_level",
+     "delta": -0.002427925303143818,
+     "ci95": [
+      -0.005842994833548194,
+      -5.5508165707958326e-05
+     ],
+     "ci90": [
+      -0.004951620945929619,
+      -0.0004038266385488701
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": true
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h4b_B_10h|feruza_test|cer|two_level",
+     "delta": -0.0014081966758234144,
+     "ci95": [
+      -0.0028616811197239396,
+      6.165818040131942e-05
+     ],
+     "ci90": [
+      -0.0026001647915848474,
+      -0.00018183718703439526
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h4b_B_10h|feruza_test|cer|two_level",
+     "delta": -0.00015954937706373745,
+     "ci95": [
+      -0.0032654977894887444,
+      0.0016359330206078965
+     ],
+     "ci90": [
+      -0.002406863450327345,
+      0.0014040602515738743
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": true
+    }
+   },
+   "h4b_C_2h": {
+    "registered_key": "h4b_C_2h|feruza_test|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h4b_C_2h|feruza_test|cer|two_level",
+     "delta": -0.0373021818955391,
+     "ci95": [
+      -0.052652562604389705,
+      -0.01563780186101966
+     ],
+     "ci90": [
+      -0.05131987275933199,
+      -0.022915227673078967
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h4b_C_2h|feruza_test|cer|two_level",
+     "delta": -0.04807292100224756,
+     "ci95": [
+      -0.0667301827137616,
+      -0.02236139218513591
+     ],
+     "ci90": [
+      -0.0652001997866536,
+      -0.030360738115111374
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h4b_C_2h|feruza_test|cer|two_level",
+     "delta": -0.03849995837842338,
+     "ci95": [
+      -0.05384781465551205,
+      -0.018925953562629744
+     ],
+     "ci90": [
+      -0.05231457901208856,
+      -0.024840500522091902
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h4b_C_2h|feruza_test|cer|two_level",
+     "delta": -0.02533366630594634,
+     "ci95": [
+      -0.03925052414650112,
+      -0.006171488670501639
+     ],
+     "ci90": [
+      -0.03797586516401977,
+      -0.012556209445917845
+     ],
+     "ci95_excludes_0": true,
+     "ci90_within_margin": false
+    }
+   },
+   "h4b_C_10h": {
+    "registered_key": "h4b_C_10h|feruza_test|cer|two_level",
+    "all_judges": {
+     "judges": [
+      "gigaam",
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "h4b_C_10h|feruza_test|cer|two_level",
+     "delta": -0.0049205952810381344,
+     "ci95": [
+      -0.009973436432105819,
+      0.0005733481514855587
+     ],
+     "ci90": [
+      -0.009194068532393152,
+      -0.0006458799306307455
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    },
+    "without_gigaam": {
+     "judges": [
+      "navai",
+      "core_char"
+     ],
+     "rng_key": "explore_nogigaam|h4b_C_10h|feruza_test|cer|two_level",
+     "delta": -0.006513776741862984,
+     "ci95": [
+      -0.013492543244360168,
+      0.0003564878486038687
+     ],
+     "ci90": [
+      -0.012273707375695844,
+      -0.001065726389803678
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    },
+    "without_navai": {
+     "judges": [
+      "gigaam",
+      "core_char"
+     ],
+     "rng_key": "explore_nonavai|h4b_C_10h|feruza_test|cer|two_level",
+     "delta": -0.0046754904409112355,
+     "ci95": [
+      -0.009061051056013241,
+      0.0009466026769333364
+     ],
+     "ci90": [
+      -0.008685590352153246,
+      -0.0005460711291575241
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    },
+    "without_core_char": {
+     "judges": [
+      "gigaam",
+      "navai"
+     ],
+     "rng_key": "explore_nocore|h4b_C_10h|feruza_test|cer|two_level",
+     "delta": -0.0035725186603401886,
+     "ci95": [
+      -0.008523580055718388,
+      0.000571081213716543
+     ],
+     "ci90": [
+      -0.007479317940152566,
+      -0.0002650134458090869
+     ],
+     "ci95_excludes_0": false,
+     "ci90_within_margin": false
+    }
+   }
+  }
+ },
+ "self_check": {
+  "registered_contrasts_reproduced": 18,
+  "tolerance": 1e-12
+ }
+}

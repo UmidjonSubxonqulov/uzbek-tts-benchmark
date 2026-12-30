@@ -1,0 +1,1530 @@
+{
+  "kind": "postcheck_trackc",
+  "decision": "D-046",
+  "checks": {
+    "trackc_mms_zeroshot|tts_eval|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "trackc_mms_zeroshot|tts_eval|written_plus_failures": {
+      "ok": true,
+      "value": {
+        "n_written": 1000,
+        "n_failures": 0
+      }
+    },
+    "trackc_mms_zeroshot|tts_eval|no_synth_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_mms_zeroshot|tts_eval|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "trackc_mms_zeroshot|tts_eval|no_tmp_wavs": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_mms_zeroshot|tts_eval|texts_sha256": {
+      "ok": true
+    },
+    "trackc_mms_zeroshot|tts_eval|finished": {
+      "ok": true
+    },
+    "trackc_mms_zeroshot|tts_eval|weights_sha256": {
+      "ok": true
+    },
+    "trackc_mms_zeroshot|tts_eval|settings": {
+      "ok": true,
+      "value": []
+    },
+    "trackc_mms_zeroshot|tts_eval|ckpt_is_mms_folder": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/tts_eval_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "trackc_mms_zeroshot|feruza_test|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "trackc_mms_zeroshot|feruza_test|written_plus_failures": {
+      "ok": true,
+      "value": {
+        "n_written": 200,
+        "n_failures": 0
+      }
+    },
+    "trackc_mms_zeroshot|feruza_test|no_synth_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_mms_zeroshot|feruza_test|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "trackc_mms_zeroshot|feruza_test|no_tmp_wavs": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_mms_zeroshot|feruza_test|texts_sha256": {
+      "ok": true
+    },
+    "trackc_mms_zeroshot|feruza_test|finished": {
+      "ok": true
+    },
+    "trackc_mms_zeroshot|feruza_test|weights_sha256": {
+      "ok": true
+    },
+    "trackc_mms_zeroshot|feruza_test|settings": {
+      "ok": true,
+      "value": []
+    },
+    "trackc_mms_zeroshot|feruza_test|ckpt_is_mms_folder": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/trackc_mms_zeroshot/eval/feruza_test_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|tts_eval|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "trackc_omnivoice_design|tts_eval|written_plus_failures": {
+      "ok": true,
+      "value": {
+        "n_written": 1000,
+        "n_failures": 0
+      }
+    },
+    "trackc_omnivoice_design|tts_eval|no_synth_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_omnivoice_design|tts_eval|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "trackc_omnivoice_design|tts_eval|no_tmp_wavs": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_omnivoice_design|tts_eval|texts_sha256": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|tts_eval|status_done": {
+      "ok": true,
+      "value": "done"
+    },
+    "trackc_omnivoice_design|tts_eval|system": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|tts_eval|model_files_sha256_eq_download_json": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|tts_eval|model_files_sha256_eq_pins": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|tts_eval|revision": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|tts_eval|params_eq_pins": {
+      "ok": true,
+      "value": []
+    },
+    "trackc_omnivoice_design|tts_eval|adapter_sha256_current": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|tts_eval|code_pin": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|tts_eval|asr_pipe_not_loaded": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|tts_eval|abort_reason_none": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|tts_eval|p0_no_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/tts_eval_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|feruza_test|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "trackc_omnivoice_design|feruza_test|written_plus_failures": {
+      "ok": true,
+      "value": {
+        "n_written": 200,
+        "n_failures": 0
+      }
+    },
+    "trackc_omnivoice_design|feruza_test|no_synth_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_omnivoice_design|feruza_test|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "trackc_omnivoice_design|feruza_test|no_tmp_wavs": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_omnivoice_design|feruza_test|texts_sha256": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|feruza_test|status_done": {
+      "ok": true,
+      "value": "done"
+    },
+    "trackc_omnivoice_design|feruza_test|system": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|feruza_test|model_files_sha256_eq_download_json": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|feruza_test|model_files_sha256_eq_pins": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|feruza_test|revision": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|feruza_test|params_eq_pins": {
+      "ok": true,
+      "value": []
+    },
+    "trackc_omnivoice_design|feruza_test|adapter_sha256_current": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|feruza_test|code_pin": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|feruza_test|asr_pipe_not_loaded": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|feruza_test|abort_reason_none": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|feruza_test|p0_no_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/trackc_omnivoice_design/eval/feruza_test_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|tts_eval|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "trackc_omnivoice_fzref|tts_eval|written_plus_failures": {
+      "ok": true,
+      "value": {
+        "n_written": 1000,
+        "n_failures": 0
+      }
+    },
+    "trackc_omnivoice_fzref|tts_eval|no_synth_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_omnivoice_fzref|tts_eval|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "trackc_omnivoice_fzref|tts_eval|no_tmp_wavs": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_omnivoice_fzref|tts_eval|texts_sha256": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|tts_eval|status_done": {
+      "ok": true,
+      "value": "done"
+    },
+    "trackc_omnivoice_fzref|tts_eval|system": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|tts_eval|model_files_sha256_eq_download_json": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|tts_eval|model_files_sha256_eq_pins": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|tts_eval|revision": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|tts_eval|params_eq_pins": {
+      "ok": true,
+      "value": []
+    },
+    "trackc_omnivoice_fzref|tts_eval|adapter_sha256_current": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|tts_eval|code_pin": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|tts_eval|asr_pipe_not_loaded": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|tts_eval|abort_reason_none": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|tts_eval|p1_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/tts_eval_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|feruza_test|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "trackc_omnivoice_fzref|feruza_test|written_plus_failures": {
+      "ok": true,
+      "value": {
+        "n_written": 200,
+        "n_failures": 0
+      }
+    },
+    "trackc_omnivoice_fzref|feruza_test|no_synth_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_omnivoice_fzref|feruza_test|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "trackc_omnivoice_fzref|feruza_test|no_tmp_wavs": {
+      "ok": true,
+      "value": 0
+    },
+    "trackc_omnivoice_fzref|feruza_test|texts_sha256": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|feruza_test|status_done": {
+      "ok": true,
+      "value": "done"
+    },
+    "trackc_omnivoice_fzref|feruza_test|system": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|feruza_test|model_files_sha256_eq_download_json": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|feruza_test|model_files_sha256_eq_pins": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|feruza_test|revision": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|feruza_test|params_eq_pins": {
+      "ok": true,
+      "value": []
+    },
+    "trackc_omnivoice_fzref|feruza_test|adapter_sha256_current": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|feruza_test|code_pin": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|feruza_test|asr_pipe_not_loaded": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|feruza_test|abort_reason_none": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|feruza_test|p1_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/trackc_omnivoice_fzref/eval/feruza_test_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|smoke_passed": {
+      "ok": true
+    },
+    "trackc_omnivoice_design|smoke_determinism": {
+      "ok": true,
+      "value": 0.0
+    },
+    "trackc_omnivoice_fzref|smoke_passed": {
+      "ok": true
+    },
+    "trackc_omnivoice_fzref|smoke_determinism": {
+      "ok": true,
+      "value": 0.0
+    },
+    "scores|experiments/reference_audio/feruza_test_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/reference_audio/feruza_test_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/reference_audio/feruza_test_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/reference_audio/feruza_test_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/reference_audio/feruza_test_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/reference_audio/feruza_test_scores|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/reference_audio/feruza_test_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T08:03:31",
+        "summary_updated_at": "2026-12-02T08:04:40"
+      }
+    },
+    "scores|experiments/reference_audio/feruza_test_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T08:05:11",
+        "summary_updated_at": "2026-12-02T08:08:43"
+      }
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/tts_eval_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T08:09:10",
+        "summary_updated_at": "2026-12-02T08:10:19"
+      }
+    },
+    "scores|experiments/m4_matcha_B_full_s1/eval/feruza_test_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T08:13:10",
+        "summary_updated_at": "2026-12-02T08:16:43"
+      }
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/tts_eval_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T08:17:10",
+        "summary_updated_at": "2026-12-02T08:18:19"
+      }
+    },
+    "scores|experiments/m4_matcha_B_full_s2/eval/feruza_test_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T08:18:52",
+        "summary_updated_at": "2026-12-02T08:22:23"
+      }
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/tts_eval_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T08:22:51",
+        "summary_updated_at": "2026-12-02T08:23:59"
+      }
+    },
+    "scores|experiments/m4_matcha_B_full_s3/eval/feruza_test_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T23:10:29",
+        "summary_updated_at": "2026-12-02T23:13:54"
+      }
+    },
+    "scores|experiments/m6_f5_A_s1/eval/tts_eval_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T23:16:54",
+        "summary_updated_at": "2026-12-02T23:18:00"
+      }
+    },
+    "scores|experiments/m6_f5_A_s1/eval/feruza_test_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores|utterances_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T23:21:56",
+        "summary_updated_at": "2026-12-02T23:25:21"
+      }
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/tts_eval_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores_lufs23|lufs": {
+      "ok": true,
+      "value": -23.0
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores_lufs23|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores_lufs23|system": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores_lufs23|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores_lufs23|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores_lufs23|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores_lufs23|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores_lufs23|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores|lufs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores|wavs": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores|system": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores|judges_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores|utterances_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores|untouched_by_queue": {
+      "ok": true,
+      "value": {
+        "created_at": "2026-12-02T23:28:21",
+        "summary_updated_at": "2026-12-02T23:29:27"
+      }
+    },
+    "scores|experiments/m6_f5_Asyl_s1/eval/feruza_test_scores_lufs23|same_audio_as_raw": {
+      "ok": true
+    },
+    "levels|trackc_mms_zeroshot_tts_eval": {
+      "ok": true,
+      "value": {
+        "n": 1000,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|trackc_mms_zeroshot_feruza_test": {
+      "ok": true,
+      "value": {
+        "n": 200,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|trackc_omnivoice_design_tts_eval": {
+      "ok": true,
+      "value": {
+        "n": 1000,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|trackc_omnivoice_design_feruza_test": {
+      "ok": true,
+      "value": {
+        "n": 200,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|trackc_omnivoice_fzref_tts_eval": {
+      "ok": true,
+      "value": {
+        "n": 1000,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|trackc_omnivoice_fzref_feruza_test": {
+      "ok": true,
+      "value": {
+        "n": 200,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|ground_truth_feruza_test": {
+      "ok": true,
+      "value": {
+        "n": 200,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|m4_matcha_B_full_s1_tts_eval": {
+      "ok": true,
+      "value": {
+        "n": 1000,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|m4_matcha_B_full_s1_feruza_test": {
+      "ok": true,
+      "value": {
+        "n": 200,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|m4_matcha_B_full_s2_tts_eval": {
+      "ok": true,
+      "value": {
+        "n": 1000,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|m4_matcha_B_full_s2_feruza_test": {
+      "ok": true,
+      "value": {
+        "n": 200,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|m4_matcha_B_full_s3_tts_eval": {
+      "ok": true,
+      "value": {
+        "n": 1000,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|m4_matcha_B_full_s3_feruza_test": {
+      "ok": true,
+      "value": {
+        "n": 200,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|m6_f5_A_s1_tts_eval": {
+      "ok": true,
+      "value": {
+        "n": 991,
+        "n_missing": 9,
+        "n_unusable": 0
+      }
+    },
+    "levels|m6_f5_A_s1_feruza_test": {
+      "ok": true,
+      "value": {
+        "n": 200,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|m6_f5_Asyl_s1_tts_eval": {
+      "ok": true,
+      "value": {
+        "n": 991,
+        "n_missing": 9,
+        "n_unusable": 0
+      }
+    },
+    "levels|m6_f5_Asyl_s1_feruza_test": {
+      "ok": true,
+      "value": {
+        "n": 200,
+        "n_missing": 0,
+        "n_unusable": 0
+      }
+    },
+    "levels|file_count": {
+      "ok": true,
+      "value": 17
+    }
+  },
+  "facts": {
+    "trackc_omnivoice_design|tts_eval|peak_vram_gib": 2.177,
+    "trackc_omnivoice_design|tts_eval|rtf_total_shared_gpu": 0.19673,
+    "trackc_omnivoice_design|tts_eval|wall_s": 964.61,
+    "trackc_omnivoice_design|feruza_test|peak_vram_gib": 2.085,
+    "trackc_omnivoice_design|feruza_test|rtf_total_shared_gpu": 0.13564,
+    "trackc_omnivoice_design|feruza_test|wall_s": 196.25,
+    "trackc_omnivoice_fzref|tts_eval|peak_vram_gib": 2.228,
+    "trackc_omnivoice_fzref|tts_eval|rtf_total_shared_gpu": 0.16731,
+    "trackc_omnivoice_fzref|tts_eval|wall_s": 1030.45,
+    "trackc_omnivoice_fzref|feruza_test|peak_vram_gib": 2.119,
+    "trackc_omnivoice_fzref|feruza_test|rtf_total_shared_gpu": 0.12168,
+    "trackc_omnivoice_fzref|feruza_test|wall_s": 218.08,
+    "trackc_omnivoice_design|smoke_peak_vram_gib": 2.191,
+    "trackc_omnivoice_fzref|smoke_peak_vram_gib": 3.144
+  },
+  "n_checks": 410,
+  "failed": [],
+  "ok": true
+}

@@ -1,0 +1,5 @@
+# F5 smokes (RQ3-F5; D-033, D-035, D-038), lane 0: variant A with spawned workers and without. Timings set S_F5,
+# so this queue uses the STRICT check (no foreign GPU process): bash tools/cluster/submit.sh f5smoke queues/f5smoke --time 0-03:00:00
+envs/f5/.venv/bin/python -m recipes.m6_f5.run prepare
+envs/f5/.venv/bin/python -m recipes.m6_f5.run smoke --variant A
+envs/f5/.venv/bin/python -m recipes.m6_f5.run smoke --variant A --workers 0 --out experiments/smoke_nw0_m6_f5_A

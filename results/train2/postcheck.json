@@ -1,0 +1,3943 @@
+{
+  "kind": "postcheck_train2",
+  "decisions": [
+    "D-044",
+    "D-045"
+  ],
+  "job": 3880,
+  "eqsteps_eval_checked": true,
+  "checks": {
+    "code|eval/score.py": {
+      "ok": true,
+      "value": "523b6eca75630571"
+    },
+    "code|eval/judges.py": {
+      "ok": true,
+      "value": "376f077901041687"
+    },
+    "code|eval/audio.py": {
+      "ok": true,
+      "value": "d81d28009d71f14c"
+    },
+    "code|eval/metrics.py": {
+      "ok": true,
+      "value": "ff2002e5baf5f049"
+    },
+    "code|eval/textnorm.py": {
+      "ok": true,
+      "value": "bf38ce4def3ae36d"
+    },
+    "code|eval/decision.py": {
+      "ok": true,
+      "value": "b4c78e7a06f935ec"
+    },
+    "code|eval/stats.py": {
+      "ok": true,
+      "value": "908661380febe23f"
+    },
+    "code|eval/select.py": {
+      "ok": true,
+      "value": "82be91c02e72185a"
+    },
+    "code|eval/common.py": {
+      "ok": true,
+      "value": "bcd847c68fdc3aaa"
+    },
+    "code|recipes/m4_matcha/synth.py": {
+      "ok": true,
+      "value": "cf6530667f4089f1"
+    },
+    "code|recipes/m3m5_vits/synth.py": {
+      "ok": true,
+      "value": "b53ab932ec862a58"
+    },
+    "code|frontend/translit.py": {
+      "ok": true,
+      "value": "9eb697b4432f56d9"
+    },
+    "code|frontend/normalize.py": {
+      "ok": true,
+      "value": "071ac015a5317231"
+    },
+    "code|frontend/syllables.py": {
+      "ok": true,
+      "value": "c735f27f87f552df"
+    },
+    "code|frontend/bogin_ajratish.py": {
+      "ok": true,
+      "value": "51ec03e9f65ca427"
+    },
+    "code|third_party/asr_ctc/normalize.py": {
+      "ok": true,
+      "value": "d2cb2757149baac6"
+    },
+    "m3_vits_scratch_s1|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        162500
+      ]
+    },
+    "m3_vits_scratch_s1|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m3_vits_scratch_s1|run|settings": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|run|init_weights_rehashed": {
+      "ok": true,
+      "value": "782f193d759277ee"
+    },
+    "m3_vits_scratch_s1|run|init_rule_vits": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|run|model_config_sha256": {
+      "ok": true,
+      "value": "022d7a43eeeab257"
+    },
+    "m3_vits_scratch_s1|run|train_index_sha256": {
+      "ok": true,
+      "value": "4fd6d10cfe299217"
+    },
+    "m3_vits_scratch_s1|run|val_index_sha256": {
+      "ok": true,
+      "value": "2dcc2ef22190104f"
+    },
+    "m3_vits_scratch_s1|run|vocab_sha256": {
+      "ok": true,
+      "value": "90a9d8dff52f09a5"
+    },
+    "m3_vits_scratch_s1|run|mas_cython": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|run|fp16_active": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|run|train_config_item3": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|run|layerdrop_0_epoch_165": {
+      "ok": true,
+      "value": [
+        0.0,
+        165
+      ]
+    },
+    "m3_vits_scratch_s1|grid_checkpoints": {
+      "ok": true,
+      "value": 65
+    },
+    "m3_vits_scratch_s1|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 162500,
+        "steps": 162500
+      }
+    },
+    "m3_vits_scratch_s1|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 65,
+        "n_grid": 65
+      }
+    },
+    "m3_vits_scratch_s1|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection|frozen_set": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection|not_incomplete": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection|asr_identity": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection|synth_records": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m3_vits_scratch_s1|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        125000,
+        "cer"
+      ]
+    },
+    "m3_vits_scratch_s1|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "c23460bd624b7419"
+    },
+    "m3_vits_scratch_s1|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m3_vits_scratch_s1|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|weights_eq_chosen": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|settings_item9": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|vocab": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|source": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m3_vits_scratch_s1/eval/tts_eval"
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|weights_eq_chosen": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|settings_item9": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|vocab": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|source": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m3_vits_scratch_s1/eval/feruza_test"
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m3_vits_scratch_s1|metrics|losses_finite_at_logged_steps": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        22500
+      ]
+    },
+    "m5_mms_ft_s1|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m5_mms_ft_s1|run|settings": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|run|init_weights_rehashed": {
+      "ok": true,
+      "value": "3b01dcb40519456c"
+    },
+    "m5_mms_ft_s1|run|model_config_sha256": {
+      "ok": true,
+      "value": "022d7a43eeeab257"
+    },
+    "m5_mms_ft_s1|run|train_index_sha256": {
+      "ok": true,
+      "value": "4fd6d10cfe299217"
+    },
+    "m5_mms_ft_s1|run|val_index_sha256": {
+      "ok": true,
+      "value": "2dcc2ef22190104f"
+    },
+    "m5_mms_ft_s1|run|vocab_sha256": {
+      "ok": true,
+      "value": "90a9d8dff52f09a5"
+    },
+    "m5_mms_ft_s1|run|mas_cython": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|run|fp16_active": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|run|train_config_item3": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|run|layerdrop_0_epoch_165": {
+      "ok": true,
+      "value": [
+        0.0,
+        165
+      ]
+    },
+    "m5_mms_ft_s1|grid_checkpoints": {
+      "ok": true,
+      "value": 9
+    },
+    "m5_mms_ft_s1|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 22500,
+        "steps": 22500
+      }
+    },
+    "m5_mms_ft_s1|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 9,
+        "n_grid": 9
+      }
+    },
+    "m5_mms_ft_s1|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|selection|frozen_set": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|selection|not_incomplete": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|selection|asr_identity": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|selection|synth_records": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m5_mms_ft_s1|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        22500,
+        "cer"
+      ]
+    },
+    "m5_mms_ft_s1|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "ca13d24f18c0181f"
+    },
+    "m5_mms_ft_s1|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m5_mms_ft_s1|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m5_mms_ft_s1|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|weights_eq_chosen": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|settings_item9": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|vocab": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|source": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m5_mms_ft_s1/eval/tts_eval"
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|weights_eq_chosen": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|settings_item9": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|vocab": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|source": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m5_mms_ft_s1/eval/feruza_test"
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m5_mms_ft_s1/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m5_mms_ft_s1|metrics|losses_finite_at_logged_steps": {
+      "ok": true
+    },
+    "rq2|config_hash_equal": {
+      "ok": true,
+      "value": {
+        "m3_vits_scratch_s1": "b3ccd2f6c737b8da",
+        "m5_mms_ft_s1": "b3ccd2f6c737b8da"
+      }
+    },
+    "rq2|lr_equal_until_22500": {
+      "ok": true,
+      "value": {
+        "n_steps_compared": 450,
+        "max_abs_diff": 0.0
+      }
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 162500,
+        "steps": 162500
+      }
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 9,
+        "n_grid": 9
+      }
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|candidate_sha_present": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|frozen_set": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|not_incomplete": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|asr_identity": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|step_asr_identity": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|synth_records": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|rule_reapplied": {
+      "ok": true,
+      "value": [
+        20000,
+        "cer"
+      ]
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "52c0509d16fb7fe8"
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|chosen_in_grid": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|rows_eq_main_selection": {
+      "ok": true
+    },
+    "m3_vits_scratch_s1|selection_equal_steps|same_frame_as_main": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|weights_eq_chosen": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|settings_item9": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|vocab": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|source": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m3_vits_scratch_s1/eval_eqsteps/tts_eval"
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|weights_eq_chosen": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|settings_item9": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|vocab": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|source": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m3_vits_scratch_s1/eval_eqsteps/feruza_test"
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m3_vits_scratch_s1/eval_eqsteps|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_B_usc_s1|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        65000
+      ]
+    },
+    "m4_matcha_B_usc_s1|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_usc_s1|run|filelist": {
+      "ok": true
+    },
+    "m4_matcha_B_usc_s1|run|usc_statistics": {
+      "ok": true,
+      "value": [
+        -5.587599,
+        2.205589
+      ]
+    },
+    "m4_matcha_B_usc_s1|run|checkpoints_mode_444": {
+      "ok": true,
+      "value": {
+        "n": 14,
+        "modes": [
+          "0o444"
+        ]
+      }
+    },
+    "m4_matcha_B_2h_s1_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        13000
+      ]
+    },
+    "m4_matcha_B_2h_s1_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_2h_s1_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "66f086aa7337eb8a"
+    },
+    "m4_matcha_B_2h_s1_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_2h_s1_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 13
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 13000,
+        "steps": 13000
+      }
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 13,
+        "n_grid": 13
+      }
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        11000,
+        "cer"
+      ]
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "3cb5f469de96f28c"
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_B_2h_s1_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_B_2h_s1_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_2h_s1_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_B_2h_s1_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s1_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_2h_s1_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s1_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_2h_s1_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_B_2h_s1_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_2h_s1_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_B_2h_s1_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s1_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_2h_s1_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s1_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s1_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_2h_s1_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s1_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_B_2h_s2_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        13000
+      ]
+    },
+    "m4_matcha_B_2h_s2_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_2h_s2_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "66f086aa7337eb8a"
+    },
+    "m4_matcha_B_2h_s2_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_2h_s2_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 13
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 13000,
+        "steps": 13000
+      }
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 13,
+        "n_grid": 13
+      }
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        13000,
+        "cer"
+      ]
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "9560f73fb6504c86"
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_B_2h_s2_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_B_2h_s2_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_2h_s2_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_B_2h_s2_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s2_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_2h_s2_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s2_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_2h_s2_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_B_2h_s2_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_2h_s2_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_B_2h_s2_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s2_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_2h_s2_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s2_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s2_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_2h_s2_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s2_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_B_2h_s3_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        13000
+      ]
+    },
+    "m4_matcha_B_2h_s3_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_2h_s3_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "66f086aa7337eb8a"
+    },
+    "m4_matcha_B_2h_s3_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_2h_s3_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 13
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 13000,
+        "steps": 13000
+      }
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 13,
+        "n_grid": 13
+      }
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        12000,
+        "cer"
+      ]
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "6f22750cda097133"
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_B_2h_s3_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_B_2h_s3_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_2h_s3_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_B_2h_s3_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s3_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_2h_s3_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s3_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_2h_s3_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_B_2h_s3_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_2h_s3_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_B_2h_s3_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s3_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_2h_s3_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_2h_s3_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_2h_s3_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_2h_s3_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_2h_s3_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_B_10h_s1_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        35000
+      ]
+    },
+    "m4_matcha_B_10h_s1_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_10h_s1_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "66f086aa7337eb8a"
+    },
+    "m4_matcha_B_10h_s1_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_10h_s1_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 14
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 35000,
+        "steps": 35000
+      }
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 14,
+        "n_grid": 14
+      }
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        35000,
+        "cer"
+      ]
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "21b4556207db2014"
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_B_10h_s1_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_B_10h_s1_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_10h_s1_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_B_10h_s1_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s1_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_10h_s1_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s1_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_10h_s1_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_B_10h_s1_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_10h_s1_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_B_10h_s1_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s1_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_10h_s1_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s1_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s1_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_10h_s1_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s1_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_B_10h_s2_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        35000
+      ]
+    },
+    "m4_matcha_B_10h_s2_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_10h_s2_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "66f086aa7337eb8a"
+    },
+    "m4_matcha_B_10h_s2_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_10h_s2_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 14
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 35000,
+        "steps": 35000
+      }
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 14,
+        "n_grid": 14
+      }
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        30000,
+        "cer"
+      ]
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "d2ca1895effe9833"
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_B_10h_s2_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_B_10h_s2_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_10h_s2_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_B_10h_s2_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s2_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_10h_s2_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s2_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_10h_s2_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_B_10h_s2_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_10h_s2_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_B_10h_s2_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s2_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_10h_s2_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s2_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s2_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_10h_s2_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s2_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_B_10h_s3_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        35000
+      ]
+    },
+    "m4_matcha_B_10h_s3_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_10h_s3_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "66f086aa7337eb8a"
+    },
+    "m4_matcha_B_10h_s3_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_B_10h_s3_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 14
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 35000,
+        "steps": 35000
+      }
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 14,
+        "n_grid": 14
+      }
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        30000,
+        "cer"
+      ]
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "2ce14ea17af6f7f7"
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_B_10h_s3_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_B_10h_s3_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_10h_s3_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_B_10h_s3_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s3_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_B_10h_s3_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s3_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_10h_s3_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_B_10h_s3_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_10h_s3_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_B_10h_s3_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s3_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_B_10h_s3_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_B_10h_s3_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_B_10h_s3_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_B_10h_s3_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_B_10h_s3_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_C_usc_s1|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        65000
+      ]
+    },
+    "m4_matcha_C_usc_s1|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_usc_s1|run|filelist": {
+      "ok": true
+    },
+    "m4_matcha_C_usc_s1|run|usc_statistics": {
+      "ok": true,
+      "value": [
+        -5.587599,
+        2.205589
+      ]
+    },
+    "m4_matcha_C_usc_s1|run|checkpoints_mode_444": {
+      "ok": true,
+      "value": {
+        "n": 14,
+        "modes": [
+          "0o444"
+        ]
+      }
+    },
+    "m4_matcha_C_2h_s1_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        13000
+      ]
+    },
+    "m4_matcha_C_2h_s1_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_2h_s1_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "90b325eab84df516"
+    },
+    "m4_matcha_C_2h_s1_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_2h_s1_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 13
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 13000,
+        "steps": 13000
+      }
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 13,
+        "n_grid": 13
+      }
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        11000,
+        "cer"
+      ]
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "340b9e2e80dccf29"
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_C_2h_s1_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_C_2h_s1_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_2h_s1_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_C_2h_s1_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s1_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_2h_s1_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s1_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_2h_s1_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_C_2h_s1_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_2h_s1_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_C_2h_s1_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s1_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_2h_s1_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s1_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s1_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_2h_s1_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s1_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_C_2h_s2_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        13000
+      ]
+    },
+    "m4_matcha_C_2h_s2_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_2h_s2_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "90b325eab84df516"
+    },
+    "m4_matcha_C_2h_s2_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_2h_s2_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 13
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 13000,
+        "steps": 13000
+      }
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 13,
+        "n_grid": 13
+      }
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        9000,
+        "cer"
+      ]
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "8f3c496dba3423bf"
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_C_2h_s2_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_C_2h_s2_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_2h_s2_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_C_2h_s2_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s2_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_2h_s2_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s2_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_2h_s2_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_C_2h_s2_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_2h_s2_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_C_2h_s2_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s2_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_2h_s2_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s2_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s2_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_2h_s2_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s2_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_C_2h_s3_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        13000
+      ]
+    },
+    "m4_matcha_C_2h_s3_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_2h_s3_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "90b325eab84df516"
+    },
+    "m4_matcha_C_2h_s3_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_2h_s3_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 13
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 13000,
+        "steps": 13000
+      }
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 13,
+        "n_grid": 13
+      }
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        12000,
+        "cer"
+      ]
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "0edb56efb3da2084"
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_C_2h_s3_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_C_2h_s3_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_2h_s3_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_C_2h_s3_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s3_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_2h_s3_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s3_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_2h_s3_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_C_2h_s3_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_2h_s3_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_C_2h_s3_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s3_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_2h_s3_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_2h_s3_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_2h_s3_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_2h_s3_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_2h_s3_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_C_10h_s1_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        35000
+      ]
+    },
+    "m4_matcha_C_10h_s1_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_10h_s1_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "90b325eab84df516"
+    },
+    "m4_matcha_C_10h_s1_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_10h_s1_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 14
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 35000,
+        "steps": 35000
+      }
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 14,
+        "n_grid": 14
+      }
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        7500,
+        "cer"
+      ]
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "c24366d4527918a6"
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_C_10h_s1_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_C_10h_s1_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_10h_s1_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_C_10h_s1_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s1_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_10h_s1_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s1_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_10h_s1_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_C_10h_s1_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_10h_s1_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_C_10h_s1_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s1_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_10h_s1_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s1_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s1_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_10h_s1_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s1_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_C_10h_s2_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        35000
+      ]
+    },
+    "m4_matcha_C_10h_s2_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_10h_s2_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "90b325eab84df516"
+    },
+    "m4_matcha_C_10h_s2_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_10h_s2_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 14
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 35000,
+        "steps": 35000
+      }
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 14,
+        "n_grid": 14
+      }
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        22500,
+        "cer"
+      ]
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "7eca6ba5c257b8a0"
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_C_10h_s2_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_C_10h_s2_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_10h_s2_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_C_10h_s2_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s2_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_10h_s2_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s2_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_10h_s2_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_C_10h_s2_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_10h_s2_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_C_10h_s2_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s2_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_10h_s2_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s2_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s2_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_10h_s2_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s2_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_C_10h_s3_init-usc|run|status": {
+      "ok": true,
+      "value": [
+        "completed",
+        35000
+      ]
+    },
+    "m4_matcha_C_10h_s3_init-usc|run|one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_10h_s3_init-usc|run|init_sha256_eq_usc_final": {
+      "ok": true,
+      "value": "90b325eab84df516"
+    },
+    "m4_matcha_C_10h_s3_init-usc|run|init_info_step_and_path": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|run|pair_eq_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|run|twin_one_session": {
+      "ok": true,
+      "value": 1
+    },
+    "m4_matcha_C_10h_s3_init-usc|run|num_workers_0_both": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|grid_checkpoints": {
+      "ok": true,
+      "value": 14
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|run_state": {
+      "ok": true,
+      "value": {
+        "status": "completed",
+        "max_steps": 35000,
+        "steps": 35000
+      }
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|candidates_eq_grid": {
+      "ok": true,
+      "value": {
+        "n": 14,
+        "n_grid": 14
+      }
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|candidate_sha_present": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|frozen_set": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|not_incomplete": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|candidate_counts_recomputed": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|step_asr_identity": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|synth_records": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|chosen_no_sentence_cer_gt_half": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|rule_reapplied": {
+      "ok": true,
+      "value": [
+        27500,
+        "val_loss"
+      ]
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|chosen_sha_eq_file": {
+      "ok": true,
+      "value": "fe4869b6c5457ce5"
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|chosen_in_grid": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|chosen_no_failures": {
+      "ok": true,
+      "value": {
+        "failures": 0,
+        "audio_failures": 0
+      }
+    },
+    "m4_matcha_C_10h_s3_init-usc|selection|mode_444": {
+      "ok": true,
+      "value": [
+        "0o444"
+      ]
+    },
+    "m4_matcha_C_10h_s3_init-usc|tts_eval|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|tts_eval|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|tts_eval|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|tts_eval|synth|n_items": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_10h_s3_init-usc|tts_eval|synth|n_written": {
+      "ok": true,
+      "value": [
+        1000,
+        0
+      ]
+    },
+    "m4_matcha_C_10h_s3_init-usc|tts_eval|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s3_init-usc|tts_eval|synth|wav_count": {
+      "ok": true,
+      "value": 1000
+    },
+    "m4_matcha_C_10h_s3_init-usc|tts_eval|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s3_init-usc|tts_eval|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|tts_eval|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|tts_eval|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|tts_eval|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_10h_s3_init-usc/eval/tts_eval"
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|tts_eval|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|tts_eval|scores|n_ids": {
+      "ok": true,
+      "value": 1000
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|tts_eval|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|tts_eval|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|tts_eval|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|tts_eval|scores|utterance_lines": {
+      "ok": true,
+      "value": 3000
+    },
+    "m4_matcha_C_10h_s3_init-usc|feruza_test|synth|ckpt_eq_chosen": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|feruza_test|synth|vocoder": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|feruza_test|synth|params_eq_eval1a_twin": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|feruza_test|synth|n_items": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_10h_s3_init-usc|feruza_test|synth|n_written": {
+      "ok": true,
+      "value": [
+        200,
+        0
+      ]
+    },
+    "m4_matcha_C_10h_s3_init-usc|feruza_test|synth|no_failures": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s3_init-usc|feruza_test|synth|wav_count": {
+      "ok": true,
+      "value": 200
+    },
+    "m4_matcha_C_10h_s3_init-usc|feruza_test|synth|no_tmp": {
+      "ok": true,
+      "value": 0
+    },
+    "m4_matcha_C_10h_s3_init-usc|feruza_test|synth|texts_sha256": {
+      "ok": true
+    },
+    "m4_matcha_C_10h_s3_init-usc|feruza_test|synth|finished": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|feruza_test|scores|lufs_null": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|feruza_test|scores|wavs": {
+      "ok": true,
+      "value": "experiments/m4_matcha_C_10h_s3_init-usc/eval/feruza_test"
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|feruza_test|scores|system": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|feruza_test|scores|n_ids": {
+      "ok": true,
+      "value": 200
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|feruza_test|scores|refs_sha256_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|feruza_test|scores|judges_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|feruza_test|scores|scoring_eq_reference": {
+      "ok": true
+    },
+    "experiments/m4_matcha_C_10h_s3_init-usc/eval|feruza_test|scores|utterance_lines": {
+      "ok": true,
+      "value": 600
+    },
+    "m4_matcha_B_usc_s1|final|mel_buffers": {
+      "ok": true,
+      "value": [
+        -5.587599,
+        2.205589,
+        65000
+      ]
+    },
+    "m4_matcha_B_2h_s1_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.01292,
+        2.287405,
+        11000
+      ]
+    },
+    "m4_matcha_B_2h_s2_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.01292,
+        2.287405,
+        13000
+      ]
+    },
+    "m4_matcha_B_2h_s3_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.01292,
+        2.287405,
+        12000
+      ]
+    },
+    "m4_matcha_B_10h_s1_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.017899,
+        2.285113,
+        35000
+      ]
+    },
+    "m4_matcha_B_10h_s2_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.017899,
+        2.285113,
+        30000
+      ]
+    },
+    "m4_matcha_B_10h_s3_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.017899,
+        2.285113,
+        30000
+      ]
+    },
+    "m4_matcha_C_usc_s1|final|mel_buffers": {
+      "ok": true,
+      "value": [
+        -5.587599,
+        2.205589,
+        65000
+      ]
+    },
+    "m4_matcha_C_2h_s1_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.01292,
+        2.287405,
+        11000
+      ]
+    },
+    "m4_matcha_C_2h_s2_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.01292,
+        2.287405,
+        9000
+      ]
+    },
+    "m4_matcha_C_2h_s3_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.01292,
+        2.287405,
+        12000
+      ]
+    },
+    "m4_matcha_C_10h_s1_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.017899,
+        2.285113,
+        7500
+      ]
+    },
+    "m4_matcha_C_10h_s2_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.017899,
+        2.285113,
+        22500
+      ]
+    },
+    "m4_matcha_C_10h_s3_init-usc|chosen|mel_buffers": {
+      "ok": true,
+      "value": [
+        -6.017899,
+        2.285113,
+        27500
+      ]
+    }
+  },
+  "facts": {
+    "m3_vits_scratch_s1|run|gpu_hours": 50.9725,
+    "m3_vits_scratch_s1|run|git_dirty": true,
+    "m3_vits_scratch_s1|selection|chosen_step": 125000,
+    "m3_vits_scratch_s1|selection|chosen_char_errors_of_ref_chars": [
+      202,
+      6052
+    ],
+    "m3_vits_scratch_s1|selection|decided_by": "cer",
+    "m3_vits_scratch_s1|selection|final_step_chosen": false,
+    "m3_vits_scratch_s1|metrics|log_every": 50,
+    "m3_vits_scratch_s1|metrics|rows": 3380,
+    "m3_vits_scratch_s1|metrics|train_rows": 3250,
+    "m3_vits_scratch_s1|metrics|last_step": 162500,
+    "m3_vits_scratch_s1|metrics|nonfinite_by_key": {
+      "grad_norm_g": 2
+    },
+    "m3_vits_scratch_s1|metrics|loss_duration_first10_last10": [
+      1.979,
+      1.4208
+    ],
+    "m3_vits_scratch_s1|metrics|loss_mel_first10_last10": [
+      0.7875,
+      0.4074
+    ],
+    "m3_vits_scratch_s1|metrics|loss_kl_first10_last10": [
+      1.6581,
+      1.8733
+    ],
+    "m3_vits_scratch_s1|metrics|grad_scale_min_last": [
+      128.0,
+      512.0
+    ],
+    "m3_vits_scratch_s1|metrics|val_keys": [
+      "val_items",
+      "val_loss_duration",
+      "val_loss_kl",
+      "val_loss_mel",
+      "val_loss_mel_kl",
+      "val_s"
+    ],
+    "m5_mms_ft_s1|run|gpu_hours": 6.7772,
+    "m5_mms_ft_s1|run|git_dirty": true,
+    "m5_mms_ft_s1|selection|chosen_step": 22500,
+    "m5_mms_ft_s1|selection|chosen_char_errors_of_ref_chars": [
+      199,
+      6052
+    ],
+    "m5_mms_ft_s1|selection|decided_by": "cer",
+    "m5_mms_ft_s1|selection|final_step_chosen": true,
+    "m5_mms_ft_s1|metrics|log_every": 50,
+    "m5_mms_ft_s1|metrics|rows": 468,
+    "m5_mms_ft_s1|metrics|train_rows": 450,
+    "m5_mms_ft_s1|metrics|last_step": 22500,
+    "m5_mms_ft_s1|metrics|nonfinite_by_key": {},
+    "m5_mms_ft_s1|metrics|loss_duration_first10_last10": [
+      1.5669,
+      1.4377
+    ],
+    "m5_mms_ft_s1|metrics|loss_mel_first10_last10": [
+      0.5195,
+      0.423
+    ],
+    "m5_mms_ft_s1|metrics|loss_kl_first10_last10": [
+      2.3225,
+      1.9921
+    ],
+    "m5_mms_ft_s1|metrics|grad_scale_min_last": [
+      64.0,
+      64.0
+    ],
+    "m5_mms_ft_s1|metrics|val_keys": [
+      "val_items",
+      "val_loss_duration",
+      "val_loss_kl",
+      "val_loss_mel",
+      "val_loss_mel_kl",
+      "val_s"
+    ],
+    "m3_vits_scratch_s1|selection_equal_steps|chosen_step": 20000,
+    "m3_vits_scratch_s1|selection_equal_steps|chosen_char_errors_of_ref_chars": [
+      401,
+      6052
+    ],
+    "m3_vits_scratch_s1|selection_equal_steps|decided_by": "cer",
+    "m3_vits_scratch_s1|selection_equal_steps|final_step_chosen": false,
+    "m4_matcha_B_usc_s1|run|final_ckpt_sha256": "66f086aa7337eb8a80e28e6ecc679dae74acfba1bb3b8a0ae35195eb1b670295",
+    "m4_matcha_B_usc_s1|run|gpu_hours": 4.3497,
+    "m4_matcha_B_2h_s1_init-usc|run|gpu_hours": 2.45,
+    "m4_matcha_B_2h_s1_init-usc|run|twin_gpu_hours": 2.6492,
+    "m4_matcha_B_2h_s1_init-usc|selection|chosen_step": 11000,
+    "m4_matcha_B_2h_s1_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      96,
+      6052
+    ],
+    "m4_matcha_B_2h_s1_init-usc|selection|decided_by": "cer",
+    "m4_matcha_B_2h_s1_init-usc|selection|final_step_chosen": false,
+    "m4_matcha_B_2h_s2_init-usc|run|gpu_hours": 2.8522,
+    "m4_matcha_B_2h_s2_init-usc|run|twin_gpu_hours": 2.6656,
+    "m4_matcha_B_2h_s2_init-usc|selection|chosen_step": 13000,
+    "m4_matcha_B_2h_s2_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      89,
+      6052
+    ],
+    "m4_matcha_B_2h_s2_init-usc|selection|decided_by": "cer",
+    "m4_matcha_B_2h_s2_init-usc|selection|final_step_chosen": true,
+    "m4_matcha_B_2h_s3_init-usc|run|gpu_hours": 2.9106,
+    "m4_matcha_B_2h_s3_init-usc|run|twin_gpu_hours": 2.5514,
+    "m4_matcha_B_2h_s3_init-usc|selection|chosen_step": 12000,
+    "m4_matcha_B_2h_s3_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      108,
+      6052
+    ],
+    "m4_matcha_B_2h_s3_init-usc|selection|decided_by": "cer",
+    "m4_matcha_B_2h_s3_init-usc|selection|final_step_chosen": false,
+    "m4_matcha_B_10h_s1_init-usc|run|gpu_hours": 6.25,
+    "m4_matcha_B_10h_s1_init-usc|run|twin_gpu_hours": 5.4642,
+    "m4_matcha_B_10h_s1_init-usc|selection|chosen_step": 35000,
+    "m4_matcha_B_10h_s1_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      64,
+      6052
+    ],
+    "m4_matcha_B_10h_s1_init-usc|selection|decided_by": "cer",
+    "m4_matcha_B_10h_s1_init-usc|selection|final_step_chosen": true,
+    "m4_matcha_B_10h_s2_init-usc|run|gpu_hours": 5.7994,
+    "m4_matcha_B_10h_s2_init-usc|run|twin_gpu_hours": 5.9208,
+    "m4_matcha_B_10h_s2_init-usc|selection|chosen_step": 30000,
+    "m4_matcha_B_10h_s2_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      63,
+      6052
+    ],
+    "m4_matcha_B_10h_s2_init-usc|selection|decided_by": "cer",
+    "m4_matcha_B_10h_s2_init-usc|selection|final_step_chosen": false,
+    "m4_matcha_B_10h_s3_init-usc|run|gpu_hours": 5.0767,
+    "m4_matcha_B_10h_s3_init-usc|run|twin_gpu_hours": 5.9722,
+    "m4_matcha_B_10h_s3_init-usc|selection|chosen_step": 30000,
+    "m4_matcha_B_10h_s3_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      58,
+      6052
+    ],
+    "m4_matcha_B_10h_s3_init-usc|selection|decided_by": "cer",
+    "m4_matcha_B_10h_s3_init-usc|selection|final_step_chosen": false,
+    "m4_matcha_C_usc_s1|run|final_ckpt_sha256": "90b325eab84df5168ca5edbee177bd8213d96cdd775239d3aaf2379511bad288",
+    "m4_matcha_C_usc_s1|run|gpu_hours": 4.5522,
+    "m4_matcha_C_2h_s1_init-usc|run|gpu_hours": 2.4031,
+    "m4_matcha_C_2h_s1_init-usc|run|twin_gpu_hours": 2.9064,
+    "m4_matcha_C_2h_s1_init-usc|selection|chosen_step": 11000,
+    "m4_matcha_C_2h_s1_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      93,
+      6052
+    ],
+    "m4_matcha_C_2h_s1_init-usc|selection|decided_by": "cer",
+    "m4_matcha_C_2h_s1_init-usc|selection|final_step_chosen": false,
+    "m4_matcha_C_2h_s2_init-usc|run|gpu_hours": 2.5681,
+    "m4_matcha_C_2h_s2_init-usc|run|twin_gpu_hours": 2.7975,
+    "m4_matcha_C_2h_s2_init-usc|selection|chosen_step": 9000,
+    "m4_matcha_C_2h_s2_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      97,
+      6052
+    ],
+    "m4_matcha_C_2h_s2_init-usc|selection|decided_by": "cer",
+    "m4_matcha_C_2h_s2_init-usc|selection|final_step_chosen": false,
+    "m4_matcha_C_2h_s3_init-usc|run|gpu_hours": 2.6969,
+    "m4_matcha_C_2h_s3_init-usc|run|twin_gpu_hours": 3.5728,
+    "m4_matcha_C_2h_s3_init-usc|selection|chosen_step": 12000,
+    "m4_matcha_C_2h_s3_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      92,
+      6052
+    ],
+    "m4_matcha_C_2h_s3_init-usc|selection|decided_by": "cer",
+    "m4_matcha_C_2h_s3_init-usc|selection|final_step_chosen": false,
+    "m4_matcha_C_10h_s1_init-usc|run|gpu_hours": 5.6758,
+    "m4_matcha_C_10h_s1_init-usc|run|twin_gpu_hours": 6.3581,
+    "m4_matcha_C_10h_s1_init-usc|selection|chosen_step": 7500,
+    "m4_matcha_C_10h_s1_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      72,
+      6052
+    ],
+    "m4_matcha_C_10h_s1_init-usc|selection|decided_by": "cer",
+    "m4_matcha_C_10h_s1_init-usc|selection|final_step_chosen": false,
+    "m4_matcha_C_10h_s2_init-usc|run|gpu_hours": 5.5461,
+    "m4_matcha_C_10h_s2_init-usc|run|twin_gpu_hours": 6.4569,
+    "m4_matcha_C_10h_s2_init-usc|selection|chosen_step": 22500,
+    "m4_matcha_C_10h_s2_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      60,
+      6052
+    ],
+    "m4_matcha_C_10h_s2_init-usc|selection|decided_by": "cer",
+    "m4_matcha_C_10h_s2_init-usc|selection|final_step_chosen": false,
+    "m4_matcha_C_10h_s3_init-usc|run|gpu_hours": 6.0925,
+    "m4_matcha_C_10h_s3_init-usc|run|twin_gpu_hours": 6.3647,
+    "m4_matcha_C_10h_s3_init-usc|selection|chosen_step": 27500,
+    "m4_matcha_C_10h_s3_init-usc|selection|chosen_char_errors_of_ref_chars": [
+      61,
+      6052
+    ],
+    "m4_matcha_C_10h_s3_init-usc|selection|decided_by": "val_loss",
+    "m4_matcha_C_10h_s3_init-usc|selection|final_step_chosen": false
+  },
+  "n_checks": 940,
+  "failed": [],
+  "ok": true
+}

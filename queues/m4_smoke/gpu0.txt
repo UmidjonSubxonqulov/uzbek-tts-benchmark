@@ -1,0 +1,5 @@
+# Matcha smoke (recipes/m4_matcha/README.md). Needs the prep job's manifests and envs/matcha (setup_env.sh).
+# Submit: bash tools/cluster/submit.sh m4smoke queues/m4_smoke --time 02:00:00
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run export --variants A B C --subsets full 10h 2h --workers 16
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run smoke --variant B
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run smoke --variant A

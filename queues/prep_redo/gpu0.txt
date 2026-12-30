@@ -1,0 +1,3 @@
+# Prep redo (D-022): quietest-window cuts and clipping threshold 0.01; reruns align and everything downstream.
+# Submit: bash tools/cluster/submit.sh prepredo queues/prep_redo --time 0-02:00:00
+envs/data/.venv/bin/python -m prep.feruza --root . --steps align,asr,filter,split,resample --redo align --cut-at quietest --max-clip 0.01 --device cuda --workers 32

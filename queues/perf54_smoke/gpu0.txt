@@ -1,0 +1,27 @@
+# R3 perf54 SMOKE (D-053): correctness of every adapter on GPU and CPU with 2 / 1 sentences; the
+# timings are not used. Relaxed check allowed (D-038): results do not depend on speed.
+#   UZTTS_FOREIGN_GPU_OK_MIB=2000 bash tools/cluster/submit.sh perf54smoke queues/perf54_smoke --time 0-01:30:00
+envs/vits/.venv/bin/python -m eval.perf54 run --system m3_vits_scratch_s1 --device cuda --out experiments/perf54_smoke/m3_vits_scratch_s1/cuda.json --smoke --allow-foreign
+envs/vits/.venv/bin/python -m eval.perf54 run --system m3_vits_scratch_eqsteps_s1 --device cuda --out experiments/perf54_smoke/m3_vits_scratch_eqsteps_s1/cuda.json --smoke --allow-foreign
+envs/vits/.venv/bin/python -m eval.perf54 run --system m5_mms_ft_s1 --device cuda --out experiments/perf54_smoke/m5_mms_ft_s1/cuda.json --smoke --allow-foreign
+envs/vits/.venv/bin/python -m eval.perf54 run --system trackc_mms_zeroshot --device cuda --out experiments/perf54_smoke/trackc_mms_zeroshot/cuda.json --smoke --allow-foreign
+envs/matcha/.venv/bin/python -m eval.perf54 run --system m4_matcha_A_full_s1 --device cuda --out experiments/perf54_smoke/m4_matcha_A_full_s1/cuda.json --smoke --allow-foreign
+envs/matcha/.venv/bin/python -m eval.perf54 run --system m4_matcha_B_full_s1 --device cuda --out experiments/perf54_smoke/m4_matcha_B_full_s1/cuda.json --smoke --allow-foreign
+envs/matcha/.venv/bin/python -m eval.perf54 run --system m4_matcha_C_full_s1 --device cuda --out experiments/perf54_smoke/m4_matcha_C_full_s1/cuda.json --smoke --allow-foreign
+envs/matcha/.venv/bin/python -m eval.perf54 run --system m4_matcha_B_2h_s1_init-usc --device cuda --out experiments/perf54_smoke/m4_matcha_B_2h_s1_init-usc/cuda.json --smoke --allow-foreign
+envs/f5/.venv/bin/python -m eval.perf54 run --system m6_f5_A_s1 --device cuda --out experiments/perf54_smoke/m6_f5_A_s1/cuda.json --smoke --allow-foreign
+envs/f5/.venv/bin/python -m eval.perf54 run --system m6_f5_Asyl_s1 --device cuda --out experiments/perf54_smoke/m6_f5_Asyl_s1/cuda.json --smoke --allow-foreign
+envs/trackc/omnivoice/.venv/bin/python -m eval.perf54 run --system trackc_omnivoice_design --device cuda --out experiments/perf54_smoke/trackc_omnivoice_design/cuda.json --smoke --allow-foreign
+envs/trackc/omnivoice/.venv/bin/python -m eval.perf54 run --system trackc_omnivoice_fzref --device cuda --out experiments/perf54_smoke/trackc_omnivoice_fzref/cuda.json --smoke --allow-foreign
+envs/vits/.venv/bin/python -m eval.perf54 run --system m3_vits_scratch_s1 --device cpu --out experiments/perf54_smoke/m3_vits_scratch_s1/cpu.json --smoke --allow-foreign
+envs/vits/.venv/bin/python -m eval.perf54 run --system m3_vits_scratch_eqsteps_s1 --device cpu --out experiments/perf54_smoke/m3_vits_scratch_eqsteps_s1/cpu.json --smoke --allow-foreign
+envs/vits/.venv/bin/python -m eval.perf54 run --system m5_mms_ft_s1 --device cpu --out experiments/perf54_smoke/m5_mms_ft_s1/cpu.json --smoke --allow-foreign
+envs/vits/.venv/bin/python -m eval.perf54 run --system trackc_mms_zeroshot --device cpu --out experiments/perf54_smoke/trackc_mms_zeroshot/cpu.json --smoke --allow-foreign
+envs/matcha/.venv/bin/python -m eval.perf54 run --system m4_matcha_A_full_s1 --device cpu --out experiments/perf54_smoke/m4_matcha_A_full_s1/cpu.json --smoke --allow-foreign
+envs/matcha/.venv/bin/python -m eval.perf54 run --system m4_matcha_B_full_s1 --device cpu --out experiments/perf54_smoke/m4_matcha_B_full_s1/cpu.json --smoke --allow-foreign
+envs/matcha/.venv/bin/python -m eval.perf54 run --system m4_matcha_C_full_s1 --device cpu --out experiments/perf54_smoke/m4_matcha_C_full_s1/cpu.json --smoke --allow-foreign
+envs/matcha/.venv/bin/python -m eval.perf54 run --system m4_matcha_B_2h_s1_init-usc --device cpu --out experiments/perf54_smoke/m4_matcha_B_2h_s1_init-usc/cpu.json --smoke --allow-foreign
+envs/f5/.venv/bin/python -m eval.perf54 run --system m6_f5_A_s1 --device cpu --out experiments/perf54_smoke/m6_f5_A_s1/cpu.json --smoke --allow-foreign
+envs/f5/.venv/bin/python -m eval.perf54 run --system m6_f5_Asyl_s1 --device cpu --out experiments/perf54_smoke/m6_f5_Asyl_s1/cpu.json --smoke --allow-foreign
+envs/trackc/omnivoice/.venv/bin/python -m eval.perf54 run --system trackc_omnivoice_design --device cpu --out experiments/perf54_smoke/trackc_omnivoice_design/cpu.json --smoke --allow-foreign
+envs/trackc/omnivoice/.venv/bin/python -m eval.perf54 run --system trackc_omnivoice_fzref --device cpu --out experiments/perf54_smoke/trackc_omnivoice_fzref/cpu.json --smoke --allow-foreign

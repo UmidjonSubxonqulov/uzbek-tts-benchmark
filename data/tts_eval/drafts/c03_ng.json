@@ -1,0 +1,2239 @@
+{
+ "key": "c03_ng",
+ "n": 100,
+ "desc": "Category 3: ng. Half the sentences with word-final ng (tong, ming, keling, bering, ko'ring, dong, qo'ng'iroq is NOT final - careful) and half with word-internal n+g (singil, dengiz, menga, yangi, ko'ngil, tongda, mingta, sening, bunga). Each sentence has >= 2 ng words. Also add the field 'ng_kind': 'final' | 'internal' | 'both'.",
+ "sentences": [
+  {
+   "text": "Tong otishi bilan qushlarning sayrashi butun bog'ni to'ldirdi.",
+   "extra": {
+    "id": "c03_001",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "tong",
+     "qushlarning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "nature",
+    "n_words": 8,
+    "text_norm": "tong otishi bilan qushlarning sayrashi butun bog'ni to'ldirdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Eng yaqin do'sting kimligini qiyin kunlarda bilib olasan.",
+   "extra": {
+    "id": "c03_002",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "eng",
+     "do'sting"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "friendship",
+    "n_words": 8,
+    "text_norm": "eng yaqin do'sting kimligini qiyin kunlarda bilib olasan.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Ertalab barvaqt turing, nonushta qiling va darsga kechikmang.",
+   "extra": {
+    "id": "c03_003",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "turing",
+     "qiling",
+     "kechikmang"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final",
+     "final"
+    ],
+    "topic": "school",
+    "n_words": 8,
+    "text_norm": "ertalab barvaqt turing, nonushta qiling va darsga kechikmang.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Shahrimizning eng baland binosi o'ttiz qavatdan iborat.",
+   "extra": {
+    "id": "c03_004",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "shahrimizning",
+     "eng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "city",
+    "n_words": 7,
+    "text_norm": "shahrimizning eng baland binosi o'ttiz qavatdan iborat.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Kuzda chinorlarning sarg'aygan barglari xiyobonni eng go'zal manzaraga aylantiradi.",
+   "extra": {
+    "id": "c03_005",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "chinorlarning",
+     "eng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "nature",
+    "n_words": 9,
+    "text_norm": "kuzda chinorlarning sarg'aygan barglari xiyobonni eng go'zal manzaraga aylantiradi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Palov uchun guruchni bir necha marta yuving va iliq suvda ivitib qo'ying.",
+   "extra": {
+    "id": "c03_006",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "yuving",
+     "qo'ying"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "food",
+    "n_words": 12,
+    "text_norm": "palov uchun guruchni bir necha marta yuving va iliq suvda ivitib qo'ying.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bugun havo juda issiq bo'ladi, shuning uchun bosh kiyim kiyib oling.",
+   "extra": {
+    "id": "c03_007",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "shuning",
+     "oling"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "weather",
+    "n_words": 11,
+    "text_norm": "bugun havo juda issiq bo'ladi, shuning uchun bosh kiyim kiyib oling.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Jamoamizning hujumchisi o'yinning oxirgi daqiqasida gol urdi.",
+   "extra": {
+    "id": "c03_008",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "jamoamizning",
+     "o'yinning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "sport",
+    "n_words": 7,
+    "text_norm": "jamoamizning hujumchisi o'yinning oxirgi daqiqasida gol urdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Agar telefonning quvvati tugab qolsa, uni darhol zaryadga ulang.",
+   "extra": {
+    "id": "c03_009",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "telefonning",
+     "ulang"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "technology",
+    "n_words": 9,
+    "text_norm": "agar telefonning quvvati tugab qolsa, uni darhol zaryadga ulang.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Oyning yorug'ligi aslida Quyosh nurining aksidir.",
+   "extra": {
+    "id": "c03_010",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "oyning",
+     "nurining"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "science",
+    "n_words": 6,
+    "text_norm": "oyning yorug'ligi aslida quyosh nurining aksidir.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Darslikni o'n beshinchi sahifadan oching va birinchi mashqni yozing.",
+   "extra": {
+    "id": "c03_011",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "oching",
+     "yozing"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "school",
+    "n_words": 9,
+    "text_norm": "darslikni o'n beshinchi sahifadan oching va birinchi mashqni yozing.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Mening akam har kuni tong saharda ishga jo'naydi.",
+   "extra": {
+    "id": "c03_012",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "mening",
+     "tong"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "family",
+    "n_words": 8,
+    "text_norm": "mening akam har kuni tong saharda ishga jo'naydi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Alisher Navoiyning g'azallari hozir ham eng ko'p o'qiladigan she'rlar qatoriga kiradi.",
+   "extra": {
+    "id": "c03_013",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "navoiyning",
+     "eng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "culture",
+    "n_words": 11,
+    "text_norm": "alisher navoiyning g'azallari hozir ham eng ko'p o'qiladigan she'rlar qatoriga kiradi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bozordan qaytishda bir bog' ko'kat olib keling, uni unutib qo'ymang.",
+   "extra": {
+    "id": "c03_014",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "keling",
+     "qo'ymang"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "daily life",
+    "n_words": 10,
+    "text_norm": "bozordan qaytishda bir bog' ko'kat olib keling, uni unutib qo'ymang.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Kechasi kuchli shamol turib, hovlining har bir burchagini chang bosdi.",
+   "extra": {
+    "id": "c03_015",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "hovlining",
+     "chang"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "weather",
+    "n_words": 10,
+    "text_norm": "kechasi kuchli shamol turib, hovlining har bir burchagini chang bosdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Rahbarning topshirig'ini o'z vaqtida bajarish har bir xodimning burchidir.",
+   "extra": {
+    "id": "c03_016",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "rahbarning",
+     "xodimning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "work",
+    "n_words": 9,
+    "text_norm": "rahbarning topshirig'ini o'z vaqtida bajarish har bir xodimning burchidir.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Baland tog'larning cho'qqilaridagi qor yozning o'rtasigacha ham erimaydi.",
+   "extra": {
+    "id": "c03_017",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "tog'larning",
+     "yozning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "nature",
+    "n_words": 8,
+    "text_norm": "baland tog'larning cho'qqilaridagi qor yozning o'rtasigacha ham erimaydi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Musobaqaning eng tezkor yuguruvchisi oltin medalni qo'lga kiritdi.",
+   "extra": {
+    "id": "c03_018",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "musobaqaning",
+     "eng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "sport",
+    "n_words": 8,
+    "text_norm": "musobaqaning eng tezkor yuguruvchisi oltin medalni qo'lga kiritdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Kompyuterning xotirasi to'lib qolsa, keraksiz fayllarni o'chiring.",
+   "extra": {
+    "id": "c03_019",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "kompyuterning",
+     "o'chiring"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "technology",
+    "n_words": 7,
+    "text_norm": "kompyuterning xotirasi to'lib qolsa, keraksiz fayllarni o'chiring.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bu shaharning eng qadimiy bozori qayerda joylashgan?",
+   "extra": {
+    "id": "c03_020",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "shaharning",
+     "eng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "travel",
+    "n_words": 7,
+    "text_norm": "bu shaharning eng qadimiy bozori qayerda joylashgan?",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Poyezdning jo'nashiga o'n daqiqa qoldi, tezroq yuring!",
+   "extra": {
+    "id": "c03_021",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "poyezdning",
+     "yuring"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "travel",
+    "n_words": 7,
+    "text_norm": "poyezdning jo'nashiga o'n daqiqa qoldi, tezroq yuring!",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Onang bilan otang seni kechki ovqatga kutishyapti.",
+   "extra": {
+    "id": "c03_022",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "onang",
+     "otang"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "family",
+    "n_words": 7,
+    "text_norm": "onang bilan otang seni kechki ovqatga kutishyapti.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Toza suvning muzlash nuqtasi nol darajaga teng.",
+   "extra": {
+    "id": "c03_023",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "suvning",
+     "teng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "science",
+    "n_words": 7,
+    "text_norm": "toza suvning muzlash nuqtasi nol darajaga teng.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bayram kechasi otilgan mushaklarning rang-barang uchqunlari osmonni yoritdi.",
+   "extra": {
+    "id": "c03_024",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "mushaklarning",
+     "rang",
+     "barang"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final",
+     "final"
+    ],
+    "topic": "culture",
+    "n_words": 8,
+    "text_norm": "bayram kechasi otilgan mushaklarning rang-barang uchqunlari osmonni yoritdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Ko'lning tiniq suvida baliqlarning suzib yurgani yaqqol ko'rinadi.",
+   "extra": {
+    "id": "c03_025",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "ko'lning",
+     "baliqlarning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "nature",
+    "n_words": 8,
+    "text_norm": "ko'lning tiniq suvida baliqlarning suzib yurgani yaqqol ko'rinadi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Fermerning aytishicha, bu yil uzum oxirgi o'n yilning eng mo'l hosilini berdi.",
+   "extra": {
+    "id": "c03_026",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "fermerning",
+     "yilning",
+     "eng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final",
+     "final"
+    ],
+    "topic": "work",
+    "n_words": 12,
+    "text_norm": "fermerning aytishicha, bu yil uzum oxirgi o'n yilning eng mo'l hosilini berdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Iltimos, kutubxonada sekinroq gapiring va boshqalarga xalaqit bermang.",
+   "extra": {
+    "id": "c03_027",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "gapiring",
+     "bermang"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "school",
+    "n_words": 8,
+    "text_norm": "iltimos, kutubxonada sekinroq gapiring va boshqalarga xalaqit bermang.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Amir Temurning haykali Toshkentning markazida joylashgan.",
+   "extra": {
+    "id": "c03_028",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "temurning",
+     "toshkentning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "history",
+    "n_words": 6,
+    "text_norm": "amir temurning haykali toshkentning markazida joylashgan.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Shaxmatda raqibning yurishini oldindan ko'ra bilish g'alabaning kalitidir.",
+   "extra": {
+    "id": "c03_029",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "raqibning",
+     "g'alabaning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "sport",
+    "n_words": 8,
+    "text_norm": "shaxmatda raqibning yurishini oldindan ko'ra bilish g'alabaning kalitidir.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Internetning tezligi oshgani sayin videolarning sifati ham yaxshilanadi.",
+   "extra": {
+    "id": "c03_030",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "internetning",
+     "videolarning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "technology",
+    "n_words": 8,
+    "text_norm": "internetning tezligi oshgani sayin videolarning sifati ham yaxshilanadi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Ertaga tong paytida quyuq tuman tushishi kutilmoqda, haydovchilar, ehtiyot bo'ling!",
+   "extra": {
+    "id": "c03_031",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "tong",
+     "bo'ling"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "weather",
+    "n_words": 10,
+    "text_norm": "ertaga tong paytida quyuq tuman tushishi kutilmoqda, haydovchilar, ehtiyot bo'ling!",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Qovunning eng shirin navlari Xorazmda yetishtiriladi.",
+   "extra": {
+    "id": "c03_032",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "qovunning",
+     "eng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "food",
+    "n_words": 6,
+    "text_norm": "qovunning eng shirin navlari xorazmda yetishtiriladi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bobomning bog'ida olma, o'rik va uzumning har xil navlari bor.",
+   "extra": {
+    "id": "c03_033",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "bobomning",
+     "uzumning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "family",
+    "n_words": 10,
+    "text_norm": "bobomning bog'ida olma, o'rik va uzumning har xil navlari bor.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Sinfimizning eng a'lochi o'quvchisi viloyat olimpiadasida g'olib chiqdi.",
+   "extra": {
+    "id": "c03_034",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "sinfimizning",
+     "eng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "school",
+    "n_words": 8,
+    "text_norm": "sinfimizning eng a'lochi o'quvchisi viloyat olimpiadasida g'olib chiqdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Dutorning mayin ovozi xonaning sukunatini buzdi.",
+   "extra": {
+    "id": "c03_035",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "dutorning",
+     "xonaning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "culture",
+    "n_words": 6,
+    "text_norm": "dutorning mayin ovozi xonaning sukunatini buzdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Buxoroning tor ko'chalarida adashib qolmaslik uchun xaritaga qarang.",
+   "extra": {
+    "id": "c03_036",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "buxoroning",
+     "qarang"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "travel",
+    "n_words": 8,
+    "text_norm": "buxoroning tor ko'chalarida adashib qolmaslik uchun xaritaga qarang.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Keling, avval choy iching, keyin gaplashamiz.",
+   "extra": {
+    "id": "c03_037",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "keling",
+     "iching"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "daily life",
+    "n_words": 6,
+    "text_norm": "keling, avval choy iching, keyin gaplashamiz.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Asalarining umri qisqa bo'lsa-da, uning mehnati beqiyos.",
+   "extra": {
+    "id": "c03_038",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "asalarining",
+     "uning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "nature",
+    "n_words": 7,
+    "text_norm": "asalarining umri qisqa bo'lsa-da, uning mehnati beqiyos.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Daryoning qirg'og'ida o'sgan tollarning shoxlari suvga egilib turibdi.",
+   "extra": {
+    "id": "c03_039",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "daryoning",
+     "tollarning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "nature",
+    "n_words": 8,
+    "text_norm": "daryoning qirg'og'ida o'sgan tollarning shoxlari suvga egilib turibdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Kutubxonamizning fondida ikki ming jilddan ortiq noyob qo'lyozma saqlanadi.",
+   "extra": {
+    "id": "c03_040",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "kutubxonamizning",
+     "ming"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "culture",
+    "n_words": 9,
+    "text_norm": "kutubxonamizning fondida ikki ming jilddan ortiq noyob qo'lyozma saqlanadi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Sening fikring qanday, bu rejani amalga oshirsak bo'ladimi?",
+   "extra": {
+    "id": "c03_041",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "sening",
+     "fikring"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "work",
+    "n_words": 8,
+    "text_norm": "sening fikring qanday, bu rejani amalga oshirsak bo'ladimi?",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true,
+    "note": "sening is word-final ng per the frontend (s,e,n,i,ng), not internal as the task brief listed it"
+   }
+  },
+  {
+   "text": "Tong shabadasi dalaning salqin havosini xonaga olib kirdi.",
+   "extra": {
+    "id": "c03_042",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "tong",
+     "dalaning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "nature",
+    "n_words": 8,
+    "text_norm": "tong shabadasi dalaning salqin havosini xonaga olib kirdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Shifokorning maslahatiga ko'ra, kunning birinchi yarmida ko'proq suv iching.",
+   "extra": {
+    "id": "c03_043",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "shifokorning",
+     "kunning",
+     "iching"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final",
+     "final"
+    ],
+    "topic": "health",
+    "n_words": 9,
+    "text_norm": "shifokorning maslahatiga ko'ra, kunning birinchi yarmida ko'proq suv iching.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Kulolning qo'lida oddiy loy eng nafis ko'zaga aylandi.",
+   "extra": {
+    "id": "c03_044",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "kulolning",
+     "eng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "culture",
+    "n_words": 8,
+    "text_norm": "kulolning qo'lida oddiy loy eng nafis ko'zaga aylandi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bolalarning quvnoq kulgisi butun mahallaning diqqatini tortdi.",
+   "extra": {
+    "id": "c03_045",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "final",
+    "ng_words": [
+     "bolalarning",
+     "mahallaning"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "final"
+    ],
+    "topic": "daily life",
+    "n_words": 7,
+    "text_norm": "bolalarning quvnoq kulgisi butun mahallaning diqqatini tortdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Kichik singlim har kuni kechqurun menga maktabda o'rgangan she'rlarini aytib beradi.",
+   "extra": {
+    "id": "c03_046",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "singlim",
+     "menga",
+     "o'rgangan"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal",
+     "internal"
+    ],
+    "topic": "family",
+    "n_words": 11,
+    "text_norm": "kichik singlim har kuni kechqurun menga maktabda o'rgangan she'rlarini aytib beradi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Yozgi ta'tilda oilamiz bilan dengiz bo'yiga borib, yangi do'stlar orttirdik.",
+   "extra": {
+    "id": "c03_047",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "dengiz",
+     "yangi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "travel",
+    "n_words": 10,
+    "text_norm": "yozgi ta'tilda oilamiz bilan dengiz bo'yiga borib, yangi do'stlar orttirdik.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Ko'nglim sezib turibdi, bugungi imtihon yaxshi o'tadi.",
+   "extra": {
+    "id": "c03_048",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "ko'nglim",
+     "bugungi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "school",
+    "n_words": 7,
+    "text_norm": "ko'nglim sezib turibdi, bugungi imtihon yaxshi o'tadi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Tongda yaylovga chiqqan cho'ponlar tungacha suruv yonidan jilishmadi.",
+   "extra": {
+    "id": "c03_049",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "tongda",
+     "tungacha"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "nature",
+    "n_words": 8,
+    "text_norm": "tongda yaylovga chiqqan cho'ponlar tungacha suruv yonidan jilishmadi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bayram zalini bezash uchun mingta rangli shar sotib olindi.",
+   "extra": {
+    "id": "c03_050",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "mingta",
+     "rangli"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "culture",
+    "n_words": 9,
+    "text_norm": "bayram zalini bezash uchun mingta rangli shar sotib olindi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Unga ayt, ertangi uchrashuv soat to'qqizga ko'chirildi.",
+   "extra": {
+    "id": "c03_051",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "unga",
+     "ertangi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "work",
+    "n_words": 7,
+    "text_norm": "unga ayt, ertangi uchrashuv soat to'qqizga ko'chirildi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bunga ishonish qiyin, ammo bu ingichka ko'prik yuz yildan beri buzilmay turibdi.",
+   "extra": {
+    "id": "c03_052",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "bunga",
+     "ingichka"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "travel",
+    "n_words": 12,
+    "text_norm": "bunga ishonish qiyin, ammo bu ingichka ko'prik yuz yildan beri buzilmay turibdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bugungi darsda ingliz tilidan yangi so'zlarni yodladik.",
+   "extra": {
+    "id": "c03_053",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "bugungi",
+     "ingliz",
+     "yangi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal",
+     "internal"
+    ],
+    "topic": "school",
+    "n_words": 7,
+    "text_norm": "bugungi darsda ingliz tilidan yangi so'zlarni yodladik.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Namanganga boradigan avtobus keyingi soatda jo'naydi.",
+   "extra": {
+    "id": "c03_054",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "namanganga",
+     "keyingi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "travel",
+    "n_words": 6,
+    "text_norm": "namanganga boradigan avtobus keyingi soatda jo'naydi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Tungi yomg'irdan keyin tongda havo juda musaffo bo'lib qoldi.",
+   "extra": {
+    "id": "c03_055",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "tungi",
+     "tongda"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "weather",
+    "n_words": 9,
+    "text_norm": "tungi yomg'irdan keyin tongda havo juda musaffo bo'lib qoldi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Yangam bayramga atab yangi retsept bo'yicha mazali somsa pishirdi.",
+   "extra": {
+    "id": "c03_056",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yangam",
+     "yangi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "food",
+    "n_words": 9,
+    "text_norm": "yangam bayramga atab yangi retsept bo'yicha mazali somsa pishirdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Yengil vazn toifasidagi kurashchimiz finalda raqibini yengib, chempion bo'ldi.",
+   "extra": {
+    "id": "c03_057",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yengil",
+     "yengib"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "sport",
+    "n_words": 9,
+    "text_norm": "yengil vazn toifasidagi kurashchimiz finalda raqibini yengib, chempion bo'ldi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Yangi ilovani telefonga yuklab olish bir necha daqiqa vaqt oladi.",
+   "extra": {
+    "id": "c03_058",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yangi",
+     "telefonga"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "technology",
+    "n_words": 10,
+    "text_norm": "yangi ilovani telefonga yuklab olish bir necha daqiqa vaqt oladi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Onam meni yangi ochilgan do'konga non olib kelishga yubordi.",
+   "extra": {
+    "id": "c03_059",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yangi",
+     "do'konga"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "daily life",
+    "n_words": 9,
+    "text_norm": "onam meni yangi ochilgan do'konga non olib kelishga yubordi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Musiqa to'garagida avval yangi kuyni diqqat bilan tingladik, so'ngra uni birgalikda kuyladik.",
+   "extra": {
+    "id": "c03_060",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yangi",
+     "tingladik",
+     "so'ngra"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal",
+     "internal"
+    ],
+    "topic": "culture",
+    "n_words": 12,
+    "text_norm": "musiqa to'garagida avval yangi kuyni diqqat bilan tingladik, so'ngra uni birgalikda kuyladik.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Shanba kuni ko'ngilli yoshlar shahar chetidagi o'rmonga borib, ko'chat o'tqazishdi.",
+   "extra": {
+    "id": "c03_061",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "ko'ngilli",
+     "o'rmonga"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "nature",
+    "n_words": 10,
+    "text_norm": "shanba kuni ko'ngilli yoshlar shahar chetidagi o'rmonga borib, ko'chat o'tqazishdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Angren shahri ko'mir konlari bilan tanilgan, u Ohangaron daryosi vodiysida joylashgan.",
+   "extra": {
+    "id": "c03_062",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "angren",
+     "ohangaron"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "work",
+    "n_words": 11,
+    "text_norm": "angren shahri ko'mir konlari bilan tanilgan, u ohangaron daryosi vodiysida joylashgan.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Kechqurun hovlida mangal yoqib, yangi qo'shnilarimizni kabobga taklif qildik.",
+   "extra": {
+    "id": "c03_063",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "mangal",
+     "yangi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "food",
+    "n_words": 9,
+    "text_norm": "kechqurun hovlida mangal yoqib, yangi qo'shnilarimizni kabobga taklif qildik.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Alyuminiy yengil va zanglamaydigan metall bo'lgani uchun samolyotsozlikda ko'p ishlatiladi.",
+   "extra": {
+    "id": "c03_064",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yengil",
+     "zanglamaydigan"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "science",
+    "n_words": 10,
+    "text_norm": "alyuminiy yengil va zanglamaydigan metall bo'lgani uchun samolyotsozlikda ko'p ishlatiladi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bobom yoshligida dengizda ishlagani haqida menga ko'p marta gapirib bergan.",
+   "extra": {
+    "id": "c03_065",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "dengizda",
+     "menga"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "family",
+    "n_words": 10,
+    "text_norm": "bobom yoshligida dengizda ishlagani haqida menga ko'p marta gapirib bergan.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bo'limimizga ishga olingan muhandis Angliyada tahsil olgan.",
+   "extra": {
+    "id": "c03_066",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "olingan",
+     "angliyada"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "work",
+    "n_words": 7,
+    "text_norm": "bo'limimizga ishga olingan muhandis angliyada tahsil olgan.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Sinoptiklar bugungi iliq havo uzoq davom etmasligini, keyingi haftada keskin sovuq tushishini aytmoqda.",
+   "extra": {
+    "id": "c03_067",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "bugungi",
+     "keyingi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "weather",
+    "n_words": 13,
+    "text_norm": "sinoptiklar bugungi iliq havo uzoq davom etmasligini, keyingi haftada keskin sovuq tushishini aytmoqda.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Tengdoshlarim bilan kutubxonaga borib, yangi kelgan kitoblarni varaqlab chiqdik.",
+   "extra": {
+    "id": "c03_068",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "tengdoshlarim",
+     "yangi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "school",
+    "n_words": 9,
+    "text_norm": "tengdoshlarim bilan kutubxonaga borib, yangi kelgan kitoblarni varaqlab chiqdik.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bu tenglamani yechish menga ancha qiyin tuyuldi.",
+   "extra": {
+    "id": "c03_069",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "tenglamani",
+     "menga"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "school",
+    "n_words": 7,
+    "text_norm": "bu tenglamani yechish menga ancha qiyin tuyuldi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Dasturxonga tortilgan ingichka lag'mon mehmonlarga juda yoqdi.",
+   "extra": {
+    "id": "c03_070",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "dasturxonga",
+     "ingichka"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "food",
+    "n_words": 7,
+    "text_norm": "dasturxonga tortilgan ingichka lag'mon mehmonlarga juda yoqdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bu yangi noutbukni sotib olganingizga qancha vaqt bo'ldi?",
+   "extra": {
+    "id": "c03_071",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yangi",
+     "olganingizga"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "technology",
+    "n_words": 8,
+    "text_norm": "bu yangi noutbukni sotib olganingizga qancha vaqt bo'ldi?",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Singapurga uchadigan samolyot ertaga tongda havoga ko'tariladi.",
+   "extra": {
+    "id": "c03_072",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "singapurga",
+     "tongda"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "travel",
+    "n_words": 7,
+    "text_norm": "singapurga uchadigan samolyot ertaga tongda havoga ko'tariladi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Tarix muzeyida qadimiy kumush tangalar to'plami yangi ko'rgazmaga qo'yildi.",
+   "extra": {
+    "id": "c03_073",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "tangalar",
+     "yangi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "culture",
+    "n_words": 9,
+    "text_norm": "tarix muzeyida qadimiy kumush tangalar to'plami yangi ko'rgazmaga qo'yildi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Onangizga mendan salom aytib qo'yishingizni so'rayman.",
+   "extra": {
+    "id": "c03_074",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "onangizga",
+     "qo'yishingizni"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "family",
+    "n_words": 6,
+    "text_norm": "onangizga mendan salom aytib qo'yishingizni so'rayman.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Qayiq qirg'oqqa yaqinlashgach, dengizchilar langar tashlashdi.",
+   "extra": {
+    "id": "c03_075",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "dengizchilar",
+     "langar"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "travel",
+    "n_words": 6,
+    "text_norm": "qayiq qirg'oqqa yaqinlashgach, dengizchilar langar tashlashdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Ingichka ichak juda uzun, shunga qaramay u qorin bo'shlig'ida ixcham joylashgan.",
+   "extra": {
+    "id": "c03_076",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "ingichka",
+     "shunga"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "science",
+    "n_words": 11,
+    "text_norm": "ingichka ichak juda uzun, shunga qaramay u qorin bo'shlig'ida ixcham joylashgan.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Senga aytgan edim-ku, yangi tuflini yomg'irda kiyma, deb!",
+   "extra": {
+    "id": "c03_077",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "senga",
+     "yangi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "daily life",
+    "n_words": 8,
+    "text_norm": "senga aytgan edim-ku, yangi tuflini yomg'irda kiyma, deb!",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Yangi oy paytida tungi osmondagi yulduzlar yanada yorqin ko'rinadi.",
+   "extra": {
+    "id": "c03_078",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yangi",
+     "tungi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "science",
+    "n_words": 9,
+    "text_norm": "yangi oy paytida tungi osmondagi yulduzlar yanada yorqin ko'rinadi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Keksa duradgor yillar davomida o'rgangan sirlarini yangi shogirdlariga o'rgatmoqda.",
+   "extra": {
+    "id": "c03_079",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "o'rgangan",
+     "yangi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "work",
+    "n_words": 9,
+    "text_norm": "keksa duradgor yillar davomida o'rgangan sirlarini yangi shogirdlariga o'rgatmoqda.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Kongo daryosi Angola chegarasi yaqinida Atlantika okeaniga quyiladi.",
+   "extra": {
+    "id": "c03_080",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "kongo",
+     "angola"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "geography",
+    "n_words": 8,
+    "text_norm": "kongo daryosi angola chegarasi yaqinida atlantika okeaniga quyiladi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Yangi o'quv yili boshlanganda maktab hovlisi gullar bilan bezatildi.",
+   "extra": {
+    "id": "c03_081",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yangi",
+     "boshlanganda"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "school",
+    "n_words": 9,
+    "text_norm": "yangi o'quv yili boshlanganda maktab hovlisi gullar bilan bezatildi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Juda charchaganingizni ko'rib turibman, ertaga davom ettirsangiz ham bo'ladi.",
+   "extra": {
+    "id": "c03_082",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "charchaganingizni",
+     "ettirsangiz"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "work",
+    "n_words": 9,
+    "text_norm": "juda charchaganingizni ko'rib turibman, ertaga davom ettirsangiz ham bo'ladi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Bahorda adirlar rangli lolalarga burkanadi, yangi unib chiqqan maysalar esa yam-yashil gilamni eslatadi.",
+   "extra": {
+    "id": "c03_083",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "rangli",
+     "yangi"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "nature",
+    "n_words": 13,
+    "text_norm": "bahorda adirlar rangli lolalarga burkanadi, yangi unib chiqqan maysalar esa yam-yashil gilamni eslatadi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Ukam yengil atletika bilan shug'ullana boshlagach, tengdoshlaridan ancha chaqqon bo'lib qoldi.",
+   "extra": {
+    "id": "c03_084",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yengil",
+     "tengdoshlaridan"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "sport",
+    "n_words": 11,
+    "text_norm": "ukam yengil atletika bilan shug'ullana boshlagach, tengdoshlaridan ancha chaqqon bo'lib qoldi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Kechirasiz, menga stadionga qanday borishni tushuntirib bera olasizmi?",
+   "extra": {
+    "id": "c03_085",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "menga",
+     "stadionga"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "travel",
+    "n_words": 8,
+    "text_norm": "kechirasiz, menga stadionga qanday borishni tushuntirib bera olasizmi?",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Yangi changyutgich eskisiga qaraganda ancha kam shovqin chiqaradi.",
+   "extra": {
+    "id": "c03_086",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yangi",
+     "changyutgich"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "technology",
+    "n_words": 8,
+    "text_norm": "yangi changyutgich eskisiga qaraganda ancha kam shovqin chiqaradi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Ulug'bek tuzgan yulduzlar jadvali keyingi asrlarda lotin tiliga ham tarjima qilingan.",
+   "extra": {
+    "id": "c03_087",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "keyingi",
+     "qilingan"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "history",
+    "n_words": 11,
+    "text_norm": "ulug'bek tuzgan yulduzlar jadvali keyingi asrlarda lotin tiliga ham tarjima qilingan.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Opam yangi tug'ilgan qizchasiga Mohinur deb ism qo'ydi, bu ism menga juda yoqdi.",
+   "extra": {
+    "id": "c03_088",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "yangi",
+     "menga"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "family",
+    "n_words": 13,
+    "text_norm": "opam yangi tug'ilgan qizchasiga mohinur deb ism qo'ydi, bu ism menga juda yoqdi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Har bir kunga oldindan reja tuzib olsangiz, vaqtni tejash ancha osonlashadi.",
+   "extra": {
+    "id": "c03_089",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "kunga",
+     "olsangiz"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "work",
+    "n_words": 11,
+    "text_norm": "har bir kunga oldindan reja tuzib olsangiz, vaqtni tejash ancha osonlashadi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Dangasa mushugimiz kunduzi uxlab, tunga yaqin uyg'onadi.",
+   "extra": {
+    "id": "c03_090",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "internal",
+    "ng_words": [
+     "dangasa",
+     "tunga"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "internal"
+    ],
+    "topic": "daily life",
+    "n_words": 7,
+    "text_norm": "dangasa mushugimiz kunduzi uxlab, tunga yaqin uyg'onadi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Singlingni ham uyg'otib qo'y, tong otmasdan yo'lga chiqishimiz kerak.",
+   "extra": {
+    "id": "c03_091",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "both",
+    "ng_words": [
+     "singlingni",
+     "tong"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "final"
+    ],
+    "topic": "family",
+    "n_words": 9,
+    "text_norm": "singlingni ham uyg'otib qo'y, tong otmasdan yo'lga chiqishimiz kerak.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Sizning fikringizcha, yangi bog'ni qayerda barpo etish ma'qul?",
+   "extra": {
+    "id": "c03_092",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "both",
+    "ng_words": [
+     "sizning",
+     "fikringizcha",
+     "yangi"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "internal",
+     "internal"
+    ],
+    "topic": "nature",
+    "n_words": 8,
+    "text_norm": "sizning fikringizcha, yangi bog'ni qayerda barpo etish ma'qul?",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Dengiz bo'yida quyosh botishini kuzatish eng yoqimli mashg'ulotlardan biri.",
+   "extra": {
+    "id": "c03_093",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "both",
+    "ng_words": [
+     "dengiz",
+     "eng"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "final"
+    ],
+    "topic": "travel",
+    "n_words": 9,
+    "text_norm": "dengiz bo'yida quyosh botishini kuzatish eng yoqimli mashg'ulotlardan biri.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Har yili minglab sayyohlar Xivaning qadimiy devorlarini ko'rgani keladi.",
+   "extra": {
+    "id": "c03_094",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "both",
+    "ng_words": [
+     "minglab",
+     "xivaning"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "final"
+    ],
+    "topic": "travel",
+    "n_words": 9,
+    "text_norm": "har yili minglab sayyohlar xivaning qadimiy devorlarini ko'rgani keladi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Keling, menga yangi uyingizni ko'rsating, juda qiziqib turibman.",
+   "extra": {
+    "id": "c03_095",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "both",
+    "ng_words": [
+     "keling",
+     "menga",
+     "yangi",
+     "uyingizni",
+     "ko'rsating"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "internal",
+     "internal",
+     "internal",
+     "final"
+    ],
+    "topic": "daily life",
+    "n_words": 8,
+    "text_norm": "keling, menga yangi uyingizni ko'rsating, juda qiziqib turibman.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Tinglang, bu qo'shiqning ohangi menga bolaligimni eslatadi.",
+   "extra": {
+    "id": "c03_096",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "both",
+    "ng_words": [
+     "tinglang",
+     "qo'shiqning",
+     "ohangi",
+     "menga"
+    ],
+    "ng_word_kinds": [
+     "both",
+     "final",
+     "internal",
+     "internal"
+    ],
+    "topic": "culture",
+    "n_words": 7,
+    "text_norm": "tinglang, bu qo'shiqning ohangi menga bolaligimni eslatadi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Ko'ngling nimani xohlasa, shuni qil, faqat o'qishingni tashlama.",
+   "extra": {
+    "id": "c03_097",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "both",
+    "ng_words": [
+     "ko'ngling",
+     "o'qishingni"
+    ],
+    "ng_word_kinds": [
+     "both",
+     "internal"
+    ],
+    "topic": "family",
+    "n_words": 8,
+    "text_norm": "ko'ngling nimani xohlasa, shuni qil, faqat o'qishingni tashlama.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "To'g'ri to'rtburchakning kengligi uzunligiga teng bo'lsa, u kvadrat deb ataladi.",
+   "extra": {
+    "id": "c03_098",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "both",
+    "ng_words": [
+     "to'rtburchakning",
+     "kengligi",
+     "teng"
+    ],
+    "ng_word_kinds": [
+     "final",
+     "internal",
+     "final"
+    ],
+    "topic": "school",
+    "n_words": 10,
+    "text_norm": "to'g'ri to'rtburchakning kengligi uzunligiga teng bo'lsa, u kvadrat deb ataladi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Yangi yilning birinchi tongida butun oila bilan tog'ga chiqdik.",
+   "extra": {
+    "id": "c03_099",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "both",
+    "ng_words": [
+     "yangi",
+     "yilning",
+     "tongida"
+    ],
+    "ng_word_kinds": [
+     "internal",
+     "final",
+     "internal"
+    ],
+    "topic": "family",
+    "n_words": 9,
+    "text_norm": "yangi yilning birinchi tongida butun oila bilan tog'ga chiqdik.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true
+   }
+  },
+  {
+   "text": "Kechasi dengizning bir maromdagi shovqini menga alladek tuyuldi.",
+   "extra": {
+    "id": "c03_100",
+    "category": 3,
+    "category_name": "ng",
+    "ng_kind": "both",
+    "ng_words": [
+     "dengizning",
+     "menga"
+    ],
+    "ng_word_kinds": [
+     "both",
+     "internal"
+    ],
+    "topic": "nature",
+    "n_words": 8,
+    "text_norm": "kechasi dengizning bir maromdagi shovqini menga alladek tuyuldi.",
+    "source": "written_for_project_llm_draft",
+    "needs_native_review": true,
+    "batch_summary": "<local path removed>"
+   }
+  }
+ ]
+}

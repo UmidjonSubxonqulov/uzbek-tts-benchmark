@@ -1,0 +1,33 @@
+# Data config of the Uzbek TTS benchmark for Matcha-TTS @ 289ef5157814b567400e26ed43b4d708d06a5cf6.
+# It mirrors Matcha's configs/data/ljspeech.yaml (source sha256
+# 9c3e55dafb0bd32e08021f46c7cb02ab2367aac100b955c26c9ab985cb2c7635) key by key. Differences:
+#   _target_            our subclass: soundfile instead of torchaudio.load (TorchCodec/FFmpeg are absent), our
+#                       tokens in get_text, DataLoader workers ignore SIGTERM (the main process checkpoints first)
+#   name                uz
+#   *_filelist_path     set per run by recipes.m4_matcha.run (lines "<abs wav22k>|<space-joined tokens>")
+#   cleaners            set per run: [uz_tokens_<A|B|C>] selects frontend.tokenize.build_vocab(<variant>)
+#   data_statistics     set per run: computed by `run.py export` on the run's train filelist
+# Identical to ljspeech.yaml: batch_size 32, num_workers 20, pin_memory, add_blank (PAD id 0 is the blank),
+# n_spks 1, n_fft 1024, n_feats 80, sample_rate 22050, hop 256, win 1024, f_min 0, f_max 8000, seed, no durations.
+_target_: recipes.m4_matcha.data.UzTextMelDataModule
+name: uz
+train_filelist_path: ???
+valid_filelist_path: ???
+batch_size: 32
+num_workers: 20
+pin_memory: True
+cleaners: ???
+add_blank: True
+n_spks: 1
+n_fft: 1024
+n_feats: 80
+sample_rate: 22050
+hop_length: 256
+win_length: 1024
+f_min: 0
+f_max: 8000
+data_statistics:  # computed by `python -m recipes.m4_matcha.run export` on the train filelist
+  mel_mean: ???
+  mel_std: ???
+seed: ${seed}
+load_durations: false

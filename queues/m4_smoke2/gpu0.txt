@@ -1,0 +1,5 @@
+# Matcha smoke, round 2 (D-023): DataLoader workers 8 per run, 4 BLAS threads per process (job.sbatch), export pool 8 (node uses strict overcommit).
+# Submit: bash tools/cluster/submit.sh m4smoke2 queues/m4_smoke2 --time 0-02:30:00
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run export --variants A B C --subsets full 10h 2h --workers 8
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run smoke --variant B --workers 8 --override data.num_workers=8
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run smoke --variant A --workers 8 --override data.num_workers=8

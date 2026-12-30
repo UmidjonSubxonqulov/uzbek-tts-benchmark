@@ -1,0 +1,32 @@
+# envs/eval: evaluation toolkit (eval/): the three PREREG judges (GigaAM-Multilingual large_ctc, navai Whisper,
+# CORE char), the selection ASR (LARGE char), scoring and statistics. Python 3.12 on the cluster.
+# Created by envs/eval/setup_env.sh in two uv calls, as envs/data (only torch / torchaudio from the PyTorch index):
+#   uv pip install -p envs/eval/.venv/bin/python --index-url https://download.pytorch.org/whl/cu132 \
+#       torch==2.14.1 torchaudio==2.11.1
+#   uv pip install -p envs/eval/.venv/bin/python -r envs/eval/requirements.in
+# Step 2 keeps the 2.14.1+cu132 / 2.11.1+cu132 builds of step 1 (PEP 440 ignores the local label for ==2.14.1).
+# The resolved set is frozen to envs/eval/requirements.lock by setup_env.sh.
+
+torch==2.14.1
+torchaudio==2.11.1          # GigaAM's FeatureExtractor uses torchaudio.transforms.MelSpectrogram (present in 2.11)
+# One transformers for every model: 5.21.0 is the ASR project's version, so the CORE / LARGE char state dicts load
+# strictly into Wav2Vec2ForCTC (third_party/asr_ctc); the navai Whisper API (generate(language=, task=), long-form)
+# was checked on 5.21 (docs/research/eval_notes.md 2.4, tests/test_eval_judges.py); the GigaAM card asks for 5.*.
+transformers==5.21.0
+# Module-level imports of GigaAM's pinned modeling_gigaam.py (loaded directly with hydra, eval/judges.py).
+# Not needed: pyannote.audio (long-form VAD, imported inside functions), flash_attn / einops (try-imported; the
+# large_ctc config has flash_attn: false). transformers' AutoModel + trust_remote_code route would demand pyannote.
+hydra-core==1.3.2
+omegaconf==2.3.0
+sentencepiece==0.2.3
+# audio, numbers, text
+soundfile
+soxr
+pyloudnorm                  # only for the optional --lufs loudness normalization of score.py
+numpy
+pandas
+pyyaml
+rapidfuzz                   # exact Levenshtein (eval/metrics.py falls back to an exact numpy DP)
+jiwer==4.0.0                # not used at runtime: the ASR project's metric engine, a cross-check in the tests
+# tests on the cluster (tests/test_eval_*.py)
+pytest

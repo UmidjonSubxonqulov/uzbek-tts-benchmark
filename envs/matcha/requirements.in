@@ -1,0 +1,43 @@
+# envs/matcha: Matcha-TTS (M4) + the shared HiFi-GAN vocoder. Python 3.11 on the cluster (Linux, A100).
+# Installed by recipes/m4_matcha/setup_env.sh in ONE uv call, so torch and the rest are resolved together:
+#   uv pip install -p envs/matcha/.venv/bin/python --index-strategy unsafe-best-match \
+#     --extra-index-url https://download.pytorch.org/whl/cu132 \
+#     "torch==2.14.1+cu132" "torchaudio==2.11.1+cu132" -r envs/matcha/requirements.in
+# (the local +cu132 versions exist only on the PyTorch index; unsafe-best-match lets numpy 1.26.4 etc. come from
+# PyPI even though the PyTorch index also hosts some of those projects).
+# Matcha-TTS itself is NOT installed from PyPI: setup_env.sh adds the source checkout of commit
+# 289ef5157814b567400e26ed43b4d708d06a5cf6 (= PyPI matcha-tts 0.0.7.2) to sys.path and builds its Cython
+# extension in place. Its install_requires (gradio, hydra-optuna-sweeper, notebook, diffusers unpinned, ...) are
+# replaced by the pins below: every module that matcha/ imports at train / inference time, nothing for the app,
+# ONNX export or the English text frontend (phonemizer / espeak are bypassed by our token stub).
+# The resolved set is frozen to envs/matcha/requirements.lock by setup_env.sh.
+
+numpy==1.26.4                 # numpy 2 breaks a monotonic_align extension built against the numpy 1.x C-API
+lightning==2.6.6
+hydra-core==1.3.2             # Matcha's own pin
+hydra-colorlog==1.2.0         # Matcha's own pin; configs/hydra/default.yaml selects the colorlog logging plugins
+omegaconf==2.3.0              # hydra-core 1.3.2 needs omegaconf < 2.4
+rootutils==1.0.7              # imported by matcha/train.py (we do not run that file; kept for completeness)
+rich==14.2.0
+einops==0.8.1
+conformer==0.3.2              # Matcha's own pin
+diffusers==0.43.0             # every symbol Matcha imports still exists (LoRACompatibleLinear only warns)
+librosa==0.11.0               # last release for py3.11 / numpy 1.x; keyword-only filters.mel (Matcha uses keywords)
+numba==0.61.2                 # librosa dependency; numpy 1.24-2.2, py3.10-3.13
+llvmlite==0.44.0
+scipy==1.15.3
+matplotlib==3.9.4             # < 3.10: Matcha's plot_tensor uses FigureCanvasAgg.tostring_rgb (removed in 3.10)
+tensorboard==2.20.0           # Matcha's on_validation_end writes images through the TensorBoard logger
+gdown==5.2.0                  # imported at module level by matcha.utils.utils; HiFi-GAN discriminator download
+wget==3.2                     # imported at module level by matcha.utils.utils
+soundfile==0.13.1             # our audio loader (torchaudio 2.11 load() needs TorchCodec + FFmpeg, absent)
+soxr==1.0.0                   # 22050 -> 16000 Hz resampling of synthesized audio (D-004)
+tqdm==4.67.1
+pyyaml==6.0.2
+
+# --- build-only: Cython MAS extension, built in place by setup_env.sh (Matcha's build pins cython==0.29.35) ---
+cython==0.29.35
+setuptools==78.1.0
+
+# --- tests on the cluster ---
+pytest==8.4.2

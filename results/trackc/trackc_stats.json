@@ -1,0 +1,2114 @@
+{
+ "registered_in": "recipes/trackc/README.md section 13; D-046 section 4 (descriptive)",
+ "B": 10000,
+ "judges": [
+  "gigaam",
+  "navai",
+  "core_char"
+ ],
+ "label": "uncontrolled comparison",
+ "le30": {
+  "n": 991,
+  "ids_sha256": "c70d637b56614d2103c2e58c9815397e0a4497897c603df941e820aa1017d9c3"
+ },
+ "sets": {
+  "tts_eval": {
+   "lufs23": {
+    "n_sentences": 1000,
+    "systems": {
+     "m4_matcha_B_full": {
+      "cer": 0.012218143750838613,
+      "ci95": [
+       0.011258875542521373,
+       0.013218599103331355
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|lufs23|m4_matcha_B_full",
+      "seeds": [
+       1,
+       2,
+       3
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004710833721917333,
+       "navai": 0.012147733658548251,
+       "core_char": 0.019795863872050252
+      },
+      "wer": 0.06484561057731789,
+      "syler": 0.02812978586335528,
+      "per_seed_cer": {
+       "1": 0.011900634089378305,
+       "2": 0.012482513720004305,
+       "3": 0.012271283443133224
+      },
+      "ci_note": "one shared sentence resample of all seeds; seed variance not included; this reading of the per-system key for the 3-seed anchor was fixed after the job",
+      "seed1": {
+       "cer": 0.011900634089378305,
+       "ci95": [
+        0.010829607930618722,
+        0.013090130800299193
+       ],
+       "B": 10000,
+       "rng_key": "trackc|tts_eval|cer|lufs23|m4_matcha_B_full_s1",
+       "seeds": [
+        1
+       ]
+      },
+      "rows": {
+       "per_seed": {
+        "1": {
+         "n": 1000,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 1,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "2": {
+         "n": 1000,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 1,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "3": {
+         "n": 1000,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 1,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        }
+       }
+      }
+     },
+     "m6_f5_A": {
+      "cer": 0.03694537106782883,
+      "ci95": [
+       0.02032417492163698,
+       0.0562658459335662
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|lufs23|m6_f5_A",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.03296387962265505,
+       "navai": 0.03743558472924662,
+       "core_char": 0.04043664885158482
+      },
+      "wer": 0.07637349100763735,
+      "syler": 0.04847874642687683,
+      "runs": 1,
+      "rows": {
+       "n": 1000,
+       "failure_rate_per_judge": {
+        "gigaam": 0.009,
+        "navai": 0.009,
+        "core_char": 0.009
+       },
+       "failure_rate_macro": 0.009,
+       "synth_failed": 9,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "m6_f5_Asyl": {
+      "cer": 0.03638740429873541,
+      "ci95": [
+       0.019749030055626015,
+       0.055692387315077835
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|lufs23|m6_f5_Asyl",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.032712794576563,
+       "navai": 0.03732797685235004,
+       "core_char": 0.03912144146729318
+      },
+      "wer": 0.07187730968218774,
+      "syler": 0.04630304713629368,
+      "runs": 1,
+      "rows": {
+       "n": 1000,
+       "failure_rate_per_judge": {
+        "gigaam": 0.009,
+        "navai": 0.009,
+        "core_char": 0.009
+       },
+       "failure_rate_macro": 0.009,
+       "synth_failed": 9,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "trackc_mms_zeroshot": {
+      "cer": 0.022230990271450837,
+      "ci95": [
+       0.02072791558478465,
+       0.02378863852656722
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|lufs23|trackc_mms_zeroshot",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.007078207013642287,
+       "navai": 0.01687052381123187,
+       "core_char": 0.04274423998947834
+      },
+      "wer": 0.09734540527223452,
+      "syler": 0.04791167586709718,
+      "runs": 1,
+      "rows": {
+       "n": 1000,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "none (single voice)",
+      "voice_mismatch_caveat": false
+     },
+     "trackc_omnivoice_design": {
+      "cer": 0.010513688120488938,
+      "ci95": [
+       0.00940231919904442,
+       0.01171259211849814
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|lufs23|trackc_omnivoice_design",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.00487822375264536,
+       "navai": 0.011322739935674403,
+       "core_char": 0.015340100673147053
+      },
+      "wer": 0.05432372505543237,
+      "syler": 0.026571306229675146,
+      "runs": 1,
+      "rows": {
+       "n": 1000,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P0",
+      "voice_mismatch_caveat": false
+     },
+     "trackc_omnivoice_fzref": {
+      "cer": 0.007468783752007685,
+      "ci95": [
+       0.006645356242292858,
+       0.008315732058865414
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|lufs23|trackc_omnivoice_fzref",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.003598885660652582,
+       "navai": 0.008512978705596806,
+       "core_char": 0.010294486889773665
+      },
+      "wer": 0.04274451835427445,
+      "syler": 0.018435579627122178,
+      "runs": 1,
+      "rows": {
+       "n": 1000,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P1",
+      "voice_mismatch_caveat": false
+     }
+    },
+    "contrast_prompt": {
+     "a": "trackc_omnivoice_fzref",
+     "b": "trackc_omnivoice_design",
+     "rng_key": "trackc|tts_eval|cer|lufs23",
+     "delta": -0.0030449043684812535,
+     "ci95": [
+      -0.003971396705787798,
+      -0.0022531731485739203
+     ],
+     "cer_a": 0.007468783752007685,
+     "cer_b": 0.010513688120488938,
+     "relative_change": -0.28961334344200146,
+     "n_sentences": 1000,
+     "per_judge": {
+      "gigaam": {
+       "delta": -0.001279338091992778,
+       "ci95": [
+        -0.0018617652595199143,
+        -0.00069489312948774
+       ],
+       "cer_a": 0.003598885660652582,
+       "cer_b": 0.00487822375264536
+      },
+      "navai": {
+       "delta": -0.0028097612300775968,
+       "ci95": [
+        -0.005005364745345059,
+        -0.0012162676899501192
+       ],
+       "cer_a": 0.008512978705596806,
+       "cer_b": 0.011322739935674403
+      },
+      "core_char": {
+       "delta": -0.005045613783373388,
+       "ci95": [
+        -0.006204658433093991,
+        -0.0039293919820897185
+       ],
+       "cer_a": 0.010294486889773665,
+       "cer_b": 0.015340100673147053
+      }
+     },
+     "runs_per_side": 1,
+     "voice_mismatch_caveat": false,
+     "note": "P1 clones the Feruza voice and P0 does not: judge familiarity with that voice is part of this delta (D-007, D-039 section 8)"
+    }
+   },
+   "raw": {
+    "n_sentences": 1000,
+    "systems": {
+     "m4_matcha_B_full": {
+      "cer": 0.012222129227760706,
+      "ci95": [
+       0.011299848871887735,
+       0.013265120282463124
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|raw|m4_matcha_B_full",
+      "seeds": [
+       1,
+       2,
+       3
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004678949906540566,
+       "navai": 0.012159690089314537,
+       "core_char": 0.019827747687427018
+      },
+      "wer": 0.0648456105773179,
+      "syler": 0.028183792583334297,
+      "per_seed_cer": {
+       "1": 0.011912590520144595,
+       "2": 0.01245860085847173,
+       "3": 0.012295196304665799
+      },
+      "ci_note": "one shared sentence resample of all seeds; seed variance not included; this reading of the per-system key for the 3-seed anchor was fixed after the job",
+      "seed1": {
+       "cer": 0.011912590520144595,
+       "ci95": [
+        0.010859389732554672,
+        0.013069530384999875
+       ],
+       "B": 10000,
+       "rng_key": "trackc|tts_eval|cer|raw|m4_matcha_B_full_s1",
+       "seeds": [
+        1
+       ]
+      },
+      "rows": {
+       "per_seed": {
+        "1": {
+         "n": 1000,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 1,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "2": {
+         "n": 1000,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 1,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "3": {
+         "n": 1000,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 1,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        }
+       }
+      }
+     },
+     "m6_f5_A": {
+      "cer": 0.03691348725245206,
+      "ci95": [
+       0.020249472354694063,
+       0.0559706412052023
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|raw|m6_f5_A",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.03296387962265505,
+       "navai": 0.03738775900618147,
+       "core_char": 0.04038882312851967
+      },
+      "wer": 0.07621951219512195,
+      "syler": 0.04836301774120751,
+      "runs": 1,
+      "rows": {
+       "n": 1000,
+       "failure_rate_per_judge": {
+        "gigaam": 0.009,
+        "navai": 0.009,
+        "core_char": 0.009
+       },
+       "failure_rate_macro": 0.009,
+       "synth_failed": 9,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "m6_f5_Asyl": {
+      "cer": 0.036347549529514446,
+      "ci95": [
+       0.019729569876527273,
+       0.0553797275725635
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|raw|m6_f5_Asyl",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.03272475100732929,
+       "navai": 0.0372681946985186,
+       "core_char": 0.03904970288269546
+      },
+      "wer": 0.07172333086967232,
+      "syler": 0.04626832853059288,
+      "runs": 1,
+      "rows": {
+       "n": 1000,
+       "failure_rate_per_judge": {
+        "gigaam": 0.009,
+        "navai": 0.009,
+        "core_char": 0.009
+       },
+       "failure_rate_macro": 0.009,
+       "synth_failed": 9,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "trackc_mms_zeroshot": {
+      "cer": 0.022306714332970656,
+      "ci95": [
+       0.020793354478024207,
+       0.02387221477023573
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|raw|trackc_mms_zeroshot",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.007090163444408575,
+       "navai": 0.01702595741119361,
+       "core_char": 0.04280402214330978
+      },
+      "wer": 0.09783813747228381,
+      "syler": 0.04793482160423104,
+      "runs": 1,
+      "rows": {
+       "n": 1000,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "none (single voice)",
+      "voice_mismatch_caveat": false
+     },
+     "trackc_omnivoice_design": {
+      "cer": 0.01049376073587846,
+      "ci95": [
+       0.009379200234938712,
+       0.01172429398130969
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|raw|trackc_omnivoice_design",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004949962337243086,
+       "navai": 0.011239044920310389,
+       "core_char": 0.015292274950081902
+      },
+      "wer": 0.05435452081793545,
+      "syler": 0.02651344188684049,
+      "runs": 1,
+      "rows": {
+       "n": 1000,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P0",
+      "voice_mismatch_caveat": false
+     },
+     "trackc_omnivoice_fzref": {
+      "cer": 0.007484725659696069,
+      "ci95": [
+       0.006704291666668165,
+       0.008328272498756811
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval|cer|raw|trackc_omnivoice_fzref",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.003598885660652582,
+       "navai": 0.008524935136363094,
+       "core_char": 0.010330356182072528
+      },
+      "wer": 0.04286770140428677,
+      "syler": 0.018481871101389904,
+      "runs": 1,
+      "rows": {
+       "n": 1000,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P1",
+      "voice_mismatch_caveat": false
+     }
+    }
+   }
+  },
+  "tts_eval_le30": {
+   "lufs23": {
+    "n_sentences": 991,
+    "systems": {
+     "m4_matcha_B_full": {
+      "cer": 0.012479554045700468,
+      "ci95": [
+       0.011522560088536601,
+       0.013485279630882446
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|lufs23|m4_matcha_B_full",
+      "seeds": [
+       1,
+       2,
+       3
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.0048290745573006414,
+       "navai": 0.01240707006055832,
+       "core_char": 0.020202517519242447
+      },
+      "wer": 0.06613681221831692,
+      "syler": 0.028739808824872624,
+      "per_seed_cer": {
+       "1": 0.012140383700129652,
+       "2": 0.012743505161406791,
+       "3": 0.012554773275564965
+      },
+      "ci_note": "one shared sentence resample of all seeds; seed variance not included; this reading of the per-system key for the 3-seed anchor was fixed after the job",
+      "seed1": {
+       "cer": 0.012140383700129652,
+       "ci95": [
+        0.01106350854648086,
+        0.01331278666074262
+       ],
+       "B": 10000,
+       "rng_key": "trackc|tts_eval_le30|cer|lufs23|m4_matcha_B_full_s1",
+       "seeds": [
+        1
+       ]
+      },
+      "rows": {
+       "per_seed": {
+        "1": {
+         "n": 991,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "2": {
+         "n": 991,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "3": {
+         "n": 991,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        }
+       }
+      }
+     },
+     "m6_f5_A": {
+      "cer": 0.008579095071636058,
+      "ci95": [
+       0.007699247800833082,
+       0.009555927092741839
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|lufs23|m6_f5_A",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004480330855201615,
+       "navai": 0.009083747722908769,
+       "core_char": 0.012173206636797794
+      },
+      "wer": 0.050315062854247805,
+      "syler": 0.020455818054016705,
+      "runs": 1,
+      "rows": {
+       "n": 991,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "m6_f5_Asyl": {
+      "cer": 0.008004693679943544,
+      "ci95": [
+       0.007142299607838579,
+       0.008938040521693997
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|lufs23|m6_f5_Asyl",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004221850228939983,
+       "navai": 0.008972970311653783,
+       "core_char": 0.010819260499236866
+      },
+      "wer": 0.045692030018048835,
+      "syler": 0.018216042984619416,
+      "runs": 1,
+      "rows": {
+       "n": 991,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "trackc_mms_zeroshot": {
+      "cer": 0.02259859189601694,
+      "ci95": [
+       0.021110037386582965,
+       0.02414704631280355
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|lufs23|trackc_mms_zeroshot",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.007225148934075131,
+       "navai": 0.017281276155777656,
+       "core_char": 0.04328935059819802
+      },
+      "wer": 0.09888857224280423,
+      "syler": 0.048715107759390974,
+      "runs": 1,
+      "rows": {
+       "n": 991,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "none (single voice)",
+      "voice_mismatch_caveat": false
+     },
+     "trackc_omnivoice_design": {
+      "cer": 0.010655145815896149,
+      "ci95": [
+       0.009520270895147634,
+       0.011915717451006294
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|lufs23|trackc_omnivoice_design",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004948057702722663,
+       "navai": 0.011570085175520654,
+       "core_char": 0.015447294569445129
+      },
+      "wer": 0.05465311421424274,
+      "syler": 0.026793904952523918,
+      "runs": 1,
+      "rows": {
+       "n": 991,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P0",
+      "voice_mismatch_caveat": false
+     },
+     "trackc_omnivoice_fzref": {
+      "cer": 0.007651847110761,
+      "ci95": [
+       0.0068402501967987275,
+       0.008504344565536842
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|lufs23|trackc_omnivoice_fzref",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.003692580375166166,
+       "navai": 0.008726798286642705,
+       "core_char": 0.010536162670474128
+      },
+      "wer": 0.043602165859219146,
+      "syler": 0.018811727843501675,
+      "runs": 1,
+      "rows": {
+       "n": 991,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P1",
+      "voice_mismatch_caveat": false
+     }
+    },
+    "contrast_prompt": {
+     "a": "trackc_omnivoice_fzref",
+     "b": "trackc_omnivoice_design",
+     "rng_key": "trackc|tts_eval_le30|cer|lufs23",
+     "delta": -0.003003298705135149,
+     "ci95": [
+      -0.003964969841470651,
+      -0.0021849607377000695
+     ],
+     "cer_a": 0.007651847110761,
+     "cer_b": 0.010655145815896149,
+     "relative_change": -0.28186368887177515,
+     "n_sentences": 991,
+     "per_judge": {
+      "gigaam": {
+       "delta": -0.0012554773275564968,
+       "ci95": [
+        -0.0018567724087133984,
+        -0.0006591392713702144
+       ],
+       "cer_a": 0.003692580375166166,
+       "cer_b": 0.004948057702722663
+      },
+      "navai": {
+       "delta": -0.002843286888877949,
+       "ci95": [
+        -0.005282938988258656,
+        -0.0012277380011956674
+       ],
+       "cer_a": 0.008726798286642705,
+       "cer_b": 0.011570085175520654
+      },
+      "core_char": {
+       "delta": -0.004911131898971001,
+       "ci95": [
+        -0.0060646669841342826,
+        -0.003773609545363906
+       ],
+       "cer_a": 0.010536162670474128,
+       "cer_b": 0.015447294569445129
+      }
+     },
+     "runs_per_side": 1,
+     "voice_mismatch_caveat": false,
+     "note": "P1 clones the Feruza voice and P0 does not: judge familiarity with that voice is part of this delta (D-007, D-039 section 8)"
+    }
+   },
+   "raw": {
+    "n_sentences": 991,
+    "systems": {
+     "m4_matcha_B_full": {
+      "cer": 0.012482289290422813,
+      "ci95": [
+       0.011530749852117527,
+       0.013535845091063573
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|raw|m4_matcha_B_full",
+      "seeds": [
+       1,
+       2,
+       3
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004796251620632498,
+       "navai": 0.012419378661808873,
+       "core_char": 0.020231237588827073
+      },
+      "wer": 0.06613681221831692,
+      "syler": 0.028795406078368297,
+      "per_seed_cer": {
+       "1": 0.012152692301380205,
+       "2": 0.012714785091822165,
+       "3": 0.012579390478066074
+      },
+      "ci_note": "one shared sentence resample of all seeds; seed variance not included; this reading of the per-system key for the 3-seed anchor was fixed after the job",
+      "seed1": {
+       "cer": 0.012152692301380205,
+       "ci95": [
+        0.011052578137494728,
+        0.013375833295737957
+       ],
+       "B": 10000,
+       "rng_key": "trackc|tts_eval_le30|cer|raw|m4_matcha_B_full_s1",
+       "seeds": [
+        1
+       ]
+      },
+      "rows": {
+       "per_seed": {
+        "1": {
+         "n": 991,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "2": {
+         "n": 991,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "3": {
+         "n": 991,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        }
+       }
+      }
+     },
+     "m6_f5_A": {
+      "cer": 0.008546272134967916,
+      "ci95": [
+       0.007674542095744367,
+       0.00949606903187926
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|raw|m6_f5_A",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004480330855201615,
+       "navai": 0.009034513317906553,
+       "core_char": 0.01212397223179558
+      },
+      "wer": 0.05015673981191223,
+      "syler": 0.02033668108224025,
+      "runs": 1,
+      "rows": {
+       "n": 991,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "m6_f5_Asyl": {
+      "cer": 0.007963665009108365,
+      "ci95": [
+       0.007082965965371969,
+       0.008897815625370568
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|raw|m6_f5_Asyl",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004234158830190537,
+       "navai": 0.008911427305401015,
+       "core_char": 0.010745408891733543
+      },
+      "wer": 0.04553370697571324,
+      "syler": 0.01818030189308648,
+      "runs": 1,
+      "rows": {
+       "n": 991,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "trackc_mms_zeroshot": {
+      "cer": 0.022672443503520257,
+      "ci95": [
+       0.021168026772422188,
+       0.02426047235116187
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|raw|trackc_mms_zeroshot",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.007237457535325686,
+       "navai": 0.01744128797203486,
+       "core_char": 0.04333858500320024
+      },
+      "wer": 0.09936354136981096,
+      "syler": 0.04872702145656862,
+      "runs": 1,
+      "rows": {
+       "n": 991,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "none (single voice)",
+      "voice_mismatch_caveat": false
+     },
+     "trackc_omnivoice_design": {
+      "cer": 0.010634631480478558,
+      "ci95": [
+       0.009491138898347936,
+       0.011859256698664849
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|raw|trackc_omnivoice_design",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.005021909310225986,
+       "navai": 0.011483924966766777,
+       "core_char": 0.015398060164442912
+      },
+      "wer": 0.054684778822709855,
+      "syler": 0.02673433646663569,
+      "runs": 1,
+      "rows": {
+       "n": 991,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P0",
+      "voice_mismatch_caveat": false
+     },
+     "trackc_omnivoice_fzref": {
+      "cer": 0.007668258579095072,
+      "ci95": [
+       0.0068537850743958795,
+       0.008552637735218315
+      ],
+      "B": 10000,
+      "rng_key": "trackc|tts_eval_le30|cer|raw|trackc_omnivoice_fzref",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.003692580375166166,
+       "navai": 0.00873910688789326,
+       "core_char": 0.010573088474225788
+      },
+      "wer": 0.04372882429308761,
+      "syler": 0.018859382632212256,
+      "runs": 1,
+      "rows": {
+       "n": 991,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P1",
+      "voice_mismatch_caveat": false
+     }
+    }
+   }
+  },
+  "feruza_test": {
+   "lufs23": {
+    "n_sentences": 200,
+    "systems": {
+     "ground_truth": {
+      "cer": 0.010460889591831071,
+      "ci95": [
+       0.007964963593294705,
+       0.013517423812724994
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|lufs23|ground_truth",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004453508698909515,
+       "navai": 0.013485390826604512,
+       "core_char": 0.01344376924997919
+      },
+      "wer": 0.055799797091646945,
+      "syler": 0.02148884157400836,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "m4_matcha_B_full": {
+      "cer": 0.012070257221343547,
+      "ci95": [
+       0.00963385115781966,
+       0.015191696348021894
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|lufs23|m4_matcha_B_full",
+      "seeds": [
+       1,
+       2,
+       3
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004855850606287633,
+       "navai": 0.014290074641360749,
+       "core_char": 0.017064846416382253
+      },
+      "wer": 0.06308946755345131,
+      "syler": 0.02574718082170176,
+      "per_seed_cer": {
+       "1": 0.012208995810094622,
+       "2": 0.01205638336246844,
+       "3": 0.01194539249146758
+      },
+      "ci_note": "one shared sentence resample of all seeds; seed variance not included; this reading of the per-system key for the 3-seed anchor was fixed after the job",
+      "seed1": {
+       "cer": 0.012208995810094622,
+       "ci95": [
+        0.009729017847963513,
+        0.015244043915528398
+       ],
+       "B": 10000,
+       "rng_key": "trackc|feruza_test|cer|lufs23|m4_matcha_B_full_s1",
+       "seeds": [
+        1
+       ]
+      },
+      "rows": {
+       "per_seed": {
+        "1": {
+         "n": 200,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "2": {
+         "n": 200,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "3": {
+         "n": 200,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        }
+       }
+      }
+     },
+     "m6_f5_A": {
+      "cer": 0.010044673825577846,
+      "ci95": [
+       0.007610851943744984,
+       0.013057667499705747
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|lufs23|m6_f5_A",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.0042870223924082245,
+       "navai": 0.012861067177224673,
+       "core_char": 0.01298593190710064
+      },
+      "wer": 0.05568707022883553,
+      "syler": 0.021094550902925637,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "m6_f5_Asyl": {
+      "cer": 0.009628458059324621,
+      "ci95": [
+       0.007297616358251551,
+       0.012561942225667772
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|lufs23|m6_f5_Asyl",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004328643969033547,
+       "navai": 0.012861067177224673,
+       "core_char": 0.01169566303171564
+      },
+      "wer": 0.050050727088265135,
+      "syler": 0.01939910101726993,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "trackc_mms_zeroshot": {
+      "cer": 0.0237936679708094,
+      "ci95": [
+       0.020865535791324143,
+       0.02694843621645419
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|lufs23|trackc_mms_zeroshot",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.00923999001082161,
+       "navai": 0.01764754848913677,
+       "core_char": 0.044493465412469825
+      },
+      "wer": 0.11272686281140797,
+      "syler": 0.050587493099913255,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "none (single voice)",
+      "voice_mismatch_caveat": true
+     },
+     "trackc_omnivoice_design": {
+      "cer": 0.010238907849829351,
+      "ci95": [
+       0.008401591221348788,
+       0.012222805150963668
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|lufs23|trackc_omnivoice_design",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.006201614917173063,
+       "navai": 0.011445933571963706,
+       "core_char": 0.013069175060351285
+      },
+      "wer": 0.06256340886033142,
+      "syler": 0.024406592540020505,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P0",
+      "voice_mismatch_caveat": true
+     },
+     "trackc_omnivoice_fzref": {
+      "cer": 0.009781070506950804,
+      "ci95": [
+       0.00742480638875026,
+       0.012739936554099284
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|lufs23|trackc_omnivoice_fzref",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.00599350703404645,
+       "navai": 0.013485390826604512,
+       "core_char": 0.009864313660201449
+      },
+      "wer": 0.05534888964040131,
+      "syler": 0.021212838104250453,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P1",
+      "voice_mismatch_caveat": false
+     }
+    },
+    "contrast_prompt": {
+     "a": "trackc_omnivoice_fzref",
+     "b": "trackc_omnivoice_design",
+     "rng_key": "trackc|feruza_test|cer|lufs23",
+     "delta": -0.0004578373428785476,
+     "ci95": [
+      -0.0020929700443094307,
+      0.0017003453839988202
+     ],
+     "cer_a": 0.009781070506950804,
+     "cer_b": 0.010238907849829351,
+     "relative_change": -0.04471544715447148,
+     "n_sentences": 200,
+     "per_judge": {
+      "gigaam": {
+       "delta": -0.00020810788312661255,
+       "ci95": [
+        -0.001185416380948311,
+        0.0008051964949298283
+       ],
+       "cer_a": 0.00599350703404645,
+       "cer_b": 0.006201614917173063
+      },
+      "navai": {
+       "delta": 0.0020394572546408064,
+       "ci95": [
+        -0.0020098607042491074,
+        0.008243429854729544
+       ],
+       "cer_a": 0.013485390826604512,
+       "cer_b": 0.011445933571963706
+      },
+      "core_char": {
+       "delta": -0.0032048614001498367,
+       "ci95": [
+        -0.004814492915456723,
+        -0.0015751866664503425
+       ],
+       "cer_a": 0.009864313660201449,
+       "cer_b": 0.013069175060351285
+      }
+     },
+     "runs_per_side": 1,
+     "voice_mismatch_caveat": true,
+     "note": "P1 clones the Feruza voice and P0 does not: judge familiarity with that voice is part of this delta (D-007, D-039 section 8)"
+    }
+   },
+   "raw": {
+    "n_sentences": 200,
+    "systems": {
+     "ground_truth": {
+      "cer": 0.010460889591831071,
+      "ci95": [
+       0.007976357904881817,
+       0.013558515339295734
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|raw|ground_truth",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004453508698909515,
+       "navai": 0.013485390826604512,
+       "core_char": 0.01344376924997919
+      },
+      "wer": 0.055799797091646945,
+      "syler": 0.02148884157400836,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "m4_matcha_B_full": {
+      "cer": 0.012051758742843402,
+      "ci95": [
+       0.009600717495919307,
+       0.015110999213488314
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|raw|m4_matcha_B_full",
+      "seeds": [
+       1,
+       2,
+       3
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004855850606287633,
+       "navai": 0.014262326923610534,
+       "core_char": 0.017037098698632038
+      },
+      "wer": 0.06278886258595423,
+      "syler": 0.02566832268748521,
+      "per_seed_cer": {
+       "1": 0.012181248092344407,
+       "2": 0.012042509503593332,
+       "3": 0.011931518632592472
+      },
+      "ci_note": "one shared sentence resample of all seeds; seed variance not included; this reading of the per-system key for the 3-seed anchor was fixed after the job",
+      "seed1": {
+       "cer": 0.012181248092344407,
+       "ci95": [
+        0.009666162565888214,
+        0.015168783942872173
+       ],
+       "B": 10000,
+       "rng_key": "trackc|feruza_test|cer|raw|m4_matcha_B_full_s1",
+       "seeds": [
+        1
+       ]
+      },
+      "rows": {
+       "per_seed": {
+        "1": {
+         "n": 200,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "2": {
+         "n": 200,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        },
+        "3": {
+         "n": 200,
+         "failure_rate_per_judge": {
+          "gigaam": 0.0,
+          "navai": 0.0,
+          "core_char": 0.0
+         },
+         "failure_rate_macro": 0.0,
+         "synth_failed": 0,
+         "audio_failure_other": 0,
+         "dur_gt25": 0,
+         "long_gt30": 0,
+         "loudness_skipped": 0,
+         "silent": 0
+        }
+       }
+      }
+     },
+     "m6_f5_A": {
+      "cer": 0.010016926107827631,
+      "ci95": [
+       0.007578010914850239,
+       0.013009588821415237
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|raw|m6_f5_A",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.0042870223924082245,
+       "navai": 0.012861067177224673,
+       "core_char": 0.012902688753849995
+      },
+      "wer": 0.05579979709164693,
+      "syler": 0.021055121835817366,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "m6_f5_Asyl": {
+      "cer": 0.009683953494825051,
+      "ci95": [
+       0.007396661989782212,
+       0.012568380652488293
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|raw|m6_f5_Asyl",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.004328643969033547,
+       "navai": 0.012944310330475318,
+       "core_char": 0.011778906184966286
+      },
+      "wer": 0.049825273362642315,
+      "syler": 0.019675104487027837,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      }
+     },
+     "trackc_mms_zeroshot": {
+      "cer": 0.02389078498293515,
+      "ci95": [
+       0.020913532927749265,
+       0.02697611608291247
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|raw|trackc_mms_zeroshot",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.009281611587446932,
+       "navai": 0.01785565637226338,
+       "core_char": 0.04453508698909515
+      },
+      "wer": 0.11351595085108783,
+      "syler": 0.05078463843545461,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "none (single voice)",
+      "voice_mismatch_caveat": true
+     },
+     "trackc_omnivoice_design": {
+      "cer": 0.010211160132079136,
+      "ci95": [
+       0.008361095883752964,
+       0.012214773031337561
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|raw|trackc_omnivoice_design",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.00615999334054774,
+       "navai": 0.011445933571963706,
+       "core_char": 0.013027553483725963
+      },
+      "wer": 0.06245068199752001,
+      "syler": 0.02432773440580396,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P0",
+      "voice_mismatch_caveat": true
+     },
+     "trackc_omnivoice_fzref": {
+      "cer": 0.009767196648075696,
+      "ci95": [
+       0.007402573874154637,
+       0.012636226286458475
+      ],
+      "B": 10000,
+      "rng_key": "trackc|feruza_test|cer|raw|trackc_omnivoice_fzref",
+      "seeds": [
+       1
+      ],
+      "per_judge_cer": {
+       "gigaam": 0.0060351286106717725,
+       "navai": 0.013485390826604512,
+       "core_char": 0.009781070506950804
+      },
+      "wer": 0.055123435914778494,
+      "syler": 0.021212838104250453,
+      "runs": 1,
+      "rows": {
+       "n": 200,
+       "failure_rate_per_judge": {
+        "gigaam": 0.0,
+        "navai": 0.0,
+        "core_char": 0.0
+       },
+       "failure_rate_macro": 0.0,
+       "synth_failed": 0,
+       "audio_failure_other": 0,
+       "dur_gt25": 0,
+       "long_gt30": 0,
+       "loudness_skipped": 0,
+       "silent": 0
+      },
+      "prompt": "P1",
+      "voice_mismatch_caveat": false
+     }
+    }
+   }
+  }
+ },
+ "levels": {
+  "ground_truth_feruza_test": {
+   "n": 200,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -23.0,
+   "lufs_p5": -23.0,
+   "lufs_p95": -23.0,
+   "peak_dbfs_median": -8.981,
+   "peak_dbfs_max": -5.659,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -23.579
+  },
+  "m4_matcha_B_full_s1_feruza_test": {
+   "n": 200,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -22.222,
+   "lufs_p5": -23.044,
+   "lufs_p95": -21.286,
+   "peak_dbfs_median": -6.511,
+   "peak_dbfs_max": -3.47,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -22.127
+  },
+  "m4_matcha_B_full_s1_tts_eval": {
+   "n": 1000,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -22.154,
+   "lufs_p5": -23.167,
+   "lufs_p95": -20.952,
+   "peak_dbfs_median": -6.36,
+   "peak_dbfs_max": -2.071,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -22.187
+  },
+  "m4_matcha_B_full_s2_feruza_test": {
+   "n": 200,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -22.27,
+   "lufs_p5": -23.018,
+   "lufs_p95": -21.465,
+   "peak_dbfs_median": -6.029,
+   "peak_dbfs_max": -3.353,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -22.299
+  },
+  "m4_matcha_B_full_s2_tts_eval": {
+   "n": 1000,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -22.265,
+   "lufs_p5": -23.212,
+   "lufs_p95": -21.406,
+   "peak_dbfs_median": -6.128,
+   "peak_dbfs_max": -1.745,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -22.359
+  },
+  "m4_matcha_B_full_s3_feruza_test": {
+   "n": 200,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -22.099,
+   "lufs_p5": -23.078,
+   "lufs_p95": -21.338,
+   "peak_dbfs_median": -5.648,
+   "peak_dbfs_max": -2.909,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -22.103
+  },
+  "m4_matcha_B_full_s3_tts_eval": {
+   "n": 1000,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -22.237,
+   "lufs_p5": -23.204,
+   "lufs_p95": -21.254,
+   "peak_dbfs_median": -5.543,
+   "peak_dbfs_max": -1.769,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -22.41
+  },
+  "m6_f5_A_s1_feruza_test": {
+   "n": 200,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -24.059,
+   "lufs_p5": -25.146,
+   "lufs_p95": -23.128,
+   "peak_dbfs_median": -6.679,
+   "peak_dbfs_max": -3.656,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -24.775
+  },
+  "m6_f5_A_s1_tts_eval": {
+   "n": 991,
+   "n_missing": 9,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -23.962,
+   "lufs_p5": -25.19,
+   "lufs_p95": -22.865,
+   "peak_dbfs_median": -6.933,
+   "peak_dbfs_max": -1.984,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -24.755
+  },
+  "m6_f5_Asyl_s1_feruza_test": {
+   "n": 200,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -23.913,
+   "lufs_p5": -24.974,
+   "lufs_p95": -23.036,
+   "peak_dbfs_median": -6.578,
+   "peak_dbfs_max": -3.356,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -24.607
+  },
+  "m6_f5_Asyl_s1_tts_eval": {
+   "n": 991,
+   "n_missing": 9,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -23.866,
+   "lufs_p5": -25.094,
+   "lufs_p95": -22.873,
+   "peak_dbfs_median": -6.872,
+   "peak_dbfs_max": -1.989,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -24.724
+  },
+  "trackc_mms_zeroshot_feruza_test": {
+   "n": 200,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -27.169,
+   "lufs_p5": -27.756,
+   "lufs_p95": -26.507,
+   "peak_dbfs_median": -10.83,
+   "peak_dbfs_max": -8.626,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -26.967
+  },
+  "trackc_mms_zeroshot_tts_eval": {
+   "n": 1000,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -27.079,
+   "lufs_p5": -27.791,
+   "lufs_p95": -26.318,
+   "peak_dbfs_median": -10.712,
+   "peak_dbfs_max": -7.675,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -26.943
+  },
+  "trackc_omnivoice_design_feruza_test": {
+   "n": 200,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -21.601,
+   "lufs_p5": -24.244,
+   "lufs_p95": -19.654,
+   "peak_dbfs_median": -6.045,
+   "peak_dbfs_max": -5.837,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -21.325
+  },
+  "trackc_omnivoice_design_tts_eval": {
+   "n": 1000,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -20.75,
+   "lufs_p5": -23.041,
+   "lufs_p95": -19.035,
+   "peak_dbfs_median": -6.046,
+   "peak_dbfs_max": -5.716,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -20.586
+  },
+  "trackc_omnivoice_fzref_feruza_test": {
+   "n": 200,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -22.972,
+   "lufs_p5": -24.107,
+   "lufs_p95": -22.098,
+   "peak_dbfs_median": -5.901,
+   "peak_dbfs_max": -4.437,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -23.337
+  },
+  "trackc_omnivoice_fzref_tts_eval": {
+   "n": 1000,
+   "n_missing": 0,
+   "n_unusable": 0,
+   "n_loudness_skipped": 0,
+   "n_silent": 0,
+   "lufs_median": -23.023,
+   "lufs_p5": -24.373,
+   "lufs_p95": -21.879,
+   "peak_dbfs_median": -6.056,
+   "peak_dbfs_max": -4.325,
+   "n_files_clipped": 0,
+   "rms_dbfs_median": -23.398
+  }
+ }
+}

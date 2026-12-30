@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-11-27T08:45:18+00:00",
+  "transformers": "4.46.3",
+  "torch": "2.14.1+cu132",
+  "cuda_build": "13.2",
+  "cuda_available": true,
+  "numpy": "1.26.4",
+  "import third_party.finetune_hf_vits.modeling_vits_training": "ok",
+  "import third_party.finetune_hf_vits.run_vits_parts": "ok",
+  "import recipes.m3m5_vits.train": "ok",
+  "import recipes.m3m5_vits.synth": "ok",
+  "mas_impl": "cython",
+  "mas_self_check": "30/30 identical to the core.pyx port",
+  "tokenizer_equal_to_VitsTokenizer": true,
+  "fbank_equal_to_VitsFeatureExtractor": true
+}

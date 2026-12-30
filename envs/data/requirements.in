@@ -1,0 +1,30 @@
+# Data pipeline env (prep/, third_party/asr_ctc/): Python 3.12 on the cluster (CONTRACTS 3.4), login node.
+#
+# Install in two steps (as tools/setup/setup_round1.sh does), so that only torch/torchaudio come from the PyTorch
+# index; with uv's default first-index strategy an --extra-index-url here would also pull numpy & co. from it:
+#   export UV_CACHE_DIR=$PWD/.cache/uv
+#   uv venv -p 3.12 envs/data/.venv
+#   uv pip install -p envs/data/.venv/bin/python --index-url https://download.pytorch.org/whl/cu132 \
+#       torch==2.14.1 torchaudio==2.11.1
+#   uv pip install -p envs/data/.venv/bin/python -r envs/data/requirements.in
+#   uv pip freeze -p envs/data/.venv/bin/python > envs/data/requirements.lock
+# Step 2 keeps the 2.14.1+cu132 / 2.11.1+cu132 builds of step 1: PEP 440 ignores local labels for `==2.14.1`.
+#
+# torch / torchaudio: 2.14.1+cu132 / 2.11.1+cu132 from https://download.pytorch.org/whl/cu132 (step 1; the known-good
+# builds on the cluster's A100 node, also used by the authors' CTC ASR code base).
+torch==2.14.1
+torchaudio==2.11.1
+# Same version as the authors' CTC ASR code base pins (5.21.0): the LARGE char model's state-dict keys must load
+# strictly into Wav2Vec2ForCTC built from the XLS-R config.json.
+transformers==5.21.0
+soundfile
+soxr
+pyloudnorm
+numpy
+pandas
+pyyaml
+tqdm
+# Optional: fast exact Levenshtein for the CER check (prep/asr.py falls back to an exact numpy implementation).
+rapidfuzz
+# Tests on the cluster (tests/test_prep_*.py).
+pytest

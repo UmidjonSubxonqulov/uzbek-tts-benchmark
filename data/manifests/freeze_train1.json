@@ -1,0 +1,36 @@
+{
+ "manifests": {
+  "feruza_train.jsonl": "c7e4b2678e32412bab0c650ce3bba7c22823937fc52a033316ebc15af58ad961",
+  "feruza_train_10h.jsonl": "c12084a37623b2e7e55eb2606675180580a2955db88fdb1ce765af7a366f580c",
+  "feruza_train_2h.jsonl": "ab720486a9841721fccc0f3c17d1bd4222226e0abfcf5d582ddd4424f9ecf2ea",
+  "feruza_val.jsonl": "f779ddb622f902ee7ea790c313ae28490dd8745b7a60cd6e1165aa3e8b3b0a88",
+  "feruza_test.jsonl": "8441983abe8e1af2a424be873fa0f627b39de798e9ab17aea3636904ddb11b62",
+  "feruza_test_rest.jsonl": "a86e8df600579b61146cb9e4256b4d269690eaec36e9932e73d1ce8e231ecb03",
+  "feruza_dev_rest.jsonl": "846ad3062375042e211e5bf4f6fb65a9501128a5083e37758f65c5ae12d0b260"
+ },
+ "filelists": {
+  "A/full.txt": "7c4c76c5c3a0feade318ff38e4598ad811a1a436bbdf812f4d0735736ee90ce6",
+  "A/10h.txt": "1936ebd2cd2febdcaec9bb5eb7c01fdb1c16112a9d8ffb677ff3a594116c1dfc",
+  "A/2h.txt": "8fb6ab1632e28270060d2eb4710d2f3bcddcd346195c3663483f247af87f5111",
+  "A/val.txt": "b14454473e64b0014fb246455f8ba91a2e15c13f83acc7296c61f8489dd99364",
+  "B/full.txt": "357e542a5c66fa91b62b92d1a4a81b52a90219ee250575f57c3a52a10f8e4cc3",
+  "B/10h.txt": "a63e230556dcdc39724e2b9edd57ed3d83c31c4b8682e2449aa973e5af440092",
+  "B/2h.txt": "df74d397d86a0f068e761030df4c40795fa0e4b52a3a3e9cda263d17347dc8fc",
+  "B/val.txt": "8ebf463179facb46bf8bf77b5362867c6ed59198faf82d52539de3cc40e5168b",
+  "C/full.txt": "b3b15f444d696c48036298abecc3130576df65c949192bac9751bdce9882dfc0",
+  "C/10h.txt": "c05bd1dab0162d4629669cc75dce543606f309c08d1ec10ee5a5e2ecf08abc1a",
+  "C/2h.txt": "b10586e1df528a7ca8c1c39b78746c1b1b39a58d9da311adf79c7d715ae38049",
+  "C/val.txt": "d23e485adbf76fb3f08698af0746007a985f68f7d22820a0b7a407868736dd9a"
+ },
+ "stats": {
+  "full.json": "4c67e0857e06ff8c194524e9b82f1cfc0c7e7d190fcc27c5745b84b665dc84ae",
+  "10h.json": "866521e46381eb559223ffe33fc4d24e025b098f0ddbcbc38173094ffed54f5b",
+  "2h.json": "de27a94ec55d38d858000e1a437adc7a68ab083ba07dd6d961a4b158f67a7300"
+ },
+ "vocab": {
+  "vocab_A.txt": "201fbc3dfad9f2e0c01a804fa5c69fc6824216a011f654d728f59efc4ac93d5f",
+  "vocab_B.txt": "2e69a3ac8a6597a699365ecc468e07e33f2bb44defff3b068f558f194b816e1c",
+  "vocab_C.txt": "3c96be95c949a68c5e7f3dda4177d9a00612622e8e5a4b5640a1fd59e77041a4"
+ },
+ "selection_val50_ids.txt": "bca6e65a3a51b7fec6623756075383d8ea81e9b498fb76d19cd947fc734a2da7"
+}

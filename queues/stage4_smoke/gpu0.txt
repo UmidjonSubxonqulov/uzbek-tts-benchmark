@@ -1,0 +1,7 @@
+# Deferred stage-4 smoke (D-033, D-035), lane 0: VITS/MMS (RQ2) prepare + init folders + mms smoke, then the scratch
+# smoke without DataLoader workers. The F5 and judge smokes moved to queues/stage4a. Resumed by D-043 (user, 2026-12-03).
+# Submit (strict check, speed is measured): bash tools/cluster/submit.sh stage4smoke queues/stage4_smoke --time 0-04:00:00
+envs/vits/.venv/bin/python -m recipes.m3m5_vits.run prepare
+envs/vits/.venv/bin/python -m recipes.m3m5_vits.run prepare-init --init mms scratch --seed 1
+envs/vits/.venv/bin/python -m recipes.m3m5_vits.run smoke --init mms
+envs/vits/.venv/bin/python -m recipes.m3m5_vits.run smoke --init scratch --workers 0 --val-workers 0 --out experiments/smoke_nw0_m3m5_vits_scratch

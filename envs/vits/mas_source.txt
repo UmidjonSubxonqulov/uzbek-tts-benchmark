@@ -1,0 +1,1 @@
+cython: third_party/finetune_hf_vits/monotonic_align/core.pyx built with gcc (GCC) 8.5.0 20210514 (Red Hat 8.5.0-28), Cython 0.29.35

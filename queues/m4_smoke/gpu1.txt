@@ -1,0 +1,4 @@
+# Matcha + HiFi-GAN smoke; the vocoder smoke needs models/hifigan/universal_v1 (recipes.vocoder_hifigan.run download)
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run smoke --variant C
+envs/matcha/.venv/bin/python -m recipes.vocoder_hifigan.run smoke
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run export --variants B C --subsets usc --workers 16

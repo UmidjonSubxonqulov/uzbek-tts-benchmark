@@ -1,0 +1,1360 @@
+{
+  "kind": "perf54_laptop_table",
+  "tool": "eval.perf54_laptop",
+  "version": 1,
+  "decision": "D-055",
+  "built_at": "2026-12-16T19:23:56+00:00",
+  "note": "laptop, uncontrolled environment; not the D-053 A100 measurement",
+  "env": {
+    "python": "3.12.15",
+    "torch": "2.14.1+cu132",
+    "cuda_build": "13.2",
+    "threads": 8,
+    "interop_threads": 10,
+    "cpu_capability": "AVX2",
+    "cudnn": 92400,
+    "cudnn_benchmark": false,
+    "cudnn_allow_tf32": true,
+    "matmul_allow_tf32": false,
+    "float32_matmul_precision": "highest",
+    "cpu_model": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "gpu_mem_gib": 6.0,
+    "capability": "8.9"
+  },
+  "host": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "logical_cpus": 16,
+    "cpu_name": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "battery_status": "2",
+    "physical_cores": "10",
+    "nvidia_driver": "616.92, NVIDIA GeForce RTX 4050 Laptop GPU"
+  },
+  "controls": {
+    "clean_gpu_monitor": false,
+    "thread_pinning": false,
+    "foreign_cpu_gate": false,
+    "eval_wav_check": false,
+    "audio_written": false
+  },
+  "rows": [
+    {
+      "system": "m3_vits_scratch_s1",
+      "group": "vits",
+      "device": "cuda",
+      "status": "done",
+      "n_measured": 110,
+      "passes": 3,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 110,
+            "time_s": 12.028047,
+            "audio_s": 980.688,
+            "rtf": 0.012264906779669802,
+            "frontend_s": 0.012366
+          },
+          {
+            "pass": 1,
+            "n": 110,
+            "time_s": 11.451422,
+            "audio_s": 980.688,
+            "rtf": 0.011676926505440305,
+            "frontend_s": 0.011521
+          },
+          {
+            "pass": 2,
+            "n": 110,
+            "time_s": 11.750695,
+            "audio_s": 980.688,
+            "rtf": 0.01198209287794276,
+            "frontend_s": 0.012098
+          }
+        ],
+        "rtf": 0.01198209287794276,
+        "rtf_min": 0.011676926505440305,
+        "rtf_max": 0.012264906779669802,
+        "utt_rtf": {
+          "n": 110,
+          "mean": 0.012049326,
+          "median": 0.011830015232026644,
+          "p10": 0.011404958,
+          "p90": 0.01311482,
+          "min": 0.011171581874533433,
+          "max": 0.014717975664580966
+        },
+        "utt_time_s": {
+          "n": 110,
+          "mean": 0.105803281,
+          "median": 0.09326205000979826,
+          "p10": 0.07027238,
+          "p90": 0.14897426,
+          "min": 0.052723299944773316,
+          "max": 0.23882189998403192
+        },
+        "audio_s_per_pass": 980.688,
+        "frontend_s_per_pass": 0.012098
+      },
+      "vram_peak_alloc_gib": 0.4425,
+      "vram_peak_reserved_gib": 0.9434,
+      "vram_static_gib": 0.1363,
+      "peak_working_set_mib": null,
+      "params_total": 36285936,
+      "params_inference_with_prompt": 28285915,
+      "load_s": 17.977,
+      "dtype": null,
+      "gpu_state": {
+        "samples": 35,
+        "measure_samples": 17,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 60.0,
+          "median": 80.0,
+          "max": 88.0
+        },
+        "temperature.gpu": {
+          "min": 60.0,
+          "median": 67.0,
+          "max": 71.0
+        },
+        "clocks.sm": {
+          "min": 2310.0,
+          "median": 2490.0,
+          "max": 2610.0
+        },
+        "power.draw": {
+          "min": 51.53,
+          "median": 55.56,
+          "max": 59.27
+        },
+        "memory.used": {
+          "min": 1186.0,
+          "median": 1434.0,
+          "max": 1434.0
+        },
+        "pstates": [
+          "P0"
+        ]
+      },
+      "record_sha256": "466488083dc549741f473e454c0ba6be465d9164db0444b5ff59a88acfe28231",
+      "record": "experiments/perf54_laptop/m3_vits_scratch_s1/cuda.json"
+    },
+    {
+      "system": "m3_vits_scratch_s1",
+      "group": "vits",
+      "device": "cpu",
+      "status": "done",
+      "n_measured": 11,
+      "passes": 1,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 11,
+            "time_s": 24.952215,
+            "audio_s": 95.664,
+            "rtf": 0.26083181970410674,
+            "frontend_s": 0.003737
+          }
+        ],
+        "rtf": 0.26083181970410674,
+        "rtf_min": 0.26083181970410674,
+        "rtf_max": 0.26083181970410674,
+        "utt_rtf": {
+          "n": 11,
+          "mean": 0.263334011,
+          "median": 0.26326725830772774,
+          "p10": 0.247841018,
+          "p90": 0.274057706,
+          "min": 0.24635990108606212,
+          "max": 0.2849720966368947
+        },
+        "utt_time_s": {
+          "n": 11,
+          "mean": 2.2683832,
+          "median": 2.2342500999802724,
+          "p10": 1.2857941,
+          "p90": 2.7395221,
+          "min": 1.03159340005368,
+          "max": 4.671272899955511
+        },
+        "audio_s_per_pass": 95.664,
+        "frontend_s_per_pass": 0.003737
+      },
+      "vram_peak_alloc_gib": null,
+      "vram_peak_reserved_gib": null,
+      "vram_static_gib": null,
+      "peak_working_set_mib": null,
+      "params_total": 36285936,
+      "params_inference_with_prompt": 28285915,
+      "load_s": 3.136,
+      "dtype": null,
+      "gpu_state": {
+        "samples": 19,
+        "measure_samples": 13,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 25.0,
+          "median": 32.0,
+          "max": 33.0
+        },
+        "temperature.gpu": {
+          "min": 49.0,
+          "median": 50.0,
+          "max": 50.0
+        },
+        "clocks.sm": {
+          "min": 210.0,
+          "median": 210.0,
+          "max": 210.0
+        },
+        "power.draw": {
+          "min": 4.78,
+          "median": 4.94,
+          "max": 5.02
+        },
+        "memory.used": {
+          "min": 371.0,
+          "median": 371.0,
+          "max": 371.0
+        },
+        "pstates": [
+          "P8"
+        ]
+      },
+      "record_sha256": "f7988640729c541594ec8dcd1ae7c776ecfc6f76dd294877eee3223b2ebd2d17",
+      "record": "experiments/perf54_laptop/m3_vits_scratch_s1/cpu.json"
+    },
+    {
+      "system": "m4_matcha_A_full_s1",
+      "group": "matcha_A",
+      "device": "cuda",
+      "status": "done",
+      "n_measured": 110,
+      "passes": 3,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 110,
+            "time_s": 31.81074,
+            "audio_s": 841.734966,
+            "rtf": 0.03779187200863931,
+            "frontend_s": 0.039333
+          },
+          {
+            "pass": 1,
+            "n": 110,
+            "time_s": 29.305891,
+            "audio_s": 841.734966,
+            "rtf": 0.0348160557462961,
+            "frontend_s": 0.038559
+          },
+          {
+            "pass": 2,
+            "n": 110,
+            "time_s": 29.434927,
+            "audio_s": 841.734966,
+            "rtf": 0.03496935233687559,
+            "frontend_s": 0.038392
+          }
+        ],
+        "rtf": 0.03496935233687559,
+        "rtf_min": 0.0348160557462961,
+        "rtf_max": 0.03779187200863931,
+        "utt_rtf": {
+          "n": 110,
+          "mean": 0.038324072,
+          "median": 0.03823630585746497,
+          "p10": 0.028785468,
+          "p90": 0.050344642,
+          "min": 0.021081179952796424,
+          "max": 0.06272354132154076
+        },
+        "utt_time_s": {
+          "n": 110,
+          "mean": 0.268501844,
+          "median": 0.2596486499533057,
+          "p10": 0.21757128,
+          "p90": 0.33549221,
+          "min": 0.1833041999489069,
+          "max": 0.44394330005161464
+        },
+        "audio_s_per_pass": 841.734966,
+        "frontend_s_per_pass": 0.038559
+      },
+      "vram_peak_alloc_gib": 0.4997,
+      "vram_peak_reserved_gib": 0.918,
+      "vram_static_gib": 0.1215,
+      "peak_working_set_mib": null,
+      "params_total": 32103522,
+      "params_inference_with_prompt": 32103522,
+      "load_s": 25.197,
+      "dtype": null,
+      "gpu_state": {
+        "samples": 61,
+        "measure_samples": 44,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 20.0,
+          "median": 46.0,
+          "max": 100.0
+        },
+        "temperature.gpu": {
+          "min": 58.0,
+          "median": 66.0,
+          "max": 70.0
+        },
+        "clocks.sm": {
+          "min": 2205.0,
+          "median": 2640.0,
+          "max": 2655.0
+        },
+        "power.draw": {
+          "min": 35.43,
+          "median": 45.28,
+          "max": 59.06
+        },
+        "memory.used": {
+          "min": 1414.0,
+          "median": 1420.0,
+          "max": 1420.0
+        },
+        "pstates": [
+          "P0"
+        ]
+      },
+      "record_sha256": "22c6de4e7ca056202172254e4dbfda269a1393fd1ebe47dbf94f39a70c319b1f",
+      "record": "experiments/perf54_laptop/m4_matcha_A_full_s1/cuda.json"
+    },
+    {
+      "system": "m4_matcha_A_full_s1",
+      "group": "matcha_A",
+      "device": "cpu",
+      "status": "done",
+      "n_measured": 11,
+      "passes": 1,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 11,
+            "time_s": 35.306835,
+            "audio_s": 82.825578,
+            "rtf": 0.42627936627671154,
+            "frontend_s": 0.004427
+          }
+        ],
+        "rtf": 0.42627936627671154,
+        "rtf_min": 0.42627936627671154,
+        "rtf_max": 0.42627936627671154,
+        "utt_rtf": {
+          "n": 11,
+          "mean": 0.415367103,
+          "median": 0.3807114368977056,
+          "p10": 0.348819722,
+          "p90": 0.480440837,
+          "min": 0.3408848041488194,
+          "max": 0.5310383579427949
+        },
+        "utt_time_s": {
+          "n": 11,
+          "mean": 3.209712273,
+          "median": 2.411781599977985,
+          "p10": 1.6656287,
+          "p90": 4.6644893,
+          "min": 1.5381778000155464,
+          "max": 7.584673300036229
+        },
+        "audio_s_per_pass": 82.825578,
+        "frontend_s_per_pass": 0.004427
+      },
+      "vram_peak_alloc_gib": null,
+      "vram_peak_reserved_gib": null,
+      "vram_static_gib": null,
+      "peak_working_set_mib": null,
+      "params_total": 32103522,
+      "params_inference_with_prompt": 32103522,
+      "load_s": 24.005,
+      "dtype": null,
+      "gpu_state": {
+        "samples": 33,
+        "measure_samples": 17,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 26.0,
+          "median": 33.0,
+          "max": 39.0
+        },
+        "temperature.gpu": {
+          "min": 53.0,
+          "median": 54.0,
+          "max": 55.0
+        },
+        "clocks.sm": {
+          "min": 210.0,
+          "median": 210.0,
+          "max": 240.0
+        },
+        "power.draw": {
+          "min": 4.92,
+          "median": 5.17,
+          "max": 6.25
+        },
+        "memory.used": {
+          "min": 371.0,
+          "median": 371.0,
+          "max": 371.0
+        },
+        "pstates": [
+          "P8"
+        ]
+      },
+      "record_sha256": "8bf8c6080d224970ccb2459f27043eed9d2da19b3324cd48c70f96d9065bc91a",
+      "record": "experiments/perf54_laptop/m4_matcha_A_full_s1/cpu.json"
+    },
+    {
+      "system": "m4_matcha_B_full_s1",
+      "group": "matcha_B",
+      "device": "cuda",
+      "status": "done",
+      "n_measured": 110,
+      "passes": 3,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 110,
+            "time_s": 38.306299,
+            "audio_s": 845.763628,
+            "rtf": 0.04529196825984771,
+            "frontend_s": 0.052439
+          },
+          {
+            "pass": 1,
+            "n": 110,
+            "time_s": 34.096267,
+            "audio_s": 845.763628,
+            "rtf": 0.040314179359678126,
+            "frontend_s": 0.053361
+          },
+          {
+            "pass": 2,
+            "n": 110,
+            "time_s": 33.787542,
+            "audio_s": 845.763628,
+            "rtf": 0.03994915514977305,
+            "frontend_s": 0.051843
+          }
+        ],
+        "rtf": 0.040314179359678126,
+        "rtf_min": 0.03994915514977305,
+        "rtf_max": 0.04529196825984771,
+        "utt_rtf": {
+          "n": 110,
+          "mean": 0.045093775,
+          "median": 0.04531022081062821,
+          "p10": 0.032063274,
+          "p90": 0.058000203,
+          "min": 0.021074724202491082,
+          "max": 0.0818583300222623
+        },
+        "utt_time_s": {
+          "n": 110,
+          "mean": 0.314885996,
+          "median": 0.307269949989859,
+          "p10": 0.26299629,
+          "p90": 0.37156644,
+          "min": 0.2127322000451386,
+          "max": 0.5179148999741301
+        },
+        "audio_s_per_pass": 845.763628,
+        "frontend_s_per_pass": 0.052439
+      },
+      "vram_peak_alloc_gib": 0.5132,
+      "vram_peak_reserved_gib": 1.0742,
+      "vram_static_gib": 0.1215,
+      "peak_working_set_mib": null,
+      "params_total": 32103714,
+      "params_inference_with_prompt": 32103714,
+      "load_s": 10.546,
+      "dtype": null,
+      "gpu_state": {
+        "samples": 62,
+        "measure_samples": 52,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 12.0,
+          "median": 34.0,
+          "max": 96.0
+        },
+        "temperature.gpu": {
+          "min": 60.0,
+          "median": 64.0,
+          "max": 69.0
+        },
+        "clocks.sm": {
+          "min": 2220.0,
+          "median": 2655.0,
+          "max": 2655.0
+        },
+        "power.draw": {
+          "min": 30.29,
+          "median": 40.73,
+          "max": 68.35
+        },
+        "memory.used": {
+          "min": 1466.0,
+          "median": 1580.0,
+          "max": 1580.0
+        },
+        "pstates": [
+          "P0"
+        ]
+      },
+      "record_sha256": "b2f9a35b8a0a464181a8399f1bb9a56bab73d45f9c629be654d3bc3ad050bf03",
+      "record": "experiments/perf54_laptop/m4_matcha_B_full_s1/cuda.json"
+    },
+    {
+      "system": "m4_matcha_B_full_s1",
+      "group": "matcha_B",
+      "device": "cpu",
+      "status": "done",
+      "n_measured": 11,
+      "passes": 1,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 11,
+            "time_s": 35.152937,
+            "audio_s": 82.303129,
+            "rtf": 0.4271154392262727,
+            "frontend_s": 0.005181
+          }
+        ],
+        "rtf": 0.4271154392262727,
+        "rtf_min": 0.4271154392262727,
+        "rtf_max": 0.4271154392262727,
+        "utt_rtf": {
+          "n": 11,
+          "mean": 0.435246012,
+          "median": 0.42915701613665624,
+          "p10": 0.407544051,
+          "p90": 0.474901243,
+          "min": 0.4060470003113742,
+          "max": 0.48298378450042984
+        },
+        "utt_time_s": {
+          "n": 11,
+          "mean": 3.195721564,
+          "median": 2.9217947999713942,
+          "p10": 2.1778691,
+          "p90": 4.0454985,
+          "min": 1.6558141999412328,
+          "max": 6.269881300046109
+        },
+        "audio_s_per_pass": 82.303129,
+        "frontend_s_per_pass": 0.005181
+      },
+      "vram_peak_alloc_gib": null,
+      "vram_peak_reserved_gib": null,
+      "vram_static_gib": null,
+      "peak_working_set_mib": null,
+      "params_total": 32103714,
+      "params_inference_with_prompt": 32103714,
+      "load_s": 7.688,
+      "dtype": null,
+      "gpu_state": {
+        "samples": 26,
+        "measure_samples": 17,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 24.0,
+          "median": 36.0,
+          "max": 39.0
+        },
+        "temperature.gpu": {
+          "min": 51.0,
+          "median": 51.0,
+          "max": 51.0
+        },
+        "clocks.sm": {
+          "min": 210.0,
+          "median": 210.0,
+          "max": 210.0
+        },
+        "power.draw": {
+          "min": 4.67,
+          "median": 4.83,
+          "max": 4.95
+        },
+        "memory.used": {
+          "min": 371.0,
+          "median": 371.0,
+          "max": 371.0
+        },
+        "pstates": [
+          "P8"
+        ]
+      },
+      "record_sha256": "cc780fff80290cddb31349f34112f212bc1063f265d85ff3ff9be978d9aad60b",
+      "record": "experiments/perf54_laptop/m4_matcha_B_full_s1/cpu.json"
+    },
+    {
+      "system": "m4_matcha_C_full_s1",
+      "group": "matcha_C",
+      "device": "cuda",
+      "status": "done",
+      "n_measured": 110,
+      "passes": 3,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 110,
+            "time_s": 36.172995,
+            "audio_s": 859.173152,
+            "rtf": 0.042102101443423655,
+            "frontend_s": 0.054007
+          },
+          {
+            "pass": 1,
+            "n": 110,
+            "time_s": 34.03176,
+            "audio_s": 859.173152,
+            "rtf": 0.03960989705487568,
+            "frontend_s": 0.054611
+          },
+          {
+            "pass": 2,
+            "n": 110,
+            "time_s": 35.514609,
+            "audio_s": 859.173152,
+            "rtf": 0.041335798751086165,
+            "frontend_s": 0.0554
+          }
+        ],
+        "rtf": 0.041335798751086165,
+        "rtf_min": 0.03960989705487568,
+        "rtf_max": 0.042102101443423655,
+        "utt_rtf": {
+          "n": 110,
+          "mean": 0.044300062,
+          "median": 0.044631470107419455,
+          "p10": 0.032225374,
+          "p90": 0.057718887,
+          "min": 0.021724624944878847,
+          "max": 0.07184200807965024
+        },
+        "utt_time_s": {
+          "n": 110,
+          "mean": 0.313285042,
+          "median": 0.3065988500020467,
+          "p10": 0.26328051,
+          "p90": 0.3647383,
+          "min": 0.21088700008112937,
+          "max": 0.469092599931173
+        },
+        "audio_s_per_pass": 859.173152,
+        "frontend_s_per_pass": 0.054611
+      },
+      "vram_peak_alloc_gib": 0.5254,
+      "vram_peak_reserved_gib": 1.377,
+      "vram_static_gib": 0.1215,
+      "peak_working_set_mib": null,
+      "params_total": 32103906,
+      "params_inference_with_prompt": 32103906,
+      "load_s": 10.579,
+      "dtype": null,
+      "gpu_state": {
+        "samples": 62,
+        "measure_samples": 52,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 13.0,
+          "median": 31.0,
+          "max": 100.0
+        },
+        "temperature.gpu": {
+          "min": 61.0,
+          "median": 64.0,
+          "max": 69.0
+        },
+        "clocks.sm": {
+          "min": 2280.0,
+          "median": 2640.0,
+          "max": 2655.0
+        },
+        "power.draw": {
+          "min": 28.45,
+          "median": 42.85,
+          "max": 70.28
+        },
+        "memory.used": {
+          "min": 1400.0,
+          "median": 1890.0,
+          "max": 1890.0
+        },
+        "pstates": [
+          "P0"
+        ]
+      },
+      "record_sha256": "dd35d3ac79a8d5bce2d211a54b2217a1864d92d60f9b4af25aeb17fa6ff70d2a",
+      "record": "experiments/perf54_laptop/m4_matcha_C_full_s1/cuda.json"
+    },
+    {
+      "system": "m4_matcha_C_full_s1",
+      "group": "matcha_C",
+      "device": "cpu",
+      "status": "done",
+      "n_measured": 11,
+      "passes": 1,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 11,
+            "time_s": 33.009247,
+            "audio_s": 85.484263,
+            "rtf": 0.38614413842302775,
+            "frontend_s": 0.004533
+          }
+        ],
+        "rtf": 0.38614413842302775,
+        "rtf_min": 0.38614413842302775,
+        "rtf_max": 0.38614413842302775,
+        "utt_rtf": {
+          "n": 11,
+          "mean": 0.390491287,
+          "median": 0.3817583618376562,
+          "p10": 0.374755708,
+          "p90": 0.415604372,
+          "min": 0.3682228290576068,
+          "max": 0.423862118405225
+        },
+        "utt_time_s": {
+          "n": 11,
+          "mean": 3.000840645,
+          "median": 2.887750199995935,
+          "p10": 1.809434,
+          "p90": 3.899617,
+          "min": 1.645819199969992,
+          "max": 6.2095204999204725
+        },
+        "audio_s_per_pass": 85.484263,
+        "frontend_s_per_pass": 0.004533
+      },
+      "vram_peak_alloc_gib": null,
+      "vram_peak_reserved_gib": null,
+      "vram_static_gib": null,
+      "peak_working_set_mib": null,
+      "params_total": 32103906,
+      "params_inference_with_prompt": 32103906,
+      "load_s": 7.234,
+      "dtype": null,
+      "gpu_state": {
+        "samples": 24,
+        "measure_samples": 16,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 27.0,
+          "median": 33.0,
+          "max": 40.0
+        },
+        "temperature.gpu": {
+          "min": 50.0,
+          "median": 50.0,
+          "max": 50.0
+        },
+        "clocks.sm": {
+          "min": 210.0,
+          "median": 210.0,
+          "max": 210.0
+        },
+        "power.draw": {
+          "min": 4.66,
+          "median": 4.76,
+          "max": 4.88
+        },
+        "memory.used": {
+          "min": 371.0,
+          "median": 371.0,
+          "max": 371.0
+        },
+        "pstates": [
+          "P8"
+        ]
+      },
+      "record_sha256": "9dfe491fbc152e9b4626b0e3c299b6179f6397adb0b645f6adbb7a6697629afb",
+      "record": "experiments/perf54_laptop/m4_matcha_C_full_s1/cpu.json"
+    },
+    {
+      "system": "m6_f5_A_s1",
+      "group": "f5_A",
+      "device": "cuda",
+      "status": "done",
+      "n_measured": 110,
+      "passes": 3,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 110,
+            "time_s": 406.041393,
+            "audio_s": 952.064,
+            "rtf": 0.4264853970950848,
+            "frontend_s": 0.006131
+          },
+          {
+            "pass": 1,
+            "n": 110,
+            "time_s": 407.969028,
+            "audio_s": 952.064,
+            "rtf": 0.4285100874524925,
+            "frontend_s": 0.006334
+          },
+          {
+            "pass": 2,
+            "n": 110,
+            "time_s": 410.96682,
+            "audio_s": 952.064,
+            "rtf": 0.4316588166338991,
+            "frontend_s": 0.006443
+          }
+        ],
+        "rtf": 0.4285100874524925,
+        "rtf_min": 0.4264853970950848,
+        "rtf_max": 0.4316588166338991,
+        "utt_rtf": {
+          "n": 110,
+          "mean": 0.449997127,
+          "median": 0.4357975464433209,
+          "p10": 0.387835784,
+          "p90": 0.518310939,
+          "min": 0.38017971538104783,
+          "max": 0.6196094204084189
+        },
+        "utt_time_s": {
+          "n": 110,
+          "mean": 3.733094285,
+          "median": 3.196533099981025,
+          "p10": 2.74147912,
+          "p90": 4.82193192,
+          "min": 2.2663238999666646,
+          "max": 9.316810599993914
+        },
+        "audio_s_per_pass": 952.064,
+        "frontend_s_per_pass": 0.006334
+      },
+      "vram_peak_alloc_gib": 0.852,
+      "vram_peak_reserved_gib": 0.9336,
+      "vram_static_gib": 0.6872,
+      "peak_working_set_mib": null,
+      "params_total": 350628454,
+      "params_inference_with_prompt": 350628454,
+      "load_s": 11.741,
+      "dtype": "float16",
+      "gpu_state": {
+        "samples": 619,
+        "measure_samples": 590,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 0.0,
+          "median": 98.0,
+          "max": 100.0
+        },
+        "temperature.gpu": {
+          "min": 67.0,
+          "median": 78.0,
+          "max": 79.0
+        },
+        "clocks.sm": {
+          "min": 2115.0,
+          "median": 2310.0,
+          "max": 2640.0
+        },
+        "power.draw": {
+          "min": 24.67,
+          "median": 69.72,
+          "max": 83.76
+        },
+        "memory.used": {
+          "min": 1414.0,
+          "median": 1438.0,
+          "max": 1438.0
+        },
+        "pstates": [
+          "P0"
+        ]
+      },
+      "record_sha256": "1790bdf390de0237b49bb49db4ba0b5e43ad1f0f4de1e6a7a1f87d20e0dd6ce9",
+      "record": "experiments/perf54_laptop/m6_f5_A_s1/cuda.json"
+    },
+    {
+      "system": "m6_f5_A_s1",
+      "group": "f5_A",
+      "device": "cpu",
+      "status": "done",
+      "n_measured": 11,
+      "passes": 1,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 11,
+            "time_s": 1689.51575,
+            "audio_s": 96.778667,
+            "rtf": 17.457522488081757,
+            "frontend_s": 0.000517
+          }
+        ],
+        "rtf": 17.457522488081757,
+        "rtf_min": 17.457522488081757,
+        "rtf_max": 17.457522488081757,
+        "utt_rtf": {
+          "n": 11,
+          "mean": 18.349472988,
+          "median": 17.18999071840161,
+          "p10": 15.912481311,
+          "p90": 21.548580505,
+          "min": 15.58863336038768,
+          "max": 22.73222740023855
+        },
+        "utt_time_s": {
+          "n": 11,
+          "mean": 153.592340882,
+          "median": 145.2986853000475,
+          "p10": 105.0421471,
+          "p90": 182.2933859,
+          "min": 97.23331399995368,
+          "max": 320.0866049999604
+        },
+        "audio_s_per_pass": 96.778667,
+        "frontend_s_per_pass": 0.000517
+      },
+      "vram_peak_alloc_gib": null,
+      "vram_peak_reserved_gib": null,
+      "vram_static_gib": null,
+      "peak_working_set_mib": null,
+      "params_total": 350628454,
+      "params_inference_with_prompt": 350628454,
+      "load_s": 12.935,
+      "dtype": "float32",
+      "gpu_state": {
+        "samples": 910,
+        "measure_samples": 817,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 0.0,
+          "median": 32.0,
+          "max": 40.0
+        },
+        "temperature.gpu": {
+          "min": 52.0,
+          "median": 52.0,
+          "max": 52.0
+        },
+        "clocks.sm": {
+          "min": 210.0,
+          "median": 210.0,
+          "max": 225.0
+        },
+        "power.draw": {
+          "min": 4.56,
+          "median": 4.96,
+          "max": 5.15
+        },
+        "memory.used": {
+          "min": 371.0,
+          "median": 371.0,
+          "max": 371.0
+        },
+        "pstates": [
+          "P8"
+        ]
+      },
+      "record_sha256": "1782dc8208a21bab1e5c872d70f0c3c85f904e220043e143547367748f39e848",
+      "record": "experiments/perf54_laptop/m6_f5_A_s1/cpu.json"
+    },
+    {
+      "system": "m6_f5_Asyl_s1",
+      "group": "f5_Asyl",
+      "device": "cuda",
+      "status": "done",
+      "n_measured": 110,
+      "passes": 3,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 110,
+            "time_s": 410.463047,
+            "audio_s": 952.064,
+            "rtf": 0.431129679097077,
+            "frontend_s": 0.043486
+          },
+          {
+            "pass": 1,
+            "n": 110,
+            "time_s": 405.077741,
+            "audio_s": 952.064,
+            "rtf": 0.4254732258538189,
+            "frontend_s": 0.043171
+          },
+          {
+            "pass": 2,
+            "n": 110,
+            "time_s": 411.593517,
+            "audio_s": 952.064,
+            "rtf": 0.432317068179529,
+            "frontend_s": 0.04388
+          }
+        ],
+        "rtf": 0.431129679097077,
+        "rtf_min": 0.4254732258538189,
+        "rtf_max": 0.432317068179529,
+        "utt_rtf": {
+          "n": 110,
+          "mean": 0.449182174,
+          "median": 0.4353672356556061,
+          "p10": 0.387646681,
+          "p90": 0.520158173,
+          "min": 0.379731141142382,
+          "max": 0.6229570585039551
+        },
+        "utt_time_s": {
+          "n": 110,
+          "mean": 3.728618659,
+          "median": 3.198857599985786,
+          "p10": 2.66536842,
+          "p90": 4.8172399,
+          "min": 2.280387500068173,
+          "max": 9.323872399982065
+        },
+        "audio_s_per_pass": 952.064,
+        "frontend_s_per_pass": 0.043486
+      },
+      "vram_peak_alloc_gib": 0.852,
+      "vram_peak_reserved_gib": 0.9336,
+      "vram_static_gib": 0.6872,
+      "peak_working_set_mib": null,
+      "params_total": 350628454,
+      "params_inference_with_prompt": 350628454,
+      "load_s": 12.948,
+      "dtype": "float16",
+      "gpu_state": {
+        "samples": 621,
+        "measure_samples": 590,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 77.0,
+          "median": 98.0,
+          "max": 100.0
+        },
+        "temperature.gpu": {
+          "min": 74.0,
+          "median": 78.0,
+          "max": 80.0
+        },
+        "clocks.sm": {
+          "min": 2100.0,
+          "median": 2295.0,
+          "max": 2565.0
+        },
+        "power.draw": {
+          "min": 48.29,
+          "median": 69.65,
+          "max": 92.17
+        },
+        "memory.used": {
+          "min": 1414.0,
+          "median": 1438.0,
+          "max": 1438.0
+        },
+        "pstates": [
+          "P0"
+        ]
+      },
+      "record_sha256": "23feb48a6fcbb2551ae7f833096d8ced1484d8e62a877f43994344c77b1d32ce",
+      "record": "experiments/perf54_laptop/m6_f5_Asyl_s1/cuda.json"
+    },
+    {
+      "system": "m6_f5_Asyl_s1",
+      "group": "f5_Asyl",
+      "device": "cpu",
+      "status": "done",
+      "n_measured": 11,
+      "passes": 1,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 11,
+            "time_s": 1683.2199,
+            "audio_s": 96.778667,
+            "rtf": 17.392468379395154,
+            "frontend_s": 0.002918
+          }
+        ],
+        "rtf": 17.392468379395154,
+        "rtf_min": 17.392468379395154,
+        "rtf_max": 17.392468379395154,
+        "utt_rtf": {
+          "n": 11,
+          "mean": 18.286497658,
+          "median": 17.278373361622837,
+          "p10": 15.734403291,
+          "p90": 21.502477516,
+          "min": 15.614685715909808,
+          "max": 22.716522101016615
+        },
+        "utt_time_s": {
+          "n": 11,
+          "mean": 153.019990891,
+          "median": 144.34339779999573,
+          "p10": 104.8174104,
+          "p90": 180.2533241,
+          "min": 97.16613720008172,
+          "max": 320.62154670001473
+        },
+        "audio_s_per_pass": 96.778667,
+        "frontend_s_per_pass": 0.002918
+      },
+      "vram_peak_alloc_gib": null,
+      "vram_peak_reserved_gib": null,
+      "vram_static_gib": null,
+      "peak_working_set_mib": null,
+      "params_total": 350628454,
+      "params_inference_with_prompt": 350628454,
+      "load_s": 11.96,
+      "dtype": "float32",
+      "gpu_state": {
+        "samples": 905,
+        "measure_samples": 814,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 0.0,
+          "median": 32.0,
+          "max": 40.0
+        },
+        "temperature.gpu": {
+          "min": 52.0,
+          "median": 52.0,
+          "max": 52.0
+        },
+        "clocks.sm": {
+          "min": 210.0,
+          "median": 210.0,
+          "max": 225.0
+        },
+        "power.draw": {
+          "min": 4.55,
+          "median": 5.03,
+          "max": 5.2
+        },
+        "memory.used": {
+          "min": 371.0,
+          "median": 371.0,
+          "max": 371.0
+        },
+        "pstates": [
+          "P8"
+        ]
+      },
+      "record_sha256": "8275be8c692c26a96cec3d0543b02a98faccbe29e97d4fa7cf7cfa425269ac61",
+      "record": "experiments/perf54_laptop/m6_f5_Asyl_s1/cpu.json"
+    },
+    {
+      "system": "trackc_omnivoice_design",
+      "group": "omnivoice_P0",
+      "device": "cuda",
+      "status": "done",
+      "n_measured": 110,
+      "passes": 3,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 110,
+            "time_s": 212.437838,
+            "audio_s": 548.21,
+            "rtf": 0.38751178946005527,
+            "frontend_s": 0.00022
+          },
+          {
+            "pass": 1,
+            "n": 110,
+            "time_s": 188.166608,
+            "audio_s": 548.21,
+            "rtf": 0.3432381890146211,
+            "frontend_s": 0.000195
+          },
+          {
+            "pass": 2,
+            "n": 110,
+            "time_s": 172.184445,
+            "audio_s": 548.21,
+            "rtf": 0.3140848297202683,
+            "frontend_s": 0.000209
+          }
+        ],
+        "rtf": 0.3432381890146211,
+        "rtf_min": 0.3140848297202683,
+        "rtf_max": 0.38751178946005527,
+        "utt_rtf": {
+          "n": 110,
+          "mean": 0.398114617,
+          "median": 0.38635708877019426,
+          "p10": 0.212111255,
+          "p90": 0.600943861,
+          "min": 0.19115651979426213,
+          "max": 0.9961407692213775
+        },
+        "utt_time_s": {
+          "n": 110,
+          "mean": 1.697726229,
+          "median": 1.6062343499506824,
+          "p10": 1.3552019,
+          "p90": 2.20150853,
+          "min": 1.1205604000715539,
+          "max": 2.9127204000251368
+        },
+        "audio_s_per_pass": 548.21,
+        "frontend_s_per_pass": 0.000209
+      },
+      "vram_peak_alloc_gib": 2.1041,
+      "vram_peak_reserved_gib": 2.498,
+      "vram_static_gib": 1.8918,
+      "peak_working_set_mib": null,
+      "params_total": 812921057,
+      "params_inference_with_prompt": 633610273,
+      "load_s": 45.714,
+      "dtype": "float16",
+      "gpu_state": {
+        "samples": 312,
+        "measure_samples": 277,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 19.0,
+          "median": 57.0,
+          "max": 100.0
+        },
+        "temperature.gpu": {
+          "min": 62.0,
+          "median": 72.0,
+          "max": 78.0
+        },
+        "clocks.sm": {
+          "min": 1935.0,
+          "median": 2625.0,
+          "max": 2640.0
+        },
+        "power.draw": {
+          "min": 25.22,
+          "median": 55.73,
+          "max": 75.07
+        },
+        "memory.used": {
+          "min": 2958.0,
+          "median": 3032.0,
+          "max": 3032.0
+        },
+        "pstates": [
+          "P0"
+        ]
+      },
+      "record_sha256": "ff36266158b528eca1168245f88f6bebbaca3968e96eef0f37b2243d022b0984",
+      "record": "experiments/perf54_laptop/trackc_omnivoice_design/cuda.json"
+    },
+    {
+      "system": "trackc_omnivoice_design",
+      "group": "omnivoice_P0",
+      "device": "cpu",
+      "status": "done",
+      "n_measured": 11,
+      "passes": 1,
+      "timing": {
+        "per_pass": [
+          {
+            "pass": 0,
+            "n": 11,
+            "time_s": 420.298806,
+            "audio_s": 56.17,
+            "rtf": 7.48262072814322,
+            "frontend_s": 2.7e-05
+          }
+        ],
+        "rtf": 7.48262072814322,
+        "rtf_min": 7.48262072814322,
+        "rtf_max": 7.48262072814322,
+        "utt_rtf": {
+          "n": 11,
+          "mean": 7.477295376,
+          "median": 7.538838343200213,
+          "p10": 7.186213858,
+          "p90": 7.867631398,
+          "min": 6.834212904473763,
+          "max": 7.883719154518184
+        },
+        "utt_time_s": {
+          "n": 11,
+          "mean": 38.208982391,
+          "median": 35.059512199950404,
+          "p10": 22.2061576,
+          "p90": 47.0438603,
+          "min": 20.4083122999873,
+          "max": 92.28731629997492
+        },
+        "audio_s_per_pass": 56.17,
+        "frontend_s_per_pass": 2.7e-05
+      },
+      "vram_peak_alloc_gib": null,
+      "vram_peak_reserved_gib": null,
+      "vram_static_gib": null,
+      "peak_working_set_mib": null,
+      "params_total": 812921057,
+      "params_inference_with_prompt": 633610273,
+      "load_s": 35.868,
+      "dtype": "float32",
+      "gpu_state": {
+        "samples": 246,
+        "measure_samples": 204,
+        "errors": 0,
+        "utilization.gpu": {
+          "min": 0.0,
+          "median": 32.0,
+          "max": 40.0
+        },
+        "temperature.gpu": {
+          "min": 51.0,
+          "median": 52.0,
+          "max": 53.0
+        },
+        "clocks.sm": {
+          "min": 210.0,
+          "median": 210.0,
+          "max": 210.0
+        },
+        "power.draw": {
+          "min": 4.66,
+          "median": 5.05,
+          "max": 5.2
+        },
+        "memory.used": {
+          "min": 371.0,
+          "median": 371.0,
+          "max": 371.0
+        },
+        "pstates": [
+          "P8"
+        ]
+      },
+      "record_sha256": "b7030e6f21e1ec4f5cd628b55bd84308184ea6e043ab8152359b773f4c089312",
+      "record": "experiments/perf54_laptop/trackc_omnivoice_design/cpu.json"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# PREREG 5.4 metrics smoke (D-046) as an overlap step of train2 (job 3880) on GPU 1, workers 4.
+envs/metrics/.venv/bin/python -m eval.metrics54 smoke --device cuda --n 8 --workers 4 --out experiments/metrics54_smoke/smoke_w4.json

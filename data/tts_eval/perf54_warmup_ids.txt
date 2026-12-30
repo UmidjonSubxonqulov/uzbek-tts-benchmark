@@ -1,0 +1,11 @@
+tse_c01_okina_011
+tse_c02_tutuq_011
+tse_c03_ng_011
+tse_c04_homograph_011
+tse_c05_intonation_011
+tse_c06_numbers_011
+tse_c07_abbrev_011
+tse_c08_clusters_011
+tse_c09_long_011
+tse_c10_names_011
+tse_c11_syllables_011

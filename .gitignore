@@ -1,0 +1,40 @@
+# secrets
+.env
+**/.env
+# large / generated
+data/raw/*
+!data/raw/feruzaspeech.sha256
+data/processed/
+# FeruzaSpeech transcripts are never committed (licence, D-018): only feruza_ids.txt and feruza_stats.json are
+data/manifests/feruza_*.jsonl
+# copied ASR model and HiFi-GAN weights (g_/do_ files have no extension); Matcha source checkout
+models/
+envs/matcha/src/
+# F5-TTS source checkout + tarball (contains upstream example audio); recipes/m6_f5/f5tts_e37d184.sha256 pins it
+envs/f5/src/
+experiments/*/
+!experiments/registry.csv
+logs/
+samples/**/*.wav
+samples/**/*.flac
+*.pt
+*.ckpt
+*.safetensors
+*.wav
+*.flac
+*.mp3
+*.parquet
+*.tar
+*.tar.gz
+# envs and caches
+.venv*/
+envs/**/.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+reports/feasibility_raw.json
+state/
+# generated USC manifest (written by prep.usc, large)
+data/manifests/usc_*.jsonl
+# info folders of unpacked model archives (Zenodo record)
+zenodo_release_info/

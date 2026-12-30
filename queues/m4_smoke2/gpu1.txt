@@ -1,0 +1,4 @@
+# Matcha C smoke + HiFi-GAN smoke (config_v1 num_workers 4) + USC export for RQ4b (D-023)
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run smoke --variant C --workers 8 --override data.num_workers=8
+envs/matcha/.venv/bin/python -m recipes.vocoder_hifigan.run smoke
+envs/matcha/.venv/bin/python -m recipes.m4_matcha.run export --variants B C --subsets usc --workers 8

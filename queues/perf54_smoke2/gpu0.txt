@@ -1,0 +1,13 @@
+# R3 perf54 SMOKE 2 (D-053): the post-review code (warm-up cache order, run statuses, cpu_share) on the GPU,
+# and the CPU path of every family on cores the foreign GPU processes leave free (--cpus, smoke only). Timings unused.
+#   UZTTS_FOREIGN_GPU_OK_MIB=2000 bash tools/cluster/submit.sh perf54smoke2 queues/perf54_smoke2 --time 0-01:00:00
+envs/vits/.venv/bin/python -m eval.perf54 run --system m3_vits_scratch_s1 --device cuda --out experiments/perf54_smoke2/m3_vits_scratch_s1/cuda.json --smoke --allow-foreign
+envs/matcha/.venv/bin/python -m eval.perf54 run --system m4_matcha_B_full_s1 --device cuda --out experiments/perf54_smoke2/m4_matcha_B_full_s1/cuda.json --smoke --allow-foreign
+envs/f5/.venv/bin/python -m eval.perf54 run --system m6_f5_A_s1 --device cuda --out experiments/perf54_smoke2/m6_f5_A_s1/cuda.json --smoke --allow-foreign
+envs/trackc/omnivoice/.venv/bin/python -m eval.perf54 run --system trackc_omnivoice_fzref --device cuda --out experiments/perf54_smoke2/trackc_omnivoice_fzref/cuda.json --smoke --allow-foreign
+envs/vits/.venv/bin/python -m eval.perf54 run --system m3_vits_scratch_s1 --device cpu --out experiments/perf54_smoke2/m3_vits_scratch_s1/cpu.json --smoke --allow-foreign --cpus 32,34,36,38,40,42,44,46
+envs/matcha/.venv/bin/python -m eval.perf54 run --system m4_matcha_B_full_s1 --device cpu --out experiments/perf54_smoke2/m4_matcha_B_full_s1/cpu.json --smoke --allow-foreign --cpus 32,34,36,38,40,42,44,46
+envs/f5/.venv/bin/python -m eval.perf54 run --system m6_f5_A_s1 --device cpu --out experiments/perf54_smoke2/m6_f5_A_s1/cpu.json --smoke --allow-foreign --cpus 32,34,36,38,40,42,44,46
+envs/f5/.venv/bin/python -m eval.perf54 run --system m6_f5_Asyl_s1 --device cpu --out experiments/perf54_smoke2/m6_f5_Asyl_s1/cpu.json --smoke --allow-foreign --cpus 32,34,36,38,40,42,44,46
+envs/trackc/omnivoice/.venv/bin/python -m eval.perf54 run --system trackc_omnivoice_design --device cpu --out experiments/perf54_smoke2/trackc_omnivoice_design/cpu.json --smoke --allow-foreign --cpus 32,34,36,38,40,42,44,46
+envs/trackc/omnivoice/.venv/bin/python -m eval.perf54 run --system trackc_omnivoice_fzref --device cpu --out experiments/perf54_smoke2/trackc_omnivoice_fzref/cpu.json --smoke --allow-foreign --cpus 32,34,36,38,40,42,44,46

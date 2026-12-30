@@ -1,0 +1,5 @@
+# USC supplement (prep/README.md section 2); copy_asr again so this lane never waits for the model
+envs/data/.venv/bin/python -m prep.feruza --root . --steps copy_asr --asr-src $ASR_ROOT/experiments/large_char_s1
+envs/data/.venv/bin/python -m prep.usc --root . --asr-root $ASR_ROOT --steps copy,audio --workers 14
+envs/data/.venv/bin/python -m prep.usc --root . --asr-root $ASR_ROOT --steps asr --device cuda
+envs/data/.venv/bin/python -m prep.usc --root . --asr-root $ASR_ROOT --steps filter,resample --workers 14 --wait-feruza-filter 14400

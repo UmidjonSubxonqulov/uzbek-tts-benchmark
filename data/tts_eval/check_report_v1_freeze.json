@@ -1,0 +1,599 @@
+{
+ "generated_by": "tools/tts_eval_check.py",
+ "date_utc": "2026-12-01T07:29:14Z",
+ "source": "written for the project (LLM draft)",
+ "inputs": {
+  "input_jsonl": {
+   "path": "data/tts_eval/tts_eval_v1_draft.jsonl",
+   "rows": 1000,
+   "sha256": "0ea34e15087aad78a4e3ff8f6fffe92307f1809960dc773584ef250dbff772ca"
+  },
+  "per_category": [
+   {
+    "key": "c01_okina",
+    "declared_n": 100,
+    "n": 100
+   },
+   {
+    "key": "c02_tutuq",
+    "declared_n": 100,
+    "n": 100
+   },
+   {
+    "key": "c03_ng",
+    "declared_n": 100,
+    "n": 100
+   },
+   {
+    "key": "c04_homograph",
+    "declared_n": 50,
+    "n": 50
+   },
+   {
+    "key": "c05_intonation",
+    "declared_n": 80,
+    "n": 80
+   },
+   {
+    "key": "c06_numbers",
+    "declared_n": 100,
+    "n": 100
+   },
+   {
+    "key": "c07_abbrev",
+    "declared_n": 60,
+    "n": 60
+   },
+   {
+    "key": "c08_clusters",
+    "declared_n": 100,
+    "n": 100
+   },
+   {
+    "key": "c09_long",
+    "declared_n": 60,
+    "n": 60
+   },
+   {
+    "key": "c10_names",
+    "declared_n": 100,
+    "n": 100
+   },
+   {
+    "key": "c11_syllables",
+    "declared_n": 150,
+    "n": 150
+   }
+  ]
+ },
+ "settings": {
+  "ngram": 4,
+  "near_dup_jaccard": 0.8,
+  "report_threshold": 0.5,
+  "containment_review_threshold": 0.9,
+  "key_form": "NFC, apostrophes -> ', lowercase, non-[letter/digit/'] -> space, spaces collapsed; both text and text_norm of each TTS-Eval sentence",
+  "corpus_forms": {
+   "feruzaspeech": "text_latin and cyr2lat(text_cyrillic)",
+   "usc/common_voice/fleurs": "text_norm (ʻ ʼ -> ')"
+  },
+  "index": "inverted index of 4-gram ranks over the TTS-Eval forms; prefix filtering (global order = ascending TTS-Eval document frequency, unseen grams first), size filter, exact verification",
+  "syllable_type": "letters of syllables.analyze syl_letters; V = a e i o u o'; tutuq and word-final ng are single C letters",
+  "word_count": "whitespace tokens of text with a letter or digit",
+  "words_range": {
+   "default": [
+    4,
+    30
+   ],
+   "c09": [
+    25,
+    40
+   ]
+  }
+ },
+ "counts": {
+  "drafted": 1000,
+  "passing": 1000,
+  "rejected": 0,
+  "rejected_carried_over": 0,
+  "revised_passing": 40,
+  "unique_tts_key_forms": 1157,
+  "unique_corpus_key_forms": 163626
+ },
+ "per_category": {
+  "c01_okina": {
+   "category_no": 1,
+   "drafted": 100,
+   "passing": 100,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCV": 1,
+    "CCVC": 1,
+    "CCVCC": 1,
+    "CV": 1357,
+    "CVC": 1168,
+    "CVCC": 36,
+    "V": 129,
+    "VC": 117,
+    "VCC": 3
+   },
+   "min_required": 50,
+   "meets_min": true,
+   "target_n": 100,
+   "meets_target": true,
+   "revised_passing": 4
+  },
+  "c02_tutuq": {
+   "category_no": 2,
+   "drafted": 100,
+   "passing": 100,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCV": 3,
+    "CCVC": 1,
+    "CV": 1514,
+    "CVC": 1180,
+    "CVCC": 87,
+    "V": 166,
+    "VC": 166,
+    "VCC": 12
+   },
+   "min_required": 50,
+   "meets_min": true,
+   "target_n": 100,
+   "meets_target": true,
+   "revised_passing": 7
+  },
+  "c03_ng": {
+   "category_no": 3,
+   "drafted": 100,
+   "passing": 100,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCV": 1,
+    "CCVC": 1,
+    "CV": 1109,
+    "CVC": 909,
+    "CVCC": 48,
+    "V": 93,
+    "VC": 97,
+    "VCC": 10
+   },
+   "min_required": 50,
+   "meets_min": true,
+   "target_n": 100,
+   "meets_target": true,
+   "revised_passing": 2
+  },
+  "c04_homograph": {
+   "category_no": 4,
+   "drafted": 50,
+   "passing": 50,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCV": 1,
+    "CCVC": 2,
+    "CV": 509,
+    "CVC": 384,
+    "CVCC": 27,
+    "V": 48,
+    "VC": 44,
+    "VCC": 1
+   },
+   "target_n": 50,
+   "meets_target": true,
+   "revised_passing": 1
+  },
+  "c05_intonation": {
+   "category_no": 5,
+   "drafted": 80,
+   "passing": 80,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCVC": 2,
+    "CV": 810,
+    "CVC": 559,
+    "CVCC": 34,
+    "V": 59,
+    "VC": 56
+   },
+   "target_n": 80,
+   "meets_target": true,
+   "revised_passing": 1
+  },
+  "c06_numbers": {
+   "category_no": 6,
+   "drafted": 100,
+   "passing": 100,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCCVC": 2,
+    "CCV": 1,
+    "CCVC": 2,
+    "CCVCC": 3,
+    "CV": 1230,
+    "CVC": 983,
+    "CVCC": 91,
+    "V": 111,
+    "VC": 219,
+    "VCC": 7
+   },
+   "target_n": 100,
+   "meets_target": true,
+   "revised_passing": 5
+  },
+  "c07_abbrev": {
+   "category_no": 7,
+   "drafted": 60,
+   "passing": 60,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCCVC": 1,
+    "CCV": 1,
+    "CCVCC": 2,
+    "CV": 836,
+    "CVC": 560,
+    "CVCC": 59,
+    "CVCCC": 1,
+    "V": 79,
+    "VC": 104,
+    "VCC": 7
+   },
+   "target_n": 60,
+   "meets_target": true,
+   "revised_passing": 11
+  },
+  "c08_clusters": {
+   "category_no": 8,
+   "drafted": 100,
+   "passing": 100,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCCV": 3,
+    "CCCVC": 4,
+    "CCCVCC": 2,
+    "CCV": 37,
+    "CCVC": 45,
+    "CCVCC": 26,
+    "CCVCCC": 2,
+    "CV": 1343,
+    "CVC": 999,
+    "CVCC": 109,
+    "CVCCC": 7,
+    "V": 105,
+    "VC": 126,
+    "VCC": 16,
+    "VCCC": 7
+   },
+   "min_required": 50,
+   "meets_min": true,
+   "target_n": 100,
+   "meets_target": true,
+   "revised_passing": 3
+  },
+  "c09_long": {
+   "category_no": 9,
+   "drafted": 60,
+   "passing": 60,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCVC": 1,
+    "CV": 2296,
+    "CVC": 1843,
+    "CVCC": 73,
+    "CVCCC": 1,
+    "V": 233,
+    "VC": 195,
+    "VCC": 11
+   },
+   "target_n": 60,
+   "meets_target": true,
+   "revised_passing": 1
+  },
+  "c10_names": {
+   "category_no": 10,
+   "drafted": 100,
+   "passing": 100,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCV": 10,
+    "CCVC": 15,
+    "CCVCC": 2,
+    "CV": 1338,
+    "CVC": 1019,
+    "CVCC": 94,
+    "CVCCC": 12,
+    "V": 129,
+    "VC": 113,
+    "VCC": 16,
+    "VCCC": 2,
+    "VCCCC": 1
+   },
+   "target_n": 100,
+   "meets_target": true,
+   "revised_passing": 1
+  },
+  "c11_syllables": {
+   "category_no": 11,
+   "drafted": 150,
+   "passing": 150,
+   "failing": 0,
+   "failures_by_rule": {},
+   "failures_by_rule_detail": {},
+   "warnings": {},
+   "syllable_types_passing": {
+    "CCCVC": 1,
+    "CCV": 54,
+    "CCVC": 44,
+    "CCVCC": 4,
+    "CV": 1702,
+    "CVC": 1249,
+    "CVCC": 71,
+    "CVCCC": 1,
+    "V": 169,
+    "VC": 172,
+    "VCC": 56
+   },
+   "min_required": 50,
+   "meets_min": true,
+   "target_n": 150,
+   "meets_target": true,
+   "revised_passing": 4,
+   "c11_type_occurrences": {
+    "V": 169,
+    "CV": 1702,
+    "VC": 172,
+    "CVC": 1249,
+    "CVCC": 71,
+    "CCV": 54,
+    "CCVC": 44,
+    "VCC": 56
+   },
+   "c11_type_occurrences_tutuq_ignored": {
+    "V": 173,
+    "CV": 1709,
+    "VC": 170,
+    "CVC": 1246,
+    "CVCC": 67,
+    "CCV": 54,
+    "CCVC": 44,
+    "VCC": 54
+   },
+   "c11_each_type_ge_30": true,
+   "c11_sentences_per_type": {
+    "V": 112,
+    "CV": 150,
+    "VC": 108,
+    "CVC": 150,
+    "CVCC": 55,
+    "CCV": 53,
+    "CCVC": 43,
+    "VCC": 52
+   }
+  }
+ },
+ "failures_by_rule": {},
+ "overlap": {
+  "intra": {
+   "pairs_ge_report_threshold": 11,
+   "max_jaccard": 0.7101,
+   "near_dup_rejected": [],
+   "designed_pairs_ge_near_dup": [],
+   "top_pairs": [
+    {
+     "a": "tse_c05_intonation_011",
+     "b": "tse_c05_intonation_012",
+     "jaccard": 0.7101,
+     "exact": false
+    },
+    {
+     "a": "tse_c05_intonation_021",
+     "b": "tse_c05_intonation_022",
+     "jaccard": 0.6441,
+     "exact": false
+    },
+    {
+     "a": "tse_c05_intonation_015",
+     "b": "tse_c05_intonation_016",
+     "jaccard": 0.6,
+     "exact": false
+    },
+    {
+     "a": "tse_c05_intonation_049",
+     "b": "tse_c05_intonation_050",
+     "jaccard": 0.5538,
+     "exact": false
+    },
+    {
+     "a": "tse_c05_intonation_037",
+     "b": "tse_c05_intonation_038",
+     "jaccard": 0.5507,
+     "exact": false
+    },
+    {
+     "a": "tse_c05_intonation_019",
+     "b": "tse_c05_intonation_020",
+     "jaccard": 0.5465,
+     "exact": false
+    },
+    {
+     "a": "tse_c05_intonation_069",
+     "b": "tse_c05_intonation_070",
+     "jaccard": 0.525,
+     "exact": false
+    },
+    {
+     "a": "tse_c05_intonation_035",
+     "b": "tse_c06_numbers_001",
+     "jaccard": 0.5246,
+     "exact": false
+    },
+    {
+     "a": "tse_c05_intonation_003",
+     "b": "tse_c05_intonation_004",
+     "jaccard": 0.5231,
+     "exact": false
+    },
+    {
+     "a": "tse_c05_intonation_007",
+     "b": "tse_c05_intonation_008",
+     "jaccard": 0.5185,
+     "exact": false
+    },
+    {
+     "a": "tse_c05_intonation_029",
+     "b": "tse_c05_intonation_030",
+     "jaccard": 0.5161,
+     "exact": false
+    }
+   ]
+  },
+  "corpus": {
+   "common_voice": {
+    "rows": {
+     "common_voice_dev": 12196,
+     "common_voice_test": 12275,
+     "common_voice_train": 48730
+    },
+    "hits_ge_report_threshold": 1,
+    "tts_sentences_ge_report_threshold": 1,
+    "max_jaccard": 0.5128,
+    "near_dup_hits": [],
+    "top_hits_below_near_dup": [
+     {
+      "tts_id": "tse_c05_intonation_059",
+      "corpus": "common_voice_train",
+      "item_id": "cv_train_common_voice_uz_29381650",
+      "jaccard": 0.5128
+     }
+    ],
+    "containment_hits": []
+   },
+   "feruzaspeech": {
+    "rows": {
+     "feruza_dev": 1296,
+     "feruza_test": 1798,
+     "feruza_train": 22888
+    },
+    "hits_ge_report_threshold": 0,
+    "tts_sentences_ge_report_threshold": 0,
+    "max_jaccard": null,
+    "near_dup_hits": [],
+    "top_hits_below_near_dup": [],
+    "containment_hits": []
+   },
+   "fleurs": {
+    "rows": {
+     "fleurs_test": 665
+    },
+    "hits_ge_report_threshold": 0,
+    "tts_sentences_ge_report_threshold": 0,
+    "max_jaccard": null,
+    "near_dup_hits": [],
+    "top_hits_below_near_dup": [],
+    "containment_hits": []
+   },
+   "usc": {
+    "rows": {
+     "usc_dev": 3720,
+     "usc_test": 3789,
+     "usc_train": 100171
+    },
+    "hits_ge_report_threshold": 0,
+    "tts_sentences_ge_report_threshold": 0,
+    "max_jaccard": null,
+    "near_dup_hits": [],
+    "top_hits_below_near_dup": [],
+    "containment_hits": []
+   }
+  }
+ },
+ "syllable_types_passing_total": {
+  "CCCV": 3,
+  "CCCVC": 8,
+  "CCCVCC": 2,
+  "CCV": 109,
+  "CCVC": 114,
+  "CCVCC": 38,
+  "CCVCCC": 2,
+  "CV": 14044,
+  "CVC": 10853,
+  "CVCC": 729,
+  "CVCCC": 22,
+  "V": 1321,
+  "VC": 1409,
+  "VCC": 139,
+  "VCCC": 9,
+  "VCCCC": 1
+ },
+ "category_level": {
+  "targeted_min_50": {
+   "c01_okina": true,
+   "c02_tutuq": true,
+   "c03_ng": true,
+   "c08_clusters": true,
+   "c11_syllables": true
+  },
+  "targets_met": {
+   "c01_okina": true,
+   "c02_tutuq": true,
+   "c03_ng": true,
+   "c04_homograph": true,
+   "c05_intonation": true,
+   "c06_numbers": true,
+   "c07_abbrev": true,
+   "c08_clusters": true,
+   "c09_long": true,
+   "c10_names": true,
+   "c11_syllables": true
+  },
+  "c11_each_type_ge_30": true,
+  "total_passing": 1000
+ },
+ "outputs": {
+  "draft": {
+   "path": "tts_eval_v1_draft.jsonl",
+   "rows": 1000,
+   "sha256": "fef7db543f123363627e5d1857f35289789eb8226cd791198d155c420ba1a473"
+  },
+  "rejected": {
+   "path": "tts_eval_v1_rejected.jsonl",
+   "rows": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "runtime_s": {
+  "load": 6.2,
+  "probe": 18.2,
+  "total": 24.4
+ }
+}

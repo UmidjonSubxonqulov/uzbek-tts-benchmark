@@ -1,0 +1,4 @@
+# F5 smokes, lane 1: variant A+syl with spawned workers and without (runs next to lane 0, as training will).
+envs/f5/.venv/bin/python -m recipes.m6_f5.run prepare
+envs/f5/.venv/bin/python -m recipes.m6_f5.run smoke --variant Asyl
+envs/f5/.venv/bin/python -m recipes.m6_f5.run smoke --variant Asyl --workers 0 --out experiments/smoke_nw0_m6_f5_Asyl

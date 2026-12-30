@@ -1,0 +1,171 @@
+Uzbek TTS benchmark: code, frozen plan, test set, run records and result files
+Copyright 2026 Umidjon Subxonqulov
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This file names the parts of this repository that come from other works (Apache License 2.0,
+section 4(d)). Each part keeps the licence stated for it below. The trained models are not in this
+repository; their licence and the third-party terms that apply to them are in LICENSE-WEIGHTS.txt of
+the model record.
+
+----------------------------------------------------------------------------------------------------
+
+Matcha-TTS
+
+This product includes code copied and adapted from Matcha-TTS
+(https://github.com/shivammehta25/Matcha-TTS) at commit 289ef5157814b567400e26ed43b4d708d06a5cf6,
+Copyright (c) 2023 Shivam Mehta,
+licensed under the MIT License. The licence text is in recipes/m4_matcha/LICENSE.Matcha-TTS.
+
+  recipes/m4_matcha/matcha_mel.py   copy of matcha/utils/audio.py, with the two changes listed in
+                                    its header and an added block of mel parameters
+  recipes/m4_matcha/train.py        train_from_cfg is a modified copy of train() in matcha/train.py
+  recipes/m4_matcha/data.py         subclasses of matcha/data/text_mel_datamodule.py; the overridden
+                                    methods are copies with changes
+  recipes/m4_matcha/mas.py          numpy and pure-Python ports of
+                                    matcha/utils/monotonic_align/core.pyx
+  recipes/m4_matcha/synth.py        follows matcha/cli.py for synthesis from a checkpoint; its
+                                    docstring lists the differences
+  recipes/m4_matcha/configs/data/uz.yaml and recipes/m4_matcha/configs/experiment/uz_matcha.yaml
+                                    mirror configs/data/ljspeech.yaml and
+                                    configs/experiment/ljspeech.yaml
+
+The header or docstring of each file names its source file and describes the changes.
+tests/test_recipes_matcha.py quotes the values of configs/data/ljspeech.yaml.
+
+----------------------------------------------------------------------------------------------------
+
+HiFi-GAN
+
+third_party/hifigan/ contains files of HiFi-GAN (https://github.com/jik876/hifi-gan) at commit
+4769534d45265d52a904b850da5a622601885777,
+Copyright (c) 2020 Jungil Kong,
+licensed under the MIT License. The licence text is in third_party/hifigan/LICENSE.
+
+  config_v1.json                        unchanged
+  env.py                                unchanged apart from an added header
+  models.py, utils.py, meldataset.py    patched; third_party/hifigan/PATCHES.md lists every patch
+
+recipes/vocoder_hifigan/train.py is adapted from train.py of the same commit; its docstring lists
+the differences.
+
+----------------------------------------------------------------------------------------------------
+
+finetune-hf-vits, and the VITS model code that it takes from Hugging Face Transformers
+
+third_party/finetune_hf_vits/ contains files of finetune-hf-vits
+(https://github.com/ylacombe/finetune-hf-vits) at commit 6f3f51f4d667f5c3eef89484d151ffd39d2c2b89,
+Copyright (c) 2023 Yoach Lacombe,
+licensed under the MIT License. The licence text is in third_party/finetune_hf_vits/LICENSE.
+
+  configuration_vits.py, feature_extraction_vits.py, modeling_vits_training.py,
+  monotonic_align/core.pyx              unchanged below an added header
+  run_vits_parts.py                     an excerpt of run_vits_finetuning.py (lines 296-436 and the
+                                        imports they need)
+
+modeling_vits_training.py carries a notice of its own. Its copyright line is
+
+  Copyright 2023 The Kakao Enterprise Authors and the HuggingFace Inc. team. All rights reserved.
+
+and the notice places the file under the Apache License, Version 2.0. The licence text for that
+file is third_party/finetune_hf_vits/LICENSE-Apache-2.0. It was copied from the transformers 4.46.3
+package and begins with the line "Copyright 2018- The Hugging Face team. All rights reserved."
+
+Code in recipes/m3m5_vits/ is adapted from the same commit: train.py (from the function main() of
+run_vits_finetuning.py), data.py (the function fbank is a copy of
+VitsFeatureExtractor._torch_extract_fbank_features), models.py (the conversion of the MMS
+discriminator follows convert_original_discriminator_checkpoint.py) and mas.py (make_maximum_path
+follows monotonic_align/__init__.py). third_party/finetune_hf_vits/PATCHES.md gives the SHA-256 of
+every source file.
+
+----------------------------------------------------------------------------------------------------
+
+F5-TTS
+
+recipes/m6_f5/ contains code adapted from F5-TTS (GitHub repository SWivid/F5-TTS, tag 1.2.0, commit
+e37d1844d5f9d0aa3e8f83bdea4ca84728afe3ac; source archive
+https://codeload.github.com/SWivid/F5-TTS/tar.gz/e37d1844d5f9d0aa3e8f83bdea4ca84728afe3ac),
+Copyright (c) 2024 Yushen CHEN,
+licensed under the MIT License. The licence text is in recipes/m6_f5/LICENSE.F5-TTS.
+
+  train.py     adapted from the class Trainer in src/f5_tts/model/trainer.py
+  synth.py     follows infer_batch_process._infer_basic in src/f5_tts/infer/utils_infer.py
+  data.py      SoundfileDataset subclasses CustomDataset of src/f5_tts/model/dataset.py; its
+               __getitem__ is a copy with two changes
+  common.py    dynamic_batches is a pure-Python copy of DynamicBatchSampler.__init__ in
+               src/f5_tts/model/dataset.py
+  compat.py    build_cfm, load_pretrained, load_weights and load_vocos re-implement a few lines of
+               src/f5_tts/train/finetune_cli.py, src/f5_tts/infer/utils_infer.py and
+               src/f5_tts/model/trainer.py
+  text.py      upstream_ref_text builds the reference text as preprocess_ref_audio_text and
+               infer_batch_process of src/f5_tts/infer/utils_infer.py do
+
+----------------------------------------------------------------------------------------------------
+
+librosa
+
+recipes/m4_matcha/testing.py contains the function slaney_mel, a numpy port of librosa.filters.mel
+(librosa 0.11). librosa is distributed under the ISC License:
+
+  Copyright (c) 2013--2023, librosa development team.
+
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+----------------------------------------------------------------------------------------------------
+
+MMS (configuration and tokenizer files)
+
+recipes/m3m5_vits/pins.py reproduces, as the constants MMS_VOCAB, MMS_TOKENIZER_CONFIG,
+MMS_SPECIAL_TOKENS_MAP and MMS_CONFIG, the files vocab.json, tokenizer_config.json,
+special_tokens_map.json and config.json of the Hugging Face model repository
+facebook/mms-tts-uzb-script_cyrillic at revision a78336f13aa2fccf66a214223917a3d3981ef5fa.
+recipes/m3m5_vits/configs/model_vits_mms_uzb.json is that config.json without its export keys, with
+the training fields of finetune-hf-vits added and one value changed (layerdrop).
+
+pins.py records the licence of that model repository as CC-BY-NC-4.0 (constant MMS_LICENSE). The
+label was not checked again for this release, and this repository records no copyright line for
+these files. This repository does not relicense them: they stay under the terms of their source.
+
+----------------------------------------------------------------------------------------------------
+
+Code from the authors' CTC ASR code base
+
+The following files were written by the authors of this repository as part of their CTC ASR code
+base. They are copied or adapted here and are distributed under the same licence as this
+repository.
+
+  third_party/asr_ctc/normalize.py, units.py, features.py, model.py
+               third_party/asr_ctc/NOTICE.md names the source file of every copy, its SHA-256 and
+               the changes
+  eval/stats.py
+               copied; unchanged below the line "# --- end of provenance header ---"
+  eval/metrics.py
+               adapted; its header lists the changes
+  tools/cluster/submit.sh, check_free.sh, job.sbatch, status.sh, stop.sh
+               adapted in part; each file states its provenance in a comment
+
+The CTC models that this code loads were trained by the authors and are not part of the release.
+
+----------------------------------------------------------------------------------------------------
+
+frontend/bogin_ajratish.py is the rule-based Uzbek syllabification algorithm of the same author.
+It is distributed here unmodified, under the same licence. Its SHA-256 is
+51ec03e9f65ca4277d858944a70bf7094ec637762491291b1e6318b162b1f078.
+
+----------------------------------------------------------------------------------------------------
+
+docs/licenses/feruzaspeech_terms_2026-11-24.md is an archived copy of the Terms of Usage of the
+FeruzaSpeech corpus, retrieved on 2026-11-24 from
+https://huggingface.co/datasets/k2speech/FeruzaSpeech. The text belongs to the owner of the corpus.
+It is kept for reference and is not offered under the licence of this repository. No recording and
+no transcript of the corpus is in this repository.

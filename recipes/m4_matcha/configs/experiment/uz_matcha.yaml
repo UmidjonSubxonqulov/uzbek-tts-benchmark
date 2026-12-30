@@ -1,0 +1,40 @@
+# @package _global_
+# Experiment config of the Uzbek TTS benchmark (M4). It mirrors Matcha's configs/experiment/ljspeech.yaml
+# (`override /data: ljspeech.yaml`, tags, run_name) and changes only what a step-budgeted, resumable benchmark run
+# needs. Model, optimizer (Adam lr 1e-4), trainer (16-mixed, gradient_clip_val 5.0, validation every epoch) and
+# logger are Matcha's defaults, untouched.
+#
+# run_name, model.n_vocab, trainer.max_steps and the checkpoint interval are set per run by recipes.m4_matcha.run.
+
+defaults:
+  - override /data: uz.yaml
+
+tags: ["uz", "m4_matcha"]
+
+run_name: ???
+
+# Matcha's TextMelDataModule has no test_dataloader; upstream never reaches trainer.test because max_epochs=-1.
+test: false
+
+model:
+  n_vocab: ???   # len(frontend.tokenize.build_vocab(variant))
+
+trainer:
+  max_steps: ???  # the GPU budget of the run, in optimizer steps (the trainer default config has no such key)
+
+callbacks:
+  model_checkpoint:
+    # Same ModelCheckpoint, but files are named by trainer.global_step (Matcha logs its own "step" metric one
+    # step behind) and every checkpoint is kept for the quality-vs-GPU-hours curve; last.ckpt as upstream.
+    _target_: recipes.m4_matcha.callbacks.StepModelCheckpoint
+    filename: "{step:08d}"
+    monitor: null
+    save_top_k: -1
+    every_n_epochs: null
+    every_n_train_steps: 5000
+  # Saves <output_dir>/checkpoints/on_exception.ckpt when the run is stopped (SIGTERM -> SIGTERMException),
+  # removed again after a normal finish. `run.py train` resumes from the newest of it / last.ckpt / step=*.ckpt.
+  on_exception_checkpoint:
+    _target_: lightning.pytorch.callbacks.OnExceptionCheckpoint
+    dirpath: ${paths.output_dir}/checkpoints
+    filename: on_exception

@@ -1,0 +1,19 @@
+# Training job 2 (D-043, D-044), lane 0: RQ2 (H2) M3 VITS from scratch (S_M3 = 162500, 55 A100-h) and M5 MMS fine-tune
+# (S_M5 = 22500, 8 A100-h), workers 0, each followed by its PREREG 4 selection synthesis; then selection scoring and the
+# evaluation synthesis + scoring of both runs on TTS-Eval and FeruzaSpeech test (D-039 rules).
+#   bash tools/cluster/submit.sh train2 queues/train2 --time 3-23:00:00   (strict check: training, D-038)
+bash tools/cluster/retry.sh 3 600 envs/vits/.venv/bin/python -m recipes.m3m5_vits.run prepare
+bash tools/cluster/retry.sh 6 900 envs/vits/.venv/bin/python -m recipes.m3m5_vits.run train --init scratch --seed 1 --max-steps 162500 --ckpt-every 2500 --workers 0 --val-workers 0 --out experiments/m3_vits_scratch_s1
+bash tools/cluster/retry.sh 3 600 envs/vits/.venv/bin/python -m recipes.m3m5_vits.run synth --run experiments/m3_vits_scratch_s1 --texts data/manifests/feruza_val.jsonl --ids data/manifests/selection_val50_ids.txt --device cuda --out experiments/m3_vits_scratch_s1/selection
+bash tools/cluster/retry.sh 6 900 envs/vits/.venv/bin/python -m recipes.m3m5_vits.run train --init mms --seed 1 --max-steps 22500 --ckpt-every 2500 --workers 0 --val-workers 0 --out experiments/m5_mms_ft_s1
+bash tools/cluster/retry.sh 3 600 envs/vits/.venv/bin/python -m recipes.m3m5_vits.run synth --run experiments/m5_mms_ft_s1 --texts data/manifests/feruza_val.jsonl --ids data/manifests/selection_val50_ids.txt --device cuda --out experiments/m5_mms_ft_s1/selection
+bash tools/cluster/retry.sh 3 600 envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m3_vits_scratch_s1
+bash tools/cluster/retry.sh 3 600 envs/vits/.venv/bin/python -m recipes.m3m5_vits.run synth --ckpt "$(envs/vits/.venv/bin/python -m eval.select chosen --run experiments/m3_vits_scratch_s1)" --device cuda --texts data/tts_eval/tts_eval_v1.jsonl --out experiments/m3_vits_scratch_s1/eval/tts_eval
+bash tools/cluster/retry.sh 3 600 envs/eval/.venv/bin/python -m eval.score --device cuda --wavs experiments/m3_vits_scratch_s1/eval/tts_eval --refs data/tts_eval/tts_eval_v1.jsonl --out experiments/m3_vits_scratch_s1/eval/tts_eval_scores --system m3_vits_scratch_s1
+bash tools/cluster/retry.sh 3 600 envs/vits/.venv/bin/python -m recipes.m3m5_vits.run synth --ckpt "$(envs/vits/.venv/bin/python -m eval.select chosen --run experiments/m3_vits_scratch_s1)" --device cuda --texts data/manifests/feruza_test.jsonl --out experiments/m3_vits_scratch_s1/eval/feruza_test
+bash tools/cluster/retry.sh 3 600 envs/eval/.venv/bin/python -m eval.score --device cuda --wavs experiments/m3_vits_scratch_s1/eval/feruza_test --refs data/manifests/feruza_test.jsonl --out experiments/m3_vits_scratch_s1/eval/feruza_test_scores --system m3_vits_scratch_s1
+bash tools/cluster/retry.sh 3 600 envs/eval/.venv/bin/python -m eval.select score --device cuda --run experiments/m5_mms_ft_s1
+bash tools/cluster/retry.sh 3 600 envs/vits/.venv/bin/python -m recipes.m3m5_vits.run synth --ckpt "$(envs/vits/.venv/bin/python -m eval.select chosen --run experiments/m5_mms_ft_s1)" --device cuda --texts data/tts_eval/tts_eval_v1.jsonl --out experiments/m5_mms_ft_s1/eval/tts_eval
+bash tools/cluster/retry.sh 3 600 envs/eval/.venv/bin/python -m eval.score --device cuda --wavs experiments/m5_mms_ft_s1/eval/tts_eval --refs data/tts_eval/tts_eval_v1.jsonl --out experiments/m5_mms_ft_s1/eval/tts_eval_scores --system m5_mms_ft_s1
+bash tools/cluster/retry.sh 3 600 envs/vits/.venv/bin/python -m recipes.m3m5_vits.run synth --ckpt "$(envs/vits/.venv/bin/python -m eval.select chosen --run experiments/m5_mms_ft_s1)" --device cuda --texts data/manifests/feruza_test.jsonl --out experiments/m5_mms_ft_s1/eval/feruza_test
+bash tools/cluster/retry.sh 3 600 envs/eval/.venv/bin/python -m eval.score --device cuda --wavs experiments/m5_mms_ft_s1/eval/feruza_test --refs data/manifests/feruza_test.jsonl --out experiments/m5_mms_ft_s1/eval/feruza_test_scores --system m5_mms_ft_s1

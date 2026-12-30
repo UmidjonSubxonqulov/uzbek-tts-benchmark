@@ -1,0 +1,4 @@
+# Thread probe (D-024): OpenMP threads for Matcha's MAS (prange); OpenBLAS stays at 4 (commit, D-023).
+# Submit: bash tools/cluster/submit.sh m4probe queues/m4_threadprobe --time 0-01:00:00
+OMP_NUM_THREADS=16 envs/matcha/.venv/bin/python -m recipes.m4_matcha.run smoke --variant C --workers 8 --override data.num_workers=8 --out experiments/smoke_omp16_m4_matcha_C
+OMP_NUM_THREADS=16 envs/matcha/.venv/bin/python -m recipes.m4_matcha.run smoke --variant B --workers 8 --override data.num_workers=8 --out experiments/smoke_omp16_m4_matcha_B

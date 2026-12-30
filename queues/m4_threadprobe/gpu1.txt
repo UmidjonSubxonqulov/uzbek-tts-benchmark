@@ -1,0 +1,3 @@
+# Thread probe (D-024), lane 1
+OMP_NUM_THREADS=24 envs/matcha/.venv/bin/python -m recipes.m4_matcha.run smoke --variant C --workers 8 --override data.num_workers=8 --out experiments/smoke_omp24_m4_matcha_C
+OMP_NUM_THREADS=16 envs/matcha/.venv/bin/python -m recipes.m4_matcha.run smoke --variant A --workers 8 --override data.num_workers=8 --out experiments/smoke_omp16_m4_matcha_A

@@ -1,0 +1,1163 @@
+{
+ "key": "c06_numbers",
+ "n": 100,
+ "desc": "Category 6: numbers in digits: cardinals, ordinals (5-sinf), years (1991-yil, 2026-yilda), dates (21-mart), times (14:30), percentages (25%), money (15 000 so'm, 20 dollar), decimals (2,5), ranges (10-15). Write them with DIGITS as an Uzbek text would; the frontend expands them. Vary formats; avoid phone numbers.",
+ "sentences": [
+  {
+   "text": "Navro'z bayrami har yili 21-mart kuni keng nishonlanadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "date"
+    ],
+    "topic": "culture",
+    "text_norm": "navro'z bayrami har yili yigirma birinchi mart kuni keng nishonlanadi."
+   }
+  },
+  {
+   "text": "Ukam bu yil 5-sinfga o'tdi va yangi fanlarni o'rganishni boshladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "ordinal"
+    ],
+    "topic": "school",
+    "text_norm": "ukam bu yil beshinchi sinfga o'tdi va yangi fanlarni o'rganishni boshladi."
+   }
+  },
+  {
+   "text": "Poyezd Toshkentdan soat 6:55 da jo'nab, Samarqandga 9:05 da yetib boradi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "time"
+    ],
+    "topic": "travel",
+    "text_norm": "poyezd toshkentdan soat olti ellik beshda jo'nab, samarqandga to'qqiz nol beshda yetib boradi."
+   }
+  },
+  {
+   "text": "Bayram munosabati bilan do'kondagi barcha kiyimlarga 30% chegirma e'lon qilindi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "percent"
+    ],
+    "topic": "daily life",
+    "text_norm": "bayram munosabati bilan do'kondagi barcha kiyimlarga o'ttiz foiz chegirma e'lon qilindi."
+   }
+  },
+  {
+   "text": "Bozorda olmaning bir kilosi 12 000 so'mdan sotilmoqda.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "money",
+     "thousands_grouped"
+    ],
+    "topic": "food",
+    "text_norm": "bozorda olmaning bir kilosi o'n ikki ming so'mdan sotilmoqda."
+   }
+  },
+  {
+   "text": "Bolaning tana harorati 38,5 darajaga ko'tarilgani uchun shifokor chaqirildi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "decimal"
+    ],
+    "topic": "health",
+    "text_norm": "bolaning tana harorati o'ttiz sakkiz butun o'ndan besh darajaga ko'tarilgani uchun shifokor chaqirildi."
+   }
+  },
+  {
+   "text": "Bu kitobni o'qib tugatishim uchun 10-15 kun kerak bo'ladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "range"
+    ],
+    "topic": "daily life",
+    "text_norm": "bu kitobni o'qib tugatishim uchun o'n-o'n besh kun kerak bo'ladi."
+   }
+  },
+  {
+   "text": "Amir Temur 1336-yilda Kesh yaqinidagi Xo'ja Ilg'or qishlog'ida tug'ilgan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year"
+    ],
+    "topic": "history",
+    "text_norm": "amir temur bir ming uch yuz o'ttiz oltinchi yilda kesh yaqinidagi xo'ja ilg'or qishlog'ida tug'ilgan."
+   }
+  },
+  {
+   "text": "Mirzo Ulug'bek Samarqanddagi mashhur rasadxonani 1420-yillarda qurdirgan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year",
+     "decade"
+    ],
+    "topic": "history",
+    "text_norm": "mirzo ulug'bek samarqanddagi mashhur rasadxonani bir ming to'rt yuz yigirmanchi yillarda qurdirgan."
+   }
+  },
+  {
+   "text": "2025/2026 o'quv yilida maktabimizning 1-sinflariga 150 nafar bola qabul qilindi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year_span",
+     "ordinal",
+     "cardinal"
+    ],
+    "topic": "school",
+    "text_norm": "ikki ming yigirma beshinchi-ikki ming yigirma oltinchi o'quv yilida maktabimizning birinchi sinflariga yuz ellik nafar bola qabul qilindi."
+   }
+  },
+  {
+   "text": "Jamoamiz final o'yinida raqibini 3-1 hisobida mag'lub etdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "score"
+    ],
+    "topic": "sport",
+    "text_norm": "jamoamiz final o'yinida raqibini uch-bir hisobida mag'lub etdi."
+   }
+  },
+  {
+   "text": "Bu yilgi bahorgi yarim marafonda 1 500 dan ortiq ishtirokchi 21 kilometr masofaga yugurdi, g'olib esa marraga 1 soat 4 daqiqada yetib keldi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "thousands_grouped",
+     "cardinal",
+     "duration"
+    ],
+    "topic": "sport",
+    "text_norm": "bu yilgi bahorgi yarim marafonda bir ming besh yuzdan ortiq ishtirokchi yigirma bir kilometr masofaga yugurdi, g'olib esa marraga bir soat to'rt daqiqada yetib keldi."
+   }
+  },
+  {
+   "text": "Har oyning 10-sanasida xodimlarga ish haqi to'lanadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "ordinal"
+    ],
+    "topic": "work",
+    "text_norm": "har oyning o'ninchi sanasida xodimlarga ish haqi to'lanadi."
+   }
+  },
+  {
+   "text": "Tanlovga arizalar 15.01.2027 gacha qabul qilinadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "date_numeric"
+    ],
+    "topic": "work",
+    "text_norm": "tanlovga arizalar o'n beshinchi yanvar ikki ming yigirma yettinchi yilgacha qabul qilinadi."
+   }
+  },
+  {
+   "text": "Uyimiz 9 qavatli binoning 4-qavatida joylashgan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "ordinal",
+     "cardinal"
+    ],
+    "topic": "daily life",
+    "text_norm": "uyimiz to'qqiz qavatli binoning to'rtinchi qavatida joylashgan."
+   }
+  },
+  {
+   "text": "Yer Quyosh atrofini taxminan 365 kun 6 soatda to'liq aylanib chiqadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal",
+     "duration"
+    ],
+    "topic": "science",
+    "text_norm": "yer quyosh atrofini taxminan uch yuz oltmish besh kun olti soatda to'liq aylanib chiqadi."
+   }
+  },
+  {
+   "text": "Toza suv dengiz sathida 100 darajada qaynaydi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "science",
+    "text_norm": "toza suv dengiz sathida yuz darajada qaynaydi."
+   }
+  },
+  {
+   "text": "Katta yoshli odam tanasi vaznining qariyb 60%ini suv tashkil qiladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "percent"
+    ],
+    "topic": "science",
+    "text_norm": "katta yoshli odam tanasi vaznining qariyb oltmish foizini suv tashkil qiladi."
+   }
+  },
+  {
+   "text": "Kutubxona dushanbadan shanbagacha soat 9:00 dan 18:00 gacha ishlaydi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "time"
+    ],
+    "topic": "culture",
+    "text_norm": "kutubxona dushanbadan shanbagacha soat to'qqizdan o'n sakkizgacha ishlaydi."
+   }
+  },
+  {
+   "text": "Men tanlagan noutbukning narxi 750 dollar atrofida ekan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "money"
+    ],
+    "topic": "technology",
+    "text_norm": "men tanlagan noutbukning narxi yetti yuz ellik dollar atrofida ekan."
+   }
+  },
+  {
+   "text": "Qishda Toshkentda havo harorati ba'zan -10 darajagacha pasayadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "signed"
+    ],
+    "topic": "weather",
+    "text_norm": "qishda toshkentda havo harorati ba'zan minus o'n darajagacha pasayadi."
+   }
+  },
+  {
+   "text": "2026-yilda shahrimizda 3 ta yangi istirohat bog'i barpo etiladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year",
+     "counter_ta"
+    ],
+    "topic": "city",
+    "text_norm": "ikki ming yigirma oltinchi yilda shahrimizda uchta yangi istirohat bog'i barpo etiladi."
+   }
+  },
+  {
+   "text": "Bobom 1948-yilning qishida tug'ilgan, hozir u 78 yoshda.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year",
+     "cardinal"
+    ],
+    "topic": "family",
+    "text_norm": "bobom bir ming to'qqiz yuz qirq sakkizinchi yilning qishida tug'ilgan, hozir u yetmish sakkiz yoshda."
+   }
+  },
+  {
+   "text": "Yozning eng uzun kunida Toshkentda quyosh taxminan 4:50 da chiqib, 19:55 da botadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "time"
+    ],
+    "topic": "nature",
+    "text_norm": "yozning eng uzun kunida toshkentda quyosh taxminan to'rt ellikda chiqib, o'n to'qqiz ellik beshda botadi."
+   }
+  },
+  {
+   "text": "2-smena o'quvchilari maktabga soat 13:15 gacha yetib kelishlari kerak.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "time",
+     "ordinal"
+    ],
+    "topic": "school",
+    "text_norm": "ikkinchi smena o'quvchilari maktabga soat o'n uch o'n beshgacha yetib kelishlari kerak."
+   }
+  },
+  {
+   "text": "Imtihon 100 ballik tizimda baholanadi va o'tish uchun kamida 56 ball to'plash kerak.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "school",
+    "text_norm": "imtihon yuz ballik tizimda baholanadi va o'tish uchun kamida ellik olti ball to'plash kerak."
+   }
+  },
+  {
+   "text": "Amudaryoning umumiy uzunligi taxminan 2 540 kilometrga yetadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "thousands_grouped",
+     "cardinal"
+    ],
+    "topic": "nature",
+    "text_norm": "amudaryoning umumiy uzunligi taxminan ikki ming besh yuz qirq kilometrga yetadi."
+   }
+  },
+  {
+   "text": "21-asrda raqamli texnologiyalar jadal sur'atlar bilan rivojlanmoqda.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "ordinal",
+     "century"
+    ],
+    "topic": "technology",
+    "text_norm": "yigirma birinchi asrda raqamli texnologiyalar jadal sur'atlar bilan rivojlanmoqda."
+   }
+  },
+  {
+   "text": "Samolyot hozir 10 500 metr balandlikda uchib bormoqda.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "thousands_grouped",
+     "cardinal"
+    ],
+    "topic": "travel",
+    "text_norm": "samolyot hozir o'n ming besh yuz metr balandlikda uchib bormoqda."
+   }
+  },
+  {
+   "text": "Kursni tamomlagan tinglovchilarning 85%i ishga joylashdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "percent"
+    ],
+    "topic": "work",
+    "text_norm": "kursni tamomlagan tinglovchilarning sakson besh foizi ishga joylashdi."
+   }
+  },
+  {
+   "text": "Ota-onalar yig'ilishi 3-dekabr, payshanba kuni soat 17:00 da o'tkaziladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "date",
+     "time"
+    ],
+    "topic": "school",
+    "text_norm": "ota-onalar yig'ilishi uchinchi dekabr, payshanba kuni soat o'n yettida o'tkaziladi.",
+    "note": "3 December 2026 is a Thursday (payshanba)."
+   }
+  },
+  {
+   "text": "Kitob 2019-yilda nashr etilgan bo'lib, 320 sahifadan iborat.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year",
+     "cardinal"
+    ],
+    "topic": "culture",
+    "text_norm": "kitob ikki ming o'n to'qqizinchi yilda nashr etilgan bo'lib, uch yuz yigirma sahifadan iborat."
+   }
+  },
+  {
+   "text": "Buxorodagi bu madrasa 18-19-asrlarda bir necha bor ta'mirlangan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "range",
+     "ordinal",
+     "century"
+    ],
+    "topic": "history",
+    "text_norm": "buxorodagi bu madrasa o'n sakkizinchi-o'n to'qqizinchi asrlarda bir necha bor ta'mirlangan."
+   }
+  },
+  {
+   "text": "Men har kuni kamida 2 litr suv ichishga harakat qilaman.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "health",
+    "text_norm": "men har kuni kamida ikki litr suv ichishga harakat qilaman."
+   }
+  },
+  {
+   "text": "Xamir uchun 500 g un, 2 ta tuxum va 200 ml iliq sut kerak bo'ladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "unit_abbrev",
+     "counter_ta",
+     "cardinal"
+    ],
+    "topic": "food",
+    "text_norm": "xamir uchun besh yuz gramm un, ikkita tuxum va ikki yuz millilitr iliq sut kerak bo'ladi."
+   }
+  },
+  {
+   "text": "Palov damlash uchun bozordan 1,5 kg guruch va 1 kg mol go'shti oldik.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "decimal",
+     "unit_abbrev",
+     "cardinal"
+    ],
+    "topic": "food",
+    "text_norm": "palov damlash uchun bozordan bir butun o'ndan besh kilogramm guruch va bir kilogramm mol go'shti oldik."
+   }
+  },
+  {
+   "text": "Ustoz darslikning 45-betidagi 3-mashqni uyga vazifa qilib berdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "ordinal"
+    ],
+    "topic": "school",
+    "text_norm": "ustoz darslikning qirq beshinchi betidagi uchinchi mashqni uyga vazifa qilib berdi."
+   }
+  },
+  {
+   "text": "Katta Chimyon cho'qqisining balandligi 3 309 metrga teng.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "thousands_grouped",
+     "cardinal"
+    ],
+    "topic": "nature",
+    "text_norm": "katta chimyon cho'qqisining balandligi uch ming uch yuz to'qqiz metrga teng."
+   }
+  },
+  {
+   "text": "Mehmonxonada bir kecha uchun 450 000 so'm to'ladik.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "money",
+     "thousands_grouped"
+    ],
+    "topic": "travel",
+    "text_norm": "mehmonxonada bir kecha uchun to'rt yuz ellik ming so'm to'ladik."
+   }
+  },
+  {
+   "text": "Kompyuterning operativ xotirasi 16 gigabayt, qattiq diski esa 512 gigabayt.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "technology",
+    "text_norm": "kompyuterning operativ xotirasi o'n olti gigabayt, qattiq diski esa besh yuz o'n ikki gigabayt."
+   }
+  },
+  {
+   "text": "Telefon batareyasining quvvati 20%dan kamayganda uni quvvatlagichga ulash tavsiya etiladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "percent"
+    ],
+    "topic": "technology",
+    "text_norm": "telefon batareyasining quvvati yigirma foizdan kamayganda uni quvvatlagichga ulash tavsiya etiladi."
+   }
+  },
+  {
+   "text": "Sportchimiz 100 metrga yugurishda 10,8 soniyalik natija ko'rsatdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "decimal",
+     "cardinal"
+    ],
+    "topic": "sport",
+    "text_norm": "sportchimiz yuz metrga yugurishda o'n butun o'ndan sakkiz soniyalik natija ko'rsatdi."
+   }
+  },
+  {
+   "text": "Kecha kechqurun yomg'ir 2-3 soat davomida tinmay yog'di.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "range"
+    ],
+    "topic": "weather",
+    "text_norm": "kecha kechqurun yomg'ir ikki-uch soat davomida tinmay yog'di."
+   }
+  },
+  {
+   "text": "Onam bozordan 3 kilogramm pomidor va 2 bog' ko'kat olib keldi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "family",
+    "text_norm": "onam bozordan uch kilogramm pomidor va ikki bog' ko'kat olib keldi."
+   }
+  },
+  {
+   "text": "Toshkent metrosining birinchi yo'nalishi 1977-yil 6-noyabrda ochilgan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year",
+     "date"
+    ],
+    "topic": "history",
+    "text_norm": "toshkent metrosining birinchi yo'nalishi bir ming to'qqiz yuz yetmish yettinchi yil oltinchi noyabrda ochilgan."
+   }
+  },
+  {
+   "text": "Bu mobil ilovani 1 000 000 dan ortiq foydalanuvchi yuklab olgan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "thousands_grouped",
+     "cardinal"
+    ],
+    "topic": "technology",
+    "text_norm": "bu mobil ilovani bir milliondan ortiq foydalanuvchi yuklab olgan."
+   }
+  },
+  {
+   "text": "Samarqand shahrining 2 750 yillik yubileyi 2007-yilda nishonlangan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year",
+     "thousands_grouped"
+    ],
+    "topic": "history",
+    "text_norm": "samarqand shahrining ikki ming yetti yuz ellik yillik yubileyi ikki ming yettinchi yilda nishonlangan."
+   }
+  },
+  {
+   "text": "Futbol maydonining uzunligi odatda 100-110 metr bo'ladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "range"
+    ],
+    "topic": "sport",
+    "text_norm": "futbol maydonining uzunligi odatda yuz-yuz o'n metr bo'ladi."
+   }
+  },
+  {
+   "text": "Konsert chiptalari 80 000 so'mdan 200 000 so'mgacha sotilmoqda.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "money",
+     "thousands_grouped"
+    ],
+    "topic": "culture",
+    "text_norm": "konsert chiptalari sakson ming so'mdan ikki yuz ming so'mgacha sotilmoqda."
+   }
+  },
+  {
+   "text": "Ishxonamizda tushlik tanaffusi 13:00 da boshlanib, roppa-rosa bir soat davom etadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "time"
+    ],
+    "topic": "work",
+    "text_norm": "ishxonamizda tushlik tanaffusi o'n uchda boshlanib, roppa-rosa bir soat davom etadi."
+   }
+  },
+  {
+   "text": "Ko'k choy damlash uchun suvni 80-85 darajagacha isitish kifoya.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "range"
+    ],
+    "topic": "food",
+    "text_norm": "ko'k choy damlash uchun suvni sakson-sakson besh darajagacha isitish kifoya."
+   }
+  },
+  {
+   "text": "Oliy o'quv yurtlariga hujjat qabul qilish 1-iyuldan 31-iyulgacha davom etadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "date"
+    ],
+    "topic": "school",
+    "text_norm": "oliy o'quv yurtlariga hujjat qabul qilish birinchi iyuldan o'ttiz birinchi iyulgacha davom etadi."
+   }
+  },
+  {
+   "text": "Yangi o'quv yili 2-sentabrda Bilimlar kuni bilan boshlanadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "date"
+    ],
+    "topic": "school",
+    "text_norm": "yangi o'quv yili ikkinchi sentabrda bilimlar kuni bilan boshlanadi."
+   }
+  },
+  {
+   "text": "Bu avtomobil har 100 kilometr yo'lga 7 litr benzin sarflaydi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "technology",
+    "text_norm": "bu avtomobil har yuz kilometr yo'lga yetti litr benzin sarflaydi."
+   }
+  },
+  {
+   "text": "Sut mahsulotlarining narxi o'tgan oyga nisbatan 5-7% ga oshdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "percent",
+     "range"
+    ],
+    "topic": "daily life",
+    "text_norm": "sut mahsulotlarining narxi o'tgan oyga nisbatan besh-yetti foizga oshdi."
+   }
+  },
+  {
+   "text": "Shaxmat turnirida turli shaharlardan kelgan 64 nafar shaxmatchi kuch sinashdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "sport",
+    "text_norm": "shaxmat turnirida turli shaharlardan kelgan oltmish to'rt nafar shaxmatchi kuch sinashdi."
+   }
+  },
+  {
+   "text": "Bog'chaga 3 yoshdan 7 yoshgacha bo'lgan bolalar qabul qilinadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "family",
+    "text_norm": "bog'chaga uch yoshdan yetti yoshgacha bo'lgan bolalar qabul qilinadi."
+   }
+  },
+  {
+   "text": "Sayohatimiz davomida 4 ta davlatning 12 ta shahrida bo'ldik.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "counter_ta",
+     "cardinal"
+    ],
+    "topic": "travel",
+    "text_norm": "sayohatimiz davomida to'rtta davlatning o'n ikkita shahrida bo'ldik."
+   }
+  },
+  {
+   "text": "Kichik qizim 2-sinfda o'qiydi, o'g'lim esa bu yil 9-sinfni tamomlaydi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "ordinal"
+    ],
+    "topic": "family",
+    "text_norm": "kichik qizim ikkinchi sinfda o'qiydi, o'g'lim esa bu yil to'qqizinchi sinfni tamomlaydi."
+   }
+  },
+  {
+   "text": "Ijaraga olgan xonamizning maydoni atigi 18 m² ekan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "unit_abbrev",
+     "cardinal"
+    ],
+    "topic": "daily life",
+    "text_norm": "ijaraga olgan xonamizning maydoni atigi o'n sakkiz kvadrat metr ekan."
+   }
+  },
+  {
+   "text": "Sayohat rejasiga ko'ra, biz 14-avgust kuni soat 8:00 da Buxoroga jo'naymiz, u yerda 3 kun qolib, 17-avgustda Xivaga yo'l olamiz.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "date",
+     "time",
+     "cardinal"
+    ],
+    "topic": "travel",
+    "text_norm": "sayohat rejasiga ko'ra, biz o'n to'rtinchi avgust kuni soat sakkizda buxoroga jo'naymiz, u yerda uch kun qolib, o'n yettinchi avgustda xivaga yo'l olamiz."
+   }
+  },
+  {
+   "text": "Fermer bu bahorda 2,5 gektar yerga kartoshka ekdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "decimal"
+    ],
+    "topic": "agriculture",
+    "text_norm": "fermer bu bahorda ikki butun o'ndan besh gektar yerga kartoshka ekdi."
+   }
+  },
+  {
+   "text": "Ekilgan ko'chatlarning 90% dan ortig'i tutib ketdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "percent"
+    ],
+    "topic": "nature",
+    "text_norm": "ekilgan ko'chatlarning to'qson foizdan ortig'i tutib ketdi."
+   }
+  },
+  {
+   "text": "Ochiq osmon ostidagi konsertga 5 mingga yaqin tomoshabin yig'ildi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "scale_word",
+     "cardinal"
+    ],
+    "topic": "culture",
+    "text_norm": "ochiq osmon ostidagi konsertga besh mingga yaqin tomoshabin yig'ildi."
+   }
+  },
+  {
+   "text": "Pi soni taxminan 3,14 ga teng.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "decimal"
+    ],
+    "topic": "science",
+    "text_norm": "pi soni taxminan uch butun yuzdan o'n to'rtga teng."
+   }
+  },
+  {
+   "text": "Mehmonlar soat 19:00 ga taklif qilingan edi, ammo ko'pchiligi 19:30 larda yetib keldi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "time"
+    ],
+    "topic": "family",
+    "text_norm": "mehmonlar soat o'n to'qqizga taklif qilingan edi, ammo ko'pchiligi o'n to'qqiz o'ttizlarda yetib keldi."
+   }
+  },
+  {
+   "text": "Ertaga ertalab havo harorati +5 daraja bo'lib, kunduzi +14 darajagacha ko'tariladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "signed"
+    ],
+    "topic": "weather",
+    "text_norm": "ertaga ertalab havo harorati plyus besh daraja bo'lib, kunduzi plyus o'n to'rt darajagacha ko'tariladi."
+   }
+  },
+  {
+   "text": "Singlim 2015-yil 17-aprelda Namanganda tug'ilgan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year",
+     "date"
+    ],
+    "topic": "family",
+    "text_norm": "singlim ikki ming o'n beshinchi yil o'n yettinchi aprelda namanganda tug'ilgan."
+   }
+  },
+  {
+   "text": "Baykal ko'lining eng chuqur joyi 1 642 metrga yetadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "thousands_grouped",
+     "cardinal"
+    ],
+    "topic": "nature",
+    "text_norm": "baykal ko'lining eng chuqur joyi bir ming olti yuz qirq ikki metrga yetadi."
+   }
+  },
+  {
+   "text": "O'g'lim viloyat matematika olimpiadasida 1-o'rinni egalladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "ordinal"
+    ],
+    "topic": "school",
+    "text_norm": "o'g'lim viloyat matematika olimpiadasida birinchi o'rinni egalladi."
+   }
+  },
+  {
+   "text": "Do'kondan yog'liligi 3,2% bo'lgan sut sotib oldim.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "percent",
+     "decimal"
+    ],
+    "topic": "food",
+    "text_norm": "do'kondan yog'liligi uch butun o'ndan ikki foiz bo'lgan sut sotib oldim."
+   }
+  },
+  {
+   "text": "Kabisa yilida fevral oyi 29 kundan iborat bo'ladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "science",
+    "text_norm": "kabisa yilida fevral oyi yigirma to'qqiz kundan iborat bo'ladi."
+   }
+  },
+  {
+   "text": "Sog'lom odamning yuragi daqiqasiga 60-80 marta uradi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "range"
+    ],
+    "topic": "health",
+    "text_norm": "sog'lom odamning yuragi daqiqasiga oltmish-sakson marta uradi."
+   }
+  },
+  {
+   "text": "Ushbu qurilma 220 volt kuchlanishli tarmoqda ishlaydi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "technology",
+    "text_norm": "ushbu qurilma ikki yuz yigirma volt kuchlanishli tarmoqda ishlaydi."
+   }
+  },
+  {
+   "text": "8-mart arafasida gullarning narxi deyarli 2 baravar oshdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "date",
+     "cardinal"
+    ],
+    "topic": "daily life",
+    "text_norm": "sakkizinchi mart arafasida gullarning narxi deyarli ikki baravar oshdi."
+   }
+  },
+  {
+   "text": "Yer yuzasining qariyb 3/4 qismini suv egallaydi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "fraction"
+    ],
+    "topic": "science",
+    "text_norm": "yer yuzasining qariyb to'rtdan uch qismini suv egallaydi."
+   }
+  },
+  {
+   "text": "Yo'lovchilar aeroportga parvozdan kamida 2 soat oldin kelishlari kerak.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "travel",
+    "text_norm": "yo'lovchilar aeroportga parvozdan kamida ikki soat oldin kelishlari kerak."
+   }
+  },
+  {
+   "text": "Oybekning \"Navoiy\" romani 1944-yilda nashr etilgan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year"
+    ],
+    "topic": "culture",
+    "text_norm": "oybekning navoiy romani bir ming to'qqiz yuz qirq to'rtinchi yilda nashr etilgan."
+   }
+  },
+  {
+   "text": "Alisher Navoiy 1441-yil 9-fevralda Hirotda tavallud topgan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "year",
+     "date"
+    ],
+    "topic": "history",
+    "text_norm": "alisher navoiy bir ming to'rt yuz qirq birinchi yil to'qqizinchi fevralda hirotda tavallud topgan."
+   }
+  },
+  {
+   "text": "Oilamiz 5 kishidan iborat: ota-onam, 2 akam va men.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "family",
+    "text_norm": "oilamiz besh kishidan iborat: ota-onam, ikki akam va men."
+   }
+  },
+  {
+   "text": "Shahar ichida avtomobillar soatiga 70 km dan tezroq harakatlanmasligi kerak.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "unit_abbrev",
+     "cardinal"
+    ],
+    "topic": "travel",
+    "text_norm": "shahar ichida avtomobillar soatiga yetmish kilometrdan tezroq harakatlanmasligi kerak."
+   }
+  },
+  {
+   "text": "Do'kondan 3 ta daftar, 2 ta ruchka va 1 dona chizg'ich sotib oldim.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "counter_ta",
+     "cardinal"
+    ],
+    "topic": "school",
+    "text_norm": "do'kondan uchta daftar, ikkita ruchka va bir dona chizg'ich sotib oldim.",
+    "note": "Frontend issue found: '1 ta' normalizes to 'birta' (should be 'bitta'), so '1 dona' is used here. Spaced 'N tasida'/'N tasiga' (gives 'yigirma ikki tasida') and '00:00 da' (gives 'nolda') are also misread, so they are avoided in this set."
+   }
+  },
+  {
+   "text": "Oilaviy byudjetimizning qariyb 40%i oziq-ovqatga, 25%i kommunal to'lovlarga, qolgan qismi esa kiyim-kechak va boshqa ehtiyojlarga sarflanadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "percent"
+    ],
+    "topic": "family",
+    "text_norm": "oilaviy byudjetimizning qariyb qirq foizi oziq-ovqatga, yigirma besh foizi kommunal to'lovlarga, qolgan qismi esa kiyim-kechak va boshqa ehtiyojlarga sarflanadi."
+   }
+  },
+  {
+   "text": "Ushbu yo'lni ta'mirlashga 4,2 mlrd so'm sarflandi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "money",
+     "decimal",
+     "scale_word"
+    ],
+    "topic": "city",
+    "text_norm": "ushbu yo'lni ta'mirlashga to'rt butun o'ndan ikki milliard so'm sarflandi."
+   }
+  },
+  {
+   "text": "Sport zaliga oylik obuna 300 ming so'm turadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "money",
+     "scale_word"
+    ],
+    "topic": "sport",
+    "text_norm": "sport zaliga oylik obuna uch yuz ming so'm turadi."
+   }
+  },
+  {
+   "text": "Hunarmandchilik ko'rgazmasi 12-14-noyabr kunlari bo'lib o'tadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "date",
+     "range"
+    ],
+    "topic": "culture",
+    "text_norm": "hunarmandchilik ko'rgazmasi o'n ikkinchi-o'n to'rtinchi noyabr kunlari bo'lib o'tadi."
+   }
+  },
+  {
+   "text": "Chiptalarimiz 7-vagonning 15- va 16-o'rinlariga olingan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "ordinal"
+    ],
+    "topic": "travel",
+    "text_norm": "chiptalarimiz yettinchi vagonning o'n beshinchi va o'n oltinchi o'rinlariga olingan."
+   }
+  },
+  {
+   "text": "Men nazorat ishidagi 25 ta savoldan faqat 2 tasini xato yechdim.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "counter_ta",
+     "cardinal"
+    ],
+    "topic": "school",
+    "text_norm": "men nazorat ishidagi yigirma beshta savoldan faqat ikkitasini xato yechdim."
+   }
+  },
+  {
+   "text": "Yozda soat 12:00-16:00 oralig'ida quyosh ostida uzoq yurmaslik kerak.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "time",
+     "range"
+    ],
+    "topic": "health",
+    "text_norm": "yozda soat o'n ikki-o'n olti oralig'ida quyosh ostida uzoq yurmaslik kerak."
+   }
+  },
+  {
+   "text": "Shifokor bemorga 3-5 kun uyda dam olishni maslahat berdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "range"
+    ],
+    "topic": "health",
+    "text_norm": "shifokor bemorga uch-besh kun uyda dam olishni maslahat berdi."
+   }
+  },
+  {
+   "text": "Bu qish tog'larda qor qalinligi 1,8 metrga yetdi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "decimal"
+    ],
+    "topic": "weather",
+    "text_norm": "bu qish tog'larda qor qalinligi bir butun o'ndan sakkiz metrga yetdi."
+   }
+  },
+  {
+   "text": "O'quv yilining 1-choragida qizim faqat a'lo baholar oldi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "ordinal"
+    ],
+    "topic": "school",
+    "text_norm": "o'quv yilining birinchi choragida qizim faqat a'lo baholar oldi."
+   }
+  },
+  {
+   "text": "Suzish to'garagi 6-12 yoshdagi bolalar uchun mo'ljallangan.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "range"
+    ],
+    "topic": "sport",
+    "text_norm": "suzish to'garagi olti-o'n ikki yoshdagi bolalar uchun mo'ljallangan."
+   }
+  },
+  {
+   "text": "Yorug'lik bir soniyada taxminan 300 000 kilometr masofani bosib o'tadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "thousands_grouped",
+     "cardinal"
+    ],
+    "topic": "science",
+    "text_norm": "yorug'lik bir soniyada taxminan uch yuz ming kilometr masofani bosib o'tadi."
+   }
+  },
+  {
+   "text": "Oy bilan Yer orasidagi o'rtacha masofa 384 400 kilometrga teng.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "thousands_grouped",
+     "cardinal"
+    ],
+    "topic": "science",
+    "text_norm": "oy bilan yer orasidagi o'rtacha masofa uch yuz sakson to'rt ming to'rt yuz kilometrga teng."
+   }
+  },
+  {
+   "text": "Tog'li hududlarga uch kunlik sayohat narxi kishi boshiga $450 ni tashkil qiladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "money",
+     "currency_sign"
+    ],
+    "topic": "travel",
+    "text_norm": "tog'li hududlarga uch kunlik sayohat narxi kishi boshiga to'rt yuz ellik dollarni tashkil qiladi."
+   }
+  },
+  {
+   "text": "Germaniyada bir chashka qahva taxminan 3 yevro turadi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "money"
+    ],
+    "topic": "food",
+    "text_norm": "germaniyada bir chashka qahva taxminan uch yevro turadi."
+   }
+  },
+  {
+   "text": "Bog'imizdagi 40 tup olma daraxtidan bu yil 2 tonna hosil terib oldik.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "agriculture",
+    "text_norm": "bog'imizdagi qirq tup olma daraxtidan bu yil ikki tonna hosil terib oldik."
+   }
+  },
+  {
+   "text": "Ushbu dori kuniga 3 mahal ovqatdan keyin 1 tabletkadan ichiladi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "cardinal"
+    ],
+    "topic": "health",
+    "text_norm": "ushbu dori kuniga uch mahal ovqatdan keyin bir tabletkadan ichiladi."
+   }
+  },
+  {
+   "text": "Chaqaloqning vazni tug'ilganda 3,4 kg, bo'yi esa 52 sm edi.",
+   "extra": {
+    "category": 6,
+    "formats": [
+     "decimal",
+     "unit_abbrev",
+     "cardinal"
+    ],
+    "topic": "family",
+    "text_norm": "chaqaloqning vazni tug'ilganda uch butun o'ndan to'rt kilogramm, bo'yi esa ellik ikki santimetr edi.",
+    "note": "<local path removed>"
+   }
+  }
+ ]
+}
